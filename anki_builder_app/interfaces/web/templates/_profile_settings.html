@@ -1,0 +1,14 @@
+<section id="profile-settings-panel" class="settings-panel" aria-label="Profile settings">
+          <h3>Profile settings</h3><p data-profile-scope></p>
+          <label>Study profile<select data-profile-select></select></label>
+          <p data-profile-target class="muted"></p>
+          <form><label>Chinese voice<select name="voice_id"></select></label>
+            <p class="muted">Voice for future generated audio. Browser playback uses device voices.</p>
+            <label>Example difficulty<select name="example_difficulty"><option value="beginner">Beginner</option><option value="advanced">Advanced</option></select></label>
+            <p class="muted">Beginner prefers easier examples. Advanced enables Auto-Split. Both allow manual selection.</p>
+            <label>Chinese display<select name="chinese_display"><option value="both">Both</option><option value="simplified">Simplified only</option><option value="traditional">Traditional only</option></select></label>
+            <p class="muted">Display in Discord; saved Anki text stays unchanged. Both shows both word forms and keeps sentence script.</p>
+            <div class="dialog-actions"><button type="submit">Save profile settings</button><button type="reset" class="secondary">Refresh saved settings</button></div>
+            <p data-profile-notice aria-live="polite"></p>
+          </form>
+        </section>

@@ -1,0 +1,2 @@
+# Match the pinned headless Anki desktop. Isolated live-test dependency only.
+anki==25.2.7

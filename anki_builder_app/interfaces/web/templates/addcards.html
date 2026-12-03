@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Add Cards · Anki Builder{% endblock %}
+{% block content %}
+<section class="panel">
+  <h1>Add Cards</h1>
+  <form class="stack" method="post" action="/addcards" id="addcards-form">
+    {% include "_csrf_input.html" %}
+    <label>Study target
+      <select name="study_target">
+        {% for option in study_target_options %}
+        <option value="{{ option.value }}" {% if selected_target_id == option.value %}selected{% endif %}>{{ option.label }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>Terms
+      <textarea name="terms" placeholder="One term per line, or comma-separated">{{ terms }}</textarea>
+    </label>
+    <button type="submit" {% if retry_disabled %}disabled{% endif %}>Add or Update</button>
+    <p id="addcards-pending" role="status" hidden>
+      Saving. If Anki is busy, this request waits automatically. Keep this page
+      open and do not submit the cards again.
+    </p>
+  </form>
+  {% if result %}
+  <h2>Result</h2>
+  <pre>{{ result }}</pre>
+  {% endif %}
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', path='/addcards.js') }}" defer></script>
+{% endblock %}

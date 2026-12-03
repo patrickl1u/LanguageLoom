@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}Study Targets · Anki Builder{% endblock %}
+{% block content %}
+<div class="grid profiles-layout">
+  <section class="panel target-list">
+    <h1>Study Targets</h1>
+    <div class="table-scroll" role="region" aria-label="Study targets" tabindex="0">
+    <table class="target-table">
+      <thead>
+        <tr>
+          <th>Active</th>
+          <th>Default</th>
+          <th>Name</th>
+          <th>Language</th>
+          <th>Deck</th>
+          <th>Note type</th>
+          <th>Anki runtime</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for profile in profiles %}
+        <tr>
+          <td>{% if profile.profile_id == selected_profile_id %}Yes{% endif %}</td>
+          <td>{% if profile.is_default %}Yes{% else %}No{% endif %}</td>
+          <td>
+            <strong>{{ profile.display_name }}</strong><br>
+            <span class="muted">{{ profile.profile_id }}</span>
+          </td>
+          <td>{{ profile.language_pack_id }}<br><span class="muted">{{ profile.card_template_id }}</span></td>
+          <td>{{ profile.deck_name }}</td>
+          <td>{{ profile.model_name }}</td>
+          <td>{{ profile.anki_runtime_id }}</td>
+          <td>
+            <form method="post" action="/profiles/select">
+              {% include "_csrf_input.html" %}
+              <input type="hidden" name="profile_id" value="{{ profile.profile_id }}">
+              <button type="submit" class="secondary">Select</button>
+            </form>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    </div>
+  </section>
+  <section class="panel target-form">
+    <h2>Create Study Target</h2>
+    <form class="stack" method="post" action="/profiles">
+      {% include "_csrf_input.html" %}
+      <label>Name <input name="display_name" value="{{ web_profile_form_defaults.display_name }}"></label>
+      <label>Language
+        <select name="language_pack_id">
+          {% for key, defaults in language_defaults.items() %}
+          <option value="{{ key }}"{% if key == web_profile_form_language_pack_id %} selected{% endif %}>{{ defaults.display_name }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Anki runtime
+        <select name="anki_runtime_id">
+          {% for runtime in anki_runtimes %}
+          <option value="{{ runtime.runtime_id }}"{% if runtime.runtime_id == active_profile.anki_runtime_id %} selected{% endif %}>{{ runtime.display_name }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Write deck <input name="deck_name" value="{{ web_profile_form_defaults.deck_name }}"></label>
+      <label>Lookup deck <input name="lookup_deck_name" placeholder="Blank uses write deck"></label>
+      <label>Note type <input name="model_name" value="{{ web_profile_form_defaults.model_name }}"></label>
+      <label>Target ID <input name="profile_id" placeholder="Optional"></label>
+      <button type="submit">Save Target</button>
+    </form>
+  </section>
+</div>
+{% endblock %}

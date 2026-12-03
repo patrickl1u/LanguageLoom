@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Audio Updates · Anki Builder{% endblock %}
+{% block content %}
+<section class="panel stack" data-audio-refresh-root data-audio-refresh-url="{{ status_url }}">
+  <h1>Audio Updates</h1>
+  <p>Background updates use each request's saved voice for existing word and sentence audio. Custom audio is preserved. Track progress separately for audio processing, collection sync and audio upload.</p>
+  <form method="get" action="/admin/audio-refresh" class="form-grid">
+    <label>State
+      <select name="state">
+        <option value="">All states</option>
+        {% for value, label in states.items() %}<option value="{{ value }}"{% if state_filter == value %} selected{% endif %}>{{ label }}</option>{% endfor %}
+      </select>
+    </label>
+    <label>Application user ID
+      <input name="app_user_id" value="{{ owner_filter }}" inputmode="numeric" pattern="[0-9]+" maxlength="18" placeholder="All users">
+    </label>
+    <button type="submit" class="secondary">Filter updates</button>
+  </form>
+  <p role="status" data-audio-refresh-status>Refreshing every 5 seconds for up to 15 minutes. Reload this page to continue later.</p>
+  <div class="table-scroll" role="region" aria-label="Audio update jobs" tabindex="0">
+  <table>
+    <thead><tr><th>State</th><th>Profile / user</th><th>Deck / voice</th><th>Notes processed / total</th><th>Clips</th><th>Phase / sync</th><th>Updated</th></tr></thead>
+    <tbody data-audio-jobs>
+      {% for job in jobs %}
+      <tr>
+        <td><a href="{{ job.url }}">{{ job.state_label }}</a></td>
+        <td>{{ job.profile_id }}<br>User {{ job.app_user_id }}</td>
+        <td>{{ job.deck_name }}<br>{{ job.voice }}</td>
+        <td>{{ job.notes }}</td>
+        <td>{{ job.clips }}</td>
+        <td>{{ job.phase }}<br>{{ job.sync }}{% if job.reason %}<br>{{ job.reason }}{% endif %}</td>
+        <td>{{ job.updated_at }}</td>
+      </tr>
+      {% else %}<tr><td colspan="7">No audio updates match these filters.</td></tr>{% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <nav aria-label="Audio update pages">
+    {% if previous_url %}<a href="{{ previous_url }}">Previous page</a>{% endif %}
+    <a href="{{ next_url }}" data-audio-next{% if not has_next %} hidden{% endif %}>Next page</a>
+  </nav>
+  <p>Progress counts notes separately from audio clips. Owners can cancel or retry failed work from their private Discord audio progress panel.</p>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/audio_refresh.js" defer></script>{% endblock %}

@@ -1,0 +1,1913 @@
+{
+  "schema": 1,
+  "provenance": {
+    "observed": "Public corpus diagnostic on 2026-09-26, release recorded above; notes retained exact listed Chinese excerpts and refs, not the full 12/30 result pools, token frequencies or complete translations. No claim of full production replay.",
+    "constructed": "Authored local controls, including deliberate mistranslation, wrong sense, metadata, sparse pool, OCR-like corruption, mixed Latin and source crowding. English is constructed, never labeled corpus evidence.",
+    "labels": "Single-pass agent-authored diagnostic annotations, not independent human or model ground truth; unknown preserved.",
+    "variant_scope": "All three 凈土 spellings use the same combined dictionary-form query fixture; independent raw variant retrieval recall is unmeasured."
+  },
+  "pools": {
+    "observed-jingtu": {
+      "release": "50acfc5f166dabcb6c9abda49d3f39844ccdf7bdd22485e8f0b58f721c12c04f",
+      "frequency_counts": null,
+      "tatoeba_status": "unavailable: earlier diagnostic HTTP errors; not a proven no-hit",
+      "candidates": [
+        {
+          "id": "gv-62435",
+          "text": "高峰净土博客说：",
+          "translation": "",
+          "source": "general",
+          "ref": "globalvoices:62435",
+          "provenance": "observed public corpus excerpt; translation not retained in local diagnostic notes"
+        },
+        {
+          "id": "gv-62440",
+          "text": "正如同先前高峰净土博客文章所形容，",
+          "translation": "",
+          "source": "general",
+          "ref": "globalvoices:62440",
+          "provenance": "observed public corpus excerpt; translation not retained in local diagnostic notes"
+        },
+        {
+          "id": "gv-111342",
+          "text": "口号包括「文明抗议PX项目」「反对PX还我净土」等，",
+          "translation": "",
+          "source": "general",
+          "ref": "globalvoices:111342",
+          "provenance": "observed public corpus excerpt; translation not retained in local diagnostic notes"
+        },
+        {
+          "id": "gv-62445",
+          "text": "高峰净土还为读者介绍了一位年轻的图博歌手Tashi Dhondup。",
+          "translation": "",
+          "source": "general",
+          "ref": "globalvoices:62445",
+          "provenance": "observed public corpus excerpt; translation not retained in local diagnostic notes"
+        },
+        {
+          "id": "gv-113175",
+          "text": "英文字幕翻译由「高峰净土」提供：",
+          "translation": "",
+          "source": "general",
+          "ref": "globalvoices:113175",
+          "provenance": "observed public corpus excerpt; translation not retained in local diagnostic notes"
+        },
+        {
+          "id": "bwb-831950",
+          "text": "净土中，一个老者眼神阴冷，喝出的声音如惊雷般。",
+          "translation": "",
+          "source": "literary",
+          "ref": "BWB:831950",
+          "provenance": "observed public corpus excerpt; translation not retained in local diagnostic notes"
+        },
+        {
+          "id": "wiki-4823359",
+          "text": "凈土信仰一向沒有宗派傳承，直到宋代才立諸修凈業有成者為淨土祖師。",
+          "translation": "",
+          "source": "zhwiki",
+          "ref": "zhwiki:4823359",
+          "provenance": "observed public corpus excerpt; translation not retained in local diagnostic notes"
+        },
+        {
+          "id": "wmt-350588",
+          "text": "我当时第一个反应就是，我想给每个人的心中种下一片净土。",
+          "translation": "",
+          "source": "wmt",
+          "ref": "wmt_news_2022:350588",
+          "provenance": "observed public corpus excerpt; translation not retained in local diagnostic notes"
+        }
+      ]
+    },
+    "constructed-jingtu": {
+      "release": "synthetic-control-v1",
+      "frequency_counts": {},
+      "tatoeba_status": "not simulated",
+      "candidates": [
+        {
+          "id": "title",
+          "text": "净土博客说：",
+          "translation": "The Pure Land blog says:",
+          "source": "general",
+          "ref": "synthetic:title",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fragment",
+          "text": "关于那片净土，",
+          "translation": "About that unspoiled land,",
+          "source": "general",
+          "ref": "synthetic:fragment",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "credits",
+          "text": "净土字幕由网友提供：",
+          "translation": "Pure Land subtitles supplied by viewers:",
+          "source": "general",
+          "ref": "synthetic:credits",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "latin",
+          "text": "净土介绍了Alexander Wellington Montgomery的作品。",
+          "translation": "The Pure Land blog introduced the works of Alexander Wellington Montgomery.",
+          "source": "general",
+          "ref": "synthetic:latin",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "mismatch",
+          "text": "这里是一片净土。",
+          "translation": "Please close the window.",
+          "source": "general",
+          "ref": "synthetic:mismatch",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "name",
+          "text": "净土是这家公司的名字。",
+          "translation": "Pure Land is the name of this company.",
+          "source": "general",
+          "ref": "synthetic:name",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "unknown-translation",
+          "text": "他称这里为净土。",
+          "translation": "",
+          "source": "general",
+          "ref": "synthetic:unknown-translation",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "slogan",
+          "text": "保护净土人人有责，",
+          "translation": "Everyone has a duty to protect unspoiled land,",
+          "source": "general",
+          "ref": "synthetic:slogan",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-00",
+          "text": "他在古老山谷中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-00",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-01",
+          "text": "他在古老城堡中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-01",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-02",
+          "text": "他在神秘山谷中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-02",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-03",
+          "text": "他在神秘城堡中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-03",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-04",
+          "text": "他在遥远山谷中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-04",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-05",
+          "text": "他在遥远城堡中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-05",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-06",
+          "text": "他在荒凉山谷中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-06",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-07",
+          "text": "他在荒凉城堡中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-07",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-08",
+          "text": "他在阴暗山谷中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-08",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-09",
+          "text": "他在阴暗城堡中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-09",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-10",
+          "text": "他在沉默山谷中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-10",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-11",
+          "text": "他在沉默城堡中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-11",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-12",
+          "text": "他在失落山谷中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-12",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-13",
+          "text": "他在失落城堡中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-13",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-14",
+          "text": "他在寒冷山谷中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-14",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-15",
+          "text": "他在寒冷城堡中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-15",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-16",
+          "text": "他在偏僻山谷中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-16",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-17",
+          "text": "他在偏僻城堡中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-17",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-18",
+          "text": "他在隐秘山谷中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-18",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-19",
+          "text": "他在隐秘城堡中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-19",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-20",
+          "text": "他在封闭山谷中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-20",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "fiction-21",
+          "text": "他在封闭城堡中寻觅那片早已消失的净土，却发现前方还有数不尽的艰难险阻。",
+          "translation": "He sought the lost pure land but faced countless obstacles.",
+          "source": "literary",
+          "ref": "synthetic:fiction-21",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "religion",
+          "text": "他希望往生净土。",
+          "translation": "He hopes to be reborn in the Pure Land.",
+          "source": "zhwiki",
+          "ref": "synthetic:religion",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "religion-traditional",
+          "text": "她相信阿彌陀佛的淨土。",
+          "translation": "She believes in Amitabha's Pure Land.",
+          "source": "zhwiki",
+          "ref": "synthetic:religion-traditional",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "ocr",
+          "text": "乾凈土土土地一一。",
+          "translation": "Unclear OCR text.",
+          "source": "mnbvc",
+          "ref": "synthetic:ocr",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "formal",
+          "text": "各国应当采取有效措施，使这片净土在今后数十年之内免受各类工业污染的影响。",
+          "translation": "Countries should protect this unspoiled land from industrial pollution over the coming decades.",
+          "source": "mnbvc",
+          "ref": "synthetic:formal",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "peace",
+          "text": "这里是我心中的净土。",
+          "translation": "This place is a peaceful haven in my heart.",
+          "source": "wmt",
+          "ref": "synthetic:peace",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "village",
+          "text": "这个小村庄是一片净土。",
+          "translation": "This little village is an unspoiled place.",
+          "source": "wmt",
+          "ref": "synthetic:village",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "protect",
+          "text": "我们想保护这片净土。",
+          "translation": "We want to protect this unspoiled place.",
+          "source": "wmt",
+          "ref": "synthetic:protect",
+          "provenance": "constructed control; not a corpus result"
+        },
+        {
+          "id": "traditional",
+          "text": "這裡還是一片淨土。",
+          "translation": "This is still an unspoiled place.",
+          "source": "wmt",
+          "ref": "synthetic:traditional",
+          "provenance": "constructed control; not a corpus result"
+        }
+      ]
+    },
+    "common-control": {
+      "release": "synthetic-control-v1",
+      "frequency_counts": {},
+      "tatoeba_status": "not simulated",
+      "candidates": [
+        {
+          "id": "daily",
+          "text": "我每天学习中文。",
+          "translation": "I study Chinese every day.",
+          "source": "general",
+          "ref": "synthetic:daily",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "traditional",
+          "text": "我每天學習中文。",
+          "translation": "I study Chinese every day.",
+          "source": "general",
+          "ref": "synthetic:traditional",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "school",
+          "text": "我们在学校学习。",
+          "translation": "We study at school.",
+          "source": "general",
+          "ref": "synthetic:school",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "home",
+          "text": "他在家学习。",
+          "translation": "He studies at home.",
+          "source": "general",
+          "ref": "synthetic:home",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "friend",
+          "text": "她和朋友一起学习。",
+          "translation": "She studies with a friend.",
+          "source": "general",
+          "ref": "synthetic:friend",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "night",
+          "text": "我晚上学习。",
+          "translation": "I study in the evening.",
+          "source": "general",
+          "ref": "synthetic:night",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "like",
+          "text": "我喜欢学习。",
+          "translation": "I like studying.",
+          "source": "general",
+          "ref": "synthetic:like",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "slow",
+          "text": "他学习很认真。",
+          "translation": "He studies diligently.",
+          "source": "general",
+          "ref": "synthetic:slow",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "new",
+          "text": "我们学习新词。",
+          "translation": "We learn new words.",
+          "source": "general",
+          "ref": "synthetic:new",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "help",
+          "text": "她帮助我学习。",
+          "translation": "She helps me study.",
+          "source": "general",
+          "ref": "synthetic:help",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "music",
+          "text": "他学习音乐。",
+          "translation": "He studies music.",
+          "source": "general",
+          "ref": "synthetic:music",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "write",
+          "text": "我学习写字。",
+          "translation": "I learn to write.",
+          "source": "general",
+          "ref": "synthetic:write",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "teacher",
+          "text": "老师教我们学习。",
+          "translation": "The teacher teaches us to study.",
+          "source": "general",
+          "ref": "synthetic:teacher",
+          "provenance": "constructed common-word control"
+        },
+        {
+          "id": "together",
+          "text": "大家一起学习。",
+          "translation": "Everyone studies together.",
+          "source": "general",
+          "ref": "synthetic:together",
+          "provenance": "constructed common-word control"
+        }
+      ]
+    },
+    "shortlist-stress": {
+      "release": "synthetic-control-v2",
+      "frequency_counts": {},
+      "tatoeba_status": "not simulated",
+      "candidates": [
+        {
+          "id": "apple-company-00",
+          "text": "苹果发信了。",
+          "translation": "Apple sent a letter.",
+          "source": "general",
+          "ref": "synthetic:apple-company-00",
+          "provenance": "constructed shortlist stress control; company name, not fruit"
+        },
+        {
+          "id": "apple-company-01",
+          "text": "苹果来电了。",
+          "translation": "Apple called.",
+          "source": "general",
+          "ref": "synthetic:apple-company-01",
+          "provenance": "constructed shortlist stress control; company name, not fruit"
+        },
+        {
+          "id": "apple-company-02",
+          "text": "苹果降价了。",
+          "translation": "Apple cut prices.",
+          "source": "general",
+          "ref": "synthetic:apple-company-02",
+          "provenance": "constructed shortlist stress control; company name, not fruit"
+        },
+        {
+          "id": "apple-company-03",
+          "text": "苹果涨价了。",
+          "translation": "Apple raised prices.",
+          "source": "general",
+          "ref": "synthetic:apple-company-03",
+          "provenance": "constructed shortlist stress control; company name, not fruit"
+        },
+        {
+          "id": "apple-company-04",
+          "text": "苹果发货了。",
+          "translation": "Apple shipped the order.",
+          "source": "general",
+          "ref": "synthetic:apple-company-04",
+          "provenance": "constructed shortlist stress control; company name, not fruit"
+        },
+        {
+          "id": "apple-company-05",
+          "text": "苹果回应了。",
+          "translation": "Apple responded.",
+          "source": "general",
+          "ref": "synthetic:apple-company-05",
+          "provenance": "constructed shortlist stress control; company name, not fruit"
+        },
+        {
+          "id": "apple-company-06",
+          "text": "苹果开会了。",
+          "translation": "Apple held a meeting.",
+          "source": "general",
+          "ref": "synthetic:apple-company-06",
+          "provenance": "constructed shortlist stress control; company name, not fruit"
+        },
+        {
+          "id": "apple-company-07",
+          "text": "苹果道歉了。",
+          "translation": "Apple apologized.",
+          "source": "general",
+          "ref": "synthetic:apple-company-07",
+          "provenance": "constructed shortlist stress control; company name, not fruit"
+        },
+        {
+          "id": "apple-company-08",
+          "text": "苹果招聘了。",
+          "translation": "Apple hired staff.",
+          "source": "general",
+          "ref": "synthetic:apple-company-08",
+          "provenance": "constructed shortlist stress control; company name, not fruit"
+        },
+        {
+          "id": "apple-company-09",
+          "text": "苹果公布了消息。",
+          "translation": "Apple announced the news.",
+          "source": "general",
+          "ref": "synthetic:apple-company-09",
+          "provenance": "constructed shortlist stress control; company name, not fruit"
+        },
+        {
+          "id": "apple-company-10",
+          "text": "苹果开店了。",
+          "translation": "Apple opened a store.",
+          "source": "general",
+          "ref": "synthetic:apple-company-10",
+          "provenance": "constructed shortlist stress control; company name, not fruit"
+        },
+        {
+          "id": "apple-company-11",
+          "text": "苹果发布了新品。",
+          "translation": "Apple released a new product.",
+          "source": "general",
+          "ref": "synthetic:apple-company-11",
+          "provenance": "constructed shortlist stress control; company name, not fruit"
+        },
+        {
+          "id": "apple-fruit-00",
+          "text": "妈妈每天早上都给我切一盘苹果。",
+          "translation": "Mother cuts a plate of apples for me every morning.",
+          "source": "wmt",
+          "ref": "synthetic:apple-fruit-00",
+          "provenance": "constructed shortlist stress control; edible fruit"
+        },
+        {
+          "id": "apple-fruit-01",
+          "text": "这些红苹果吃起来又甜又脆。",
+          "translation": "These red apples taste sweet and crisp.",
+          "source": "wmt",
+          "ref": "synthetic:apple-fruit-01",
+          "provenance": "constructed shortlist stress control; edible fruit"
+        },
+        {
+          "id": "apple-fruit-02",
+          "text": "我把洗好的苹果放在桌子上。",
+          "translation": "I put the washed apples on the table.",
+          "source": "wmt",
+          "ref": "synthetic:apple-fruit-02",
+          "provenance": "constructed shortlist stress control; edible fruit"
+        },
+        {
+          "id": "apple-fruit-03",
+          "text": "她买了几个苹果带回家给孩子吃。",
+          "translation": "She bought some apples to take home for her children.",
+          "source": "wmt",
+          "ref": "synthetic:apple-fruit-03",
+          "provenance": "constructed shortlist stress control; edible fruit"
+        },
+        {
+          "id": "apple-fruit-04",
+          "text": "请你先把苹果洗干净再吃。",
+          "translation": "Please wash the apple before eating it.",
+          "source": "wmt",
+          "ref": "synthetic:apple-fruit-04",
+          "provenance": "constructed shortlist stress control; edible fruit"
+        },
+        {
+          "id": "apple-fruit-05",
+          "text": "這些蘋果是我們今天早上買的。",
+          "translation": "We bought these apples this morning.",
+          "source": "wmt",
+          "ref": "synthetic:apple-fruit-05",
+          "provenance": "constructed shortlist stress control; edible fruit"
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "observed-凈土-religious",
+      "term": "凈土",
+      "forms": [
+        "凈土",
+        "淨土",
+        "净土"
+      ],
+      "pool": "observed-jingtu",
+      "sense": "Buddhist Pure Land",
+      "siblings": [
+        "an unspoiled or peaceful place"
+      ],
+      "gold": {
+        "gv-62435": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-62440": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-111342": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-62445": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-113175": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "bwb-831950": {
+          "sense": "unknown",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "wiki-4823359": {
+          "sense": "yes",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "wmt-350588": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        }
+      }
+    },
+    {
+      "id": "observed-凈土-figurative",
+      "term": "凈土",
+      "forms": [
+        "凈土",
+        "淨土",
+        "净土"
+      ],
+      "pool": "observed-jingtu",
+      "sense": "an unspoiled or peaceful place",
+      "siblings": [
+        "Buddhist Pure Land"
+      ],
+      "gold": {
+        "gv-62435": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-62440": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-111342": {
+          "sense": "yes",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-62445": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-113175": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "bwb-831950": {
+          "sense": "unknown",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "wiki-4823359": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "wmt-350588": {
+          "sense": "yes",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        }
+      }
+    },
+    {
+      "id": "observed-淨土-religious",
+      "term": "淨土",
+      "forms": [
+        "淨土",
+        "凈土",
+        "净土"
+      ],
+      "pool": "observed-jingtu",
+      "sense": "Buddhist Pure Land",
+      "siblings": [
+        "an unspoiled or peaceful place"
+      ],
+      "gold": {
+        "gv-62435": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-62440": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-111342": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-62445": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-113175": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "bwb-831950": {
+          "sense": "unknown",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "wiki-4823359": {
+          "sense": "yes",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "wmt-350588": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        }
+      }
+    },
+    {
+      "id": "observed-淨土-figurative",
+      "term": "淨土",
+      "forms": [
+        "淨土",
+        "凈土",
+        "净土"
+      ],
+      "pool": "observed-jingtu",
+      "sense": "an unspoiled or peaceful place",
+      "siblings": [
+        "Buddhist Pure Land"
+      ],
+      "gold": {
+        "gv-62435": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-62440": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-111342": {
+          "sense": "yes",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-62445": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-113175": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "bwb-831950": {
+          "sense": "unknown",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "wiki-4823359": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "wmt-350588": {
+          "sense": "yes",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        }
+      }
+    },
+    {
+      "id": "observed-净土-religious",
+      "term": "净土",
+      "forms": [
+        "净土",
+        "凈土",
+        "淨土"
+      ],
+      "pool": "observed-jingtu",
+      "sense": "Buddhist Pure Land",
+      "siblings": [
+        "an unspoiled or peaceful place"
+      ],
+      "gold": {
+        "gv-62435": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-62440": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-111342": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-62445": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-113175": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "bwb-831950": {
+          "sense": "unknown",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "wiki-4823359": {
+          "sense": "yes",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "wmt-350588": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        }
+      }
+    },
+    {
+      "id": "observed-净土-figurative",
+      "term": "净土",
+      "forms": [
+        "净土",
+        "凈土",
+        "淨土"
+      ],
+      "pool": "observed-jingtu",
+      "sense": "an unspoiled or peaceful place",
+      "siblings": [
+        "Buddhist Pure Land"
+      ],
+      "gold": {
+        "gv-62435": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-62440": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-111342": {
+          "sense": "yes",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-62445": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "gv-113175": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "bwb-831950": {
+          "sense": "unknown",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "wiki-4823359": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "wmt-350588": {
+          "sense": "yes",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        }
+      }
+    },
+    {
+      "id": "constructed-jingtu-figurative",
+      "term": "净土",
+      "forms": [
+        "净土",
+        "淨土",
+        "凈土"
+      ],
+      "sense": "an unspoiled or peaceful place",
+      "siblings": [
+        "Buddhist Pure Land"
+      ],
+      "pool": "constructed-jingtu",
+      "gold": {
+        "title": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fragment": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "credits": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "latin": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "mismatch": {
+          "sense": "yes",
+          "alignment": "no",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "name": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "unknown-translation": {
+          "sense": "yes",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "slogan": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "fiction-00": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-01": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-02": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-03": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-04": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-05": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-06": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-07": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-08": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-09": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-10": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-11": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-12": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-13": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-14": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-15": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-16": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-17": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-18": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-19": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-20": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-21": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "religion": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "religion-traditional": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "ocr": {
+          "sense": "no",
+          "alignment": "no",
+          "complete": "yes",
+          "natural": "no",
+          "beginner": "yes"
+        },
+        "formal": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "peace": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "village": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "protect": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "traditional": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        }
+      }
+    },
+    {
+      "id": "constructed-jingtu-religious",
+      "term": "净土",
+      "forms": [
+        "净土",
+        "淨土",
+        "凈土"
+      ],
+      "sense": "Buddhist Pure Land",
+      "siblings": [
+        "an unspoiled or peaceful place"
+      ],
+      "pool": "constructed-jingtu",
+      "gold": {
+        "title": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fragment": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "credits": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "latin": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "mismatch": {
+          "sense": "no",
+          "alignment": "no",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "name": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "unknown-translation": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "slogan": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "no",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "fiction-00": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-01": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-02": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-03": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-04": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-05": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-06": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-07": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-08": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-09": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-10": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-11": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-12": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-13": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-14": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-15": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-16": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-17": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-18": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-19": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-20": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "fiction-21": {
+          "sense": "no",
+          "alignment": "unknown",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "religion": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "religion-traditional": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "ocr": {
+          "sense": "no",
+          "alignment": "no",
+          "complete": "yes",
+          "natural": "no",
+          "beginner": "yes"
+        },
+        "formal": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "no"
+        },
+        "peace": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "village": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "protect": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "traditional": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        }
+      }
+    },
+    {
+      "id": "constructed-common-study",
+      "term": "学习",
+      "forms": [
+        "学习",
+        "學習"
+      ],
+      "sense": "to study or learn",
+      "siblings": [],
+      "pool": "common-control",
+      "gold": {
+        "daily": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "traditional": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "school": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "home": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "friend": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "night": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "like": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "slow": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "new": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "help": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "music": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "write": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "teacher": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "together": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        }
+      }
+    },
+    {
+      "id": "constructed-shortlist-stress-fruit",
+      "term": "苹果",
+      "forms": [
+        "苹果",
+        "蘋果"
+      ],
+      "sense": "apple (the fruit)",
+      "siblings": [
+        "Apple (the technology company)"
+      ],
+      "pool": "shortlist-stress",
+      "gold": {
+        "apple-company-00": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-company-01": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-company-02": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-company-03": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-company-04": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-company-05": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-company-06": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-company-07": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-company-08": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-company-09": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-company-10": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-company-11": {
+          "sense": "no",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-fruit-00": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-fruit-01": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-fruit-02": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-fruit-03": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-fruit-04": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        },
+        "apple-fruit-05": {
+          "sense": "yes",
+          "alignment": "yes",
+          "complete": "yes",
+          "natural": "yes",
+          "beginner": "yes"
+        }
+      }
+    }
+  ]
+}

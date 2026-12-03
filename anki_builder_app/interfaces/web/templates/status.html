@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Status · Anki Builder{% endblock %}
+{% block content %}
+<section class="panel stack">
+  <h1>Status</h1>
+  <form method="post" action="/sync">
+    {% include "_csrf_input.html" %}
+    <button type="submit">Queue Anki Sync</button>
+  </form>
+  {% if status_text %}
+  <pre>{{ status_text }}</pre>
+  {% endif %}
+</section>
+{% endblock %}

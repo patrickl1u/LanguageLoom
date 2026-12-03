@@ -1,0 +1,1276 @@
+{
+  "wuu-fd48c9dc": {
+    "es": [
+      "hola",
+      "¡Ah, Xiao Lin, hola!"
+    ],
+    "ja": [
+      "こんにちは",
+      "ああ、小林さん、こんにちは！"
+    ],
+    "fr": [
+      "bonjour",
+      "Ah, Xiao Lin, bonjour !"
+    ]
+  },
+  "wuu-a3a691fa": {
+    "es": [
+      "señor",
+      "¡Buenos días, señor Zhang!"
+    ],
+    "ja": [
+      "さん",
+      "張さん、おはようございます！"
+    ],
+    "fr": [
+      "monsieur",
+      "Bonjour, monsieur Zhang !"
+    ]
+  },
+  "wuu-648d6fbf": {
+    "es": [
+      "gracias",
+      "Gracias, gracias."
+    ],
+    "ja": [
+      "ありがとう",
+      "ありがとう、ありがとう。"
+    ],
+    "fr": [
+      "merci",
+      "Merci, merci."
+    ]
+  },
+  "wuu-8f88f716": {
+    "es": [
+      "adiós",
+      "¡Hasta luego! Ven a visitarme cuando tengas tiempo."
+    ],
+    "ja": [
+      "さようなら",
+      "じゃあ、また！ 時間があったら遊びに来てね。"
+    ],
+    "fr": [
+      "au revoir",
+      "À bientôt ! Passe me voir quand tu auras le temps."
+    ]
+  },
+  "wuu-843af043": {
+    "es": [
+      "bueno",
+      "¡Lo siento muchísimo!"
+    ],
+    "ja": [
+      "良い",
+      "本当にごめんなさい！"
+    ],
+    "fr": [
+      "bon",
+      "Je suis vraiment désolé !"
+    ]
+  },
+  "wuu-a08f0f50": {
+    "es": [
+      "relación",
+      "De nada. No pasa nada."
+    ],
+    "ja": [
+      "関係",
+      "どういたしまして。大丈夫ですよ。"
+    ],
+    "fr": [
+      "rapport",
+      "Je t’en prie. Ce n’est pas grave."
+    ]
+  },
+  "wuu-3b3e99f2": {
+    "es": [
+      "vale",
+      "Quédate un poco más."
+    ],
+    "ja": [
+      "いいよ",
+      "もう少しいてよ。"
+    ],
+    "fr": [
+      "d’accord",
+      "Reste encore un peu."
+    ]
+  },
+  "wuu-dd7e0ffb": {
+    "es": [
+      "apellido",
+      "¿Me permite preguntarle su apellido?"
+    ],
+    "ja": [
+      "名字",
+      "名字を伺ってもいいですか。"
+    ],
+    "fr": [
+      "nom de famille",
+      "Puis-je vous demander votre nom de famille ?"
+    ]
+  },
+  "wuu-422d1662": {
+    "es": [
+      "yo",
+      "Me llamo Wang Jiaming."
+    ],
+    "ja": [
+      "私",
+      "私は王家明といいます。"
+    ],
+    "fr": [
+      "je",
+      "Je m’appelle Wang Jiaming."
+    ]
+  },
+  "wuu-fb87fcaf": {
+    "es": [
+      "ustedes",
+      "Es un placer conocerlos."
+    ],
+    "ja": [
+      "あなたたち",
+      "皆さんにお会いできてうれしいです。"
+    ],
+    "fr": [
+      "vous",
+      "Je suis ravi de faire votre connaissance."
+    ]
+  },
+  "wuu-0d68c479": {
+    "es": [
+      "persona",
+      "¿Quién es esa persona?"
+    ],
+    "ja": [
+      "人",
+      "あの人は誰ですか。"
+    ],
+    "fr": [
+      "personne",
+      "Qui est cette personne ?"
+    ]
+  },
+  "wuu-0823db98": {
+    "es": [
+      "ser",
+      "Este es el señor Smith."
+    ],
+    "ja": [
+      "です",
+      "こちらはスミスさんです。"
+    ],
+    "fr": [
+      "être",
+      "Voici monsieur Smith."
+    ]
+  },
+  "wuu-73f5fc15": {
+    "es": [
+      "amigo",
+      "Te presento a un amigo mío. ¿Lo conoces?"
+    ],
+    "ja": [
+      "友達",
+      "こちらは私の友達です。知っていますか。"
+    ],
+    "fr": [
+      "ami",
+      "Je te présente un ami. Tu le connais ?"
+    ]
+  },
+  "wuu-ec3e4cf6": {
+    "es": [
+      "tú",
+      "¿De dónde eres?"
+    ],
+    "ja": [
+      "あなた",
+      "どちらの出身ですか。"
+    ],
+    "fr": [
+      "tu",
+      "Tu viens d’où ?"
+    ]
+  },
+  "wuu-ffbe1025": {
+    "es": [
+      "persona",
+      "Soy de Shanghái."
+    ],
+    "ja": [
+      "人",
+      "上海出身です。"
+    ],
+    "fr": [
+      "personne",
+      "Je viens de Shanghai."
+    ]
+  },
+  "wuu-3e80502b": {
+    "es": [
+      "venir",
+      "Son de Hangzhou."
+    ],
+    "ja": [
+      "来る",
+      "あの人たちは杭州出身です。"
+    ],
+    "fr": [
+      "venir",
+      "Ces personnes viennent de Hangzhou."
+    ]
+  },
+  "wuu-b6f8aaa2": {
+    "es": [
+      "cuánto",
+      "¿Cuántos más?"
+    ],
+    "ja": [
+      "いくつ",
+      "あといくつですか。"
+    ],
+    "fr": [
+      "combien",
+      "Combien de plus ?"
+    ]
+  },
+  "wuu-92f0848b": {
+    "es": [
+      "dos",
+      "Entonces deme dos más."
+    ],
+    "ja": [
+      "二つ",
+      "じゃあ、あと二つください。"
+    ],
+    "fr": [
+      "deux",
+      "Alors, donnez-m’en deux de plus."
+    ]
+  },
+  "wuu-9dea634b": {
+    "es": [
+      "manzana",
+      "Ya terminé de comprar. Me llevo dos cajas de ginseng americano, cinco jin de manzanas y diez cangrejos."
+    ],
+    "ja": [
+      "りんご",
+      "買い物は終わりました。アメリカ人参を二箱、りんごを五斤、カニを十匹買いました。"
+    ],
+    "fr": [
+      "pomme",
+      "J’ai fini mes courses. Je prends deux boîtes de ginseng américain, cinq jin de pommes et dix crabes."
+    ]
+  },
+  "wuu-0db3e778": {
+    "es": [
+      "hoy",
+      "¿Qué día de la semana es hoy?"
+    ],
+    "ja": [
+      "今日",
+      "今日は何曜日ですか。"
+    ],
+    "fr": [
+      "aujourd’hui",
+      "Quel jour de la semaine sommes-nous aujourd’hui ?"
+    ]
+  },
+  "wuu-7f471c61": {
+    "es": [
+      "hoy",
+      "Hoy es 25 de julio."
+    ],
+    "ja": [
+      "今日",
+      "今日は七月二十五日です。"
+    ],
+    "fr": [
+      "aujourd’hui",
+      "Aujourd’hui, nous sommes le 25 juillet."
+    ]
+  },
+  "wuu-c1d31187": {
+    "es": [
+      "justo",
+      "Pasado mañana cae justo en domingo."
+    ],
+    "ja": [
+      "ちょうど",
+      "明後日はちょうど日曜日です。"
+    ],
+    "fr": [
+      "justement",
+      "Après-demain, c’est justement dimanche."
+    ]
+  },
+  "wuu-125a1e76": {
+    "es": [
+      "diez",
+      "Son las diez menos cinco."
+    ],
+    "ja": [
+      "十",
+      "十時五分前です。"
+    ],
+    "fr": [
+      "dix",
+      "Il est dix heures moins cinq."
+    ]
+  },
+  "wuu-20baa2c5": {
+    "es": [
+      "mediodía",
+      "Todavía tengo que ir a Pudong a las doce y media."
+    ],
+    "ja": [
+      "正午",
+      "十二時半に浦東に行かなくてはなりません。"
+    ],
+    "fr": [
+      "midi",
+      "Je dois encore aller à Pudong à midi et demi."
+    ]
+  },
+  "wuu-cf6c72ae": {
+    "es": [
+      "sin parar",
+      "Trabajé desde la mañana hasta el anochecer."
+    ],
+    "ja": [
+      "ずっと",
+      "朝から日暮れまでずっと働きました。"
+    ],
+    "fr": [
+      "sans interruption",
+      "J’ai travaillé du matin jusqu’au crépuscule."
+    ]
+  },
+  "wuu-63eaa65c": {
+    "es": [
+      "hija",
+      "Quiero llamar a mi hija."
+    ],
+    "ja": [
+      "娘",
+      "娘に電話したいです。"
+    ],
+    "fr": [
+      "fille",
+      "Je veux appeler ma fille."
+    ]
+  },
+  "wuu-3c81ad82": {
+    "es": [
+      "tú",
+      "¡Cuánto tiempo sin verte! ¡Te he echado mucho de menos!"
+    ],
+    "ja": [
+      "あなた",
+      "久しぶり！ 本当に会いたかったよ！"
+    ],
+    "fr": [
+      "tu",
+      "Ça fait longtemps ! Tu m’as vraiment manqué !"
+    ]
+  },
+  "wuu-7dd85613": {
+    "es": [
+      "todos",
+      "Todos somos amigos. Cuidémonos unos a otros."
+    ],
+    "ja": [
+      "みんな",
+      "みんな友達です。お互いに助け合いましょう。"
+    ],
+    "fr": [
+      "tout le monde",
+      "On est tous amis. Prenons soin les uns des autres."
+    ]
+  },
+  "wuu-9988d692": {
+    "es": [
+      "cocina",
+      "¡Mira, la ventana está abierta y la puerta de la cocina tampoco está cerrada!"
+    ],
+    "ja": [
+      "台所",
+      "ほら、窓が開いていて、台所のドアも閉まっていないよ！"
+    ],
+    "fr": [
+      "cuisine",
+      "Regarde, la fenêtre est ouverte et la porte de la cuisine n’est pas fermée non plus !"
+    ]
+  },
+  "wuu-28248f3f": {
+    "es": [
+      "ellos",
+      "Mira qué limpio y ordenado está su estudio."
+    ],
+    "ja": [
+      "彼ら",
+      "ほら、あの人たちの書斎はきれいに片付いているね。"
+    ],
+    "fr": [
+      "ils",
+      "Regarde comme leur bureau est propre et bien rangé."
+    ]
+  },
+  "wuu-3428b1c7": {
+    "es": [
+      "puerta",
+      "Abre la ventana y apaga el aire acondicionado."
+    ],
+    "ja": [
+      "ドア",
+      "窓を開けて、エアコンを消して。"
+    ],
+    "fr": [
+      "porte",
+      "Ouvre la fenêtre et coupe la climatisation."
+    ]
+  },
+  "wuu-f724b6d8": {
+    "es": [
+      "nosotros",
+      "Estos libros son nuestros."
+    ],
+    "ja": [
+      "私たち",
+      "この本は私たちのものです。"
+    ],
+    "fr": [
+      "nous",
+      "Ces livres sont à nous."
+    ]
+  },
+  "wuu-81fe80c0": {
+    "es": [
+      "ordenador",
+      "¿Es tuyo este ordenador?"
+    ],
+    "ja": [
+      "パソコン",
+      "このパソコンはあなたのですか。"
+    ],
+    "fr": [
+      "ordinateur",
+      "Cet ordinateur est à toi ?"
+    ]
+  },
+  "wuu-4ade0b12": {
+    "es": [
+      "mano",
+      "No encuentro mi teléfono. ¿Qué hago?"
+    ],
+    "ja": [
+      "手",
+      "携帯が見つかりません。どうしましょう。"
+    ],
+    "fr": [
+      "main",
+      "Je ne trouve plus mon téléphone. Qu’est-ce que je fais ?"
+    ]
+  },
+  "wuu-be709440": {
+    "es": [
+      "bebida",
+      "¿Qué le gustaría beber?"
+    ],
+    "ja": [
+      "飲み物",
+      "何をお飲みになりますか。"
+    ],
+    "fr": [
+      "boisson",
+      "Qu’est-ce que vous aimeriez boire ?"
+    ]
+  },
+  "wuu-a35b4b42": {
+    "es": [
+      "comer",
+      "¿Te apetece comer algo?"
+    ],
+    "ja": [
+      "食べる",
+      "何か軽く食べる？"
+    ],
+    "fr": [
+      "manger",
+      "Tu veux manger un petit quelque chose ?"
+    ]
+  },
+  "wuu-47b3760b": {
+    "es": [
+      "café",
+      "¿Prefieres té o café?"
+    ],
+    "ja": [
+      "コーヒー",
+      "お茶とコーヒー、どちらがいいですか。"
+    ],
+    "fr": [
+      "café",
+      "Tu préfères du thé ou du café ?"
+    ]
+  },
+  "wuu-de977b26": {
+    "es": [
+      "cama",
+      "Me levanto a las seis todos los días."
+    ],
+    "ja": [
+      "ベッド",
+      "毎日六時に起きます。"
+    ],
+    "fr": [
+      "lit",
+      "Je me lève tous les jours à six heures."
+    ]
+  },
+  "wuu-910d5326": {
+    "es": [
+      "estar haciendo algo",
+      "Estoy usando el ordenador."
+    ],
+    "ja": [
+      "している",
+      "パソコンを使っています。"
+    ],
+    "fr": [
+      "être en train de",
+      "Je suis en train d’utiliser l’ordinateur."
+    ]
+  },
+  "wuu-4e4221fe": {
+    "es": [
+      "desayuno",
+      "Me visto y luego desayuno."
+    ],
+    "ja": [
+      "朝ごはん",
+      "服を着てから朝ごはんを食べます。"
+    ],
+    "fr": [
+      "petit déjeuner",
+      "Je m’habille, puis je prends mon petit déjeuner."
+    ]
+  },
+  "wuu-74ecf09c": {
+    "es": [
+      "recibo",
+      "¿Podría hacerme una factura?"
+    ],
+    "ja": [
+      "領収書",
+      "領収書を発行していただけますか。"
+    ],
+    "fr": [
+      "reçu",
+      "Pourriez-vous me faire une facture ?"
+    ]
+  },
+  "wuu-ae2a3932": {
+    "es": [
+      "té",
+      "Quisiera un vaso de té negro con hielo."
+    ],
+    "ja": [
+      "お茶",
+      "アイスティーを一杯お願いします。"
+    ],
+    "fr": [
+      "thé",
+      "Je voudrais un verre de thé noir glacé."
+    ]
+  },
+  "wuu-0e7fbf45": {
+    "es": [
+      "gracias",
+      "¿Me deja pasar, por favor?"
+    ],
+    "ja": [
+      "ありがとう",
+      "すみません、通していただけますか。"
+    ],
+    "fr": [
+      "merci",
+      "Vous pourriez me laisser passer, s’il vous plaît ?"
+    ]
+  },
+  "wuu-cb0846c2": {
+    "es": [
+      "olvidar",
+      "Ah, acabo de acordarme. No olvides tu documento de identidad."
+    ],
+    "ja": [
+      "忘れる",
+      "あ、今思い出した。身分証を忘れないでね。"
+    ],
+    "fr": [
+      "oublier",
+      "Ah, je viens de m’en souvenir. N’oublie pas ta carte d’identité."
+    ]
+  },
+  "wuu-fb359e00": {
+    "es": [
+      "tren",
+      "El tren está a punto de salir. Todavía llegamos justo a tiempo."
+    ],
+    "ja": [
+      "列車",
+      "列車がもうすぐ出ます。ぎりぎり間に合いそうです。"
+    ],
+    "fr": [
+      "train",
+      "Le train va bientôt partir. On peut encore l’attraper de justesse."
+    ]
+  },
+  "wuu-1c510e28": {
+    "es": [
+      "ruta",
+      "Toma el autobús 548 dos paradas y luego cambia a la línea 2 del metro."
+    ],
+    "ja": [
+      "路線",
+      "五四八番のバスに二停留所乗ってから、地下鉄二号線に乗り換えてください。"
+    ],
+    "fr": [
+      "ligne",
+      "Prenez le bus 548 sur deux arrêts, puis prenez la ligne 2 du métro."
+    ]
+  },
+  "wuu-67c06e5f": {
+    "es": [
+      "baño",
+      "Perdone, ¿hay un baño cerca?"
+    ],
+    "ja": [
+      "トイレ",
+      "すみません、この近くにトイレはありますか。"
+    ],
+    "fr": [
+      "toilettes",
+      "Excusez-moi, y a-t-il des toilettes près d’ici ?"
+    ]
+  },
+  "wuu-bc23cbdf": {
+    "es": [
+      "calle",
+      "Hay una tienda de conveniencia al otro lado de la calle, en diagonal."
+    ],
+    "ja": [
+      "道",
+      "道の斜め向かいにコンビニがあります。"
+    ],
+    "fr": [
+      "rue",
+      "Il y a une supérette de l’autre côté de la rue, en diagonale."
+    ]
+  },
+  "wuu-a4700ab7": {
+    "es": [
+      "banco",
+      "Allí hay una cabina telefónica y de este lado hay un banco. ¿Los ves?"
+    ],
+    "ja": [
+      "銀行",
+      "あそこに電話ボックスがあって、こちら側に銀行があります。見えますか。"
+    ],
+    "fr": [
+      "banque",
+      "Il y a une cabine téléphonique là-bas et une banque de ce côté-ci. Tu les vois ?"
+    ]
+  },
+  "wuu-d13e51f3": {
+    "es": [
+      "todo recto",
+      "Sigo todo recto, ¿verdad?"
+    ],
+    "ja": [
+      "まっすぐ",
+      "このまままっすぐ行けばいいんですよね。"
+    ],
+    "fr": [
+      "tout droit",
+      "Je continue tout droit, c’est bien ça ?"
+    ]
+  },
+  "wuu-bd76684d": {
+    "es": [
+      "ir",
+      "Gira a la derecha, cruza la calle y está un poco más adelante."
+    ],
+    "ja": [
+      "行く",
+      "右に曲がって道を渡ると、すぐ先です。"
+    ],
+    "fr": [
+      "aller",
+      "Tourne à droite, traverse la rue et c’est juste devant."
+    ]
+  },
+  "wuu-90fca1f6": {
+    "es": [
+      "pequeño",
+      "Ve hasta el callejón de este lado y gira a la izquierda."
+    ],
+    "ja": [
+      "小さい",
+      "こちら側の小さな路地まで行って、左に曲がってください。"
+    ],
+    "fr": [
+      "petit",
+      "Va jusqu’à la petite ruelle de ce côté-ci et tourne à gauche."
+    ]
+  },
+  "wuu-dffbae09": {
+    "es": [
+      "mapa",
+      "¿Dónde estoy ahora en el mapa?"
+    ],
+    "ja": [
+      "地図",
+      "地図で見ると、今どこにいますか。"
+    ],
+    "fr": [
+      "carte",
+      "Où suis-je sur la carte, maintenant ?"
+    ]
+  },
+  "wuu-e04b96dd": {
+    "es": [
+      "aquí",
+      "De aquí a allí hay muy poca distancia."
+    ],
+    "ja": [
+      "ここ",
+      "ここからあそこまではとても近いです。"
+    ],
+    "fr": [
+      "ici",
+      "D’ici à là-bas, c’est tout près."
+    ]
+  },
+  "wuu-6e2a72c6": {
+    "es": [
+      "aquí",
+      "Toma el metro en la esquina de aquí."
+    ],
+    "ja": [
+      "ここ",
+      "ここの角で地下鉄に乗ってください。"
+    ],
+    "fr": [
+      "ici",
+      "Prenez le métro au coin, ici."
+    ]
+  },
+  "wuu-105e270d": {
+    "es": [
+      "venir",
+      "¡Sígueme!"
+    ],
+    "ja": [
+      "来る",
+      "ついてきて！"
+    ],
+    "fr": [
+      "venir",
+      "Suis-moi !"
+    ]
+  },
+  "wuu-d2cd166a": {
+    "es": [
+      "ir",
+      "¡Ve un poco más allá!"
+    ],
+    "ja": [
+      "行く",
+      "もう少し先に行って！"
+    ],
+    "fr": [
+      "aller",
+      "Va un peu plus loin !"
+    ]
+  },
+  "wuu-4ba86a1e": {
+    "es": [
+      "lento",
+      "Poco a poco nos van alcanzando."
+    ],
+    "ja": [
+      "遅い",
+      "あの人たちがゆっくり追いついてきています。"
+    ],
+    "fr": [
+      "lent",
+      "Ils nous rattrapent petit à petit."
+    ]
+  },
+  "wuu-27216a33": {
+    "es": [
+      "por favor",
+      "Firme aquí, por favor."
+    ],
+    "ja": [
+      "お願いします",
+      "ここに署名をお願いします。"
+    ],
+    "fr": [
+      "s’il vous plaît",
+      "Signez ici, s’il vous plaît."
+    ]
+  },
+  "wuu-31a878a4": {
+    "es": [
+      "coger",
+      "Barre el suelo con una escoba."
+    ],
+    "ja": [
+      "取る",
+      "ほうきで床を掃いてください。"
+    ],
+    "fr": [
+      "prendre",
+      "Balaie le sol avec un balai."
+    ]
+  },
+  "wuu-38cd01c8": {
+    "es": [
+      "persona",
+      "Si no puedes levantarlo, llama a más gente para que te ayude."
+    ],
+    "ja": [
+      "人",
+      "持ち上げられなければ、もう何人か呼んで手伝ってもらって。"
+    ],
+    "fr": [
+      "personne",
+      "Si tu n’arrives pas à le soulever, demande à quelques autres personnes de t’aider."
+    ]
+  },
+  "wuu-de3fde52": {
+    "es": [
+      "lento",
+      "¿Por qué vas tan despacio?"
+    ],
+    "ja": [
+      "遅い",
+      "どうしてそんなに遅いの？"
+    ],
+    "fr": [
+      "lent",
+      "Pourquoi es-tu si lent ?"
+    ]
+  },
+  "wuu-4e55cd99": {
+    "es": [
+      "claro",
+      "¡Qué lago tan largo y qué clara está el agua!"
+    ],
+    "ja": [
+      "澄んでいる",
+      "なんて細長い湖なんだろう。水もすごく澄んでいるね！"
+    ],
+    "fr": [
+      "limpide",
+      "Quel lac tout en longueur, et comme l’eau est limpide !"
+    ]
+  },
+  "wuu-3b1d5eb3": {
+    "es": [
+      "pequeño",
+      "Mira, los dos de abajo son mucho más pequeños."
+    ],
+    "ja": [
+      "小さい",
+      "ほら、下の二つはずっと小さいよ。"
+    ],
+    "fr": [
+      "petit",
+      "Regarde, les deux du bas sont beaucoup plus petits."
+    ]
+  },
+  "wuu-3ee972c9": {
+    "es": [
+      "hacer",
+      "¿Qué estás haciendo ahora?"
+    ],
+    "ja": [
+      "する",
+      "今何をしていますか。"
+    ],
+    "fr": [
+      "faire",
+      "Qu’est-ce que tu fais en ce moment ?"
+    ]
+  },
+  "wuu-7f8c7440": {
+    "es": [
+      "dónde",
+      "¿Dónde vives?"
+    ],
+    "ja": [
+      "どこ",
+      "どこに住んでいますか。"
+    ],
+    "fr": [
+      "où",
+      "Où habites-tu ?"
+    ]
+  },
+  "wuu-df2e6278": {
+    "es": [
+      "perdón",
+      "Perdone, ¿qué hora es?"
+    ],
+    "ja": [
+      "すみません",
+      "すみません、今何時ですか。"
+    ],
+    "fr": [
+      "pardon",
+      "Excusez-moi, quelle heure est-il ?"
+    ]
+  },
+  "wuu-28a90bc1": {
+    "es": [
+      "comer",
+      "Comí allí una vez hace dos años."
+    ],
+    "ja": [
+      "食べる",
+      "二年前にそこで一度食べました。"
+    ],
+    "fr": [
+      "manger",
+      "J’y ai mangé une fois il y a deux ans."
+    ]
+  },
+  "wuu-21042259": {
+    "es": [
+      "pescado",
+      "¿Has comido sashimi alguna vez?"
+    ],
+    "ja": [
+      "魚",
+      "刺身を食べたことがありますか。"
+    ],
+    "fr": [
+      "poisson",
+      "As-tu déjà mangé du sashimi ?"
+    ]
+  },
+  "wuu-177382fa": {
+    "es": [
+      "mañana",
+      "Mañana tienes que venir aquí a las nueve."
+    ],
+    "ja": [
+      "明日",
+      "明日九時にここに来てください。"
+    ],
+    "fr": [
+      "demain",
+      "Tu dois venir ici demain à neuf heures."
+    ]
+  },
+  "wuu-5d5401b1": {
+    "es": [
+      "esperar",
+      "Ya llevo media hora esperando."
+    ],
+    "ja": [
+      "待つ",
+      "もう三十分待っています。"
+    ],
+    "fr": [
+      "attendre",
+      "Ça fait déjà une demi-heure que j’attends."
+    ]
+  },
+  "wuu-24a84c3d": {
+    "es": [
+      "comer",
+      "Nunca lo he comido."
+    ],
+    "ja": [
+      "食べる",
+      "それはまだ食べたことがありません。"
+    ],
+    "fr": [
+      "manger",
+      "Je n’en ai jamais mangé."
+    ]
+  },
+  "wuu-339eb646": {
+    "es": [
+      "mañana",
+      "¿Hará buen tiempo mañana?"
+    ],
+    "ja": [
+      "明日",
+      "明日は天気がいいでしょうか。"
+    ],
+    "fr": [
+      "demain",
+      "Fera-t-il beau demain ?"
+    ]
+  },
+  "wuu-e21f9431": {
+    "es": [
+      "yo",
+      "Por supuesto que estoy de acuerdo."
+    ],
+    "ja": [
+      "私",
+      "もちろん賛成です。"
+    ],
+    "fr": [
+      "je",
+      "Bien sûr que je suis d’accord."
+    ]
+  },
+  "wuu-c2719223": {
+    "es": [
+      "bueno",
+      "La verdad es que me parece bastante bueno."
+    ],
+    "ja": [
+      "良い",
+      "実は、なかなかいいと思います。"
+    ],
+    "fr": [
+      "bon",
+      "En fait, je trouve que c’est plutôt bien."
+    ]
+  },
+  "wuu-9d4397e9": {
+    "es": [
+      "pintura al óleo",
+      "Me gusta pintar al óleo, pero no quiero dedicarme a ello."
+    ],
+    "ja": [
+      "油絵",
+      "油絵を描くのは好きですが、仕事にしたいとは思いません。"
+    ],
+    "fr": [
+      "peinture à l’huile",
+      "J’aime peindre à l’huile, mais je ne veux pas en faire mon métier."
+    ]
+  },
+  "wuu-302f163a": {
+    "es": [
+      "saber",
+      "No lo sé muy bien."
+    ],
+    "ja": [
+      "知る",
+      "よく分かりません。"
+    ],
+    "fr": [
+      "savoir",
+      "Je ne sais pas trop."
+    ]
+  },
+  "wuu-71def581": {
+    "es": [
+      "demasiado",
+      "Seguro que olvidé el paraguas, pero ya es demasiado tarde."
+    ],
+    "ja": [
+      "過ぎる",
+      "傘を忘れたのは間違いないけど、もう遅すぎる。"
+    ],
+    "fr": [
+      "trop",
+      "J’ai bien oublié le parapluie, mais maintenant il est trop tard."
+    ]
+  },
+  "wuu-5d19ef63": {
+    "es": [
+      "hacer",
+      "¿Apruebas lo que hicieron?"
+    ],
+    "ja": [
+      "する",
+      "あの人たちがしたことに賛成ですか。"
+    ],
+    "fr": [
+      "faire",
+      "Tu approuves ce qu’ils ont fait ?"
+    ]
+  },
+  "wuu-4cb35dd6": {
+    "es": [
+      "mejor",
+      "¿Cuál de estos dos te parece mejor?"
+    ],
+    "ja": [
+      "良い",
+      "この二つのうち、どちらがいいと思いますか。"
+    ],
+    "fr": [
+      "meilleur",
+      "Lequel de ces deux te semble le meilleur ?"
+    ]
+  },
+  "wuu-5f9c636d": {
+    "es": [
+      "caluroso",
+      "¿Por qué hace cada día más calor últimamente?"
+    ],
+    "ja": [
+      "暑い",
+      "最近、どうして日に日に暑くなっているんだろう。"
+    ],
+    "fr": [
+      "chaud",
+      "Pourquoi fait-il de plus en plus chaud ces derniers temps ?"
+    ]
+  },
+  "wuu-1d472373": {
+    "es": [
+      "precio",
+      "Está un poco más de moda, ¡pero es demasiado caro!"
+    ],
+    "ja": [
+      "値段",
+      "少しおしゃれだけど、高すぎるよ！"
+    ],
+    "fr": [
+      "prix",
+      "C’est un peu plus à la mode, mais c’est trop cher !"
+    ]
+  },
+  "wuu-4919f049": {
+    "es": [
+      "hijo",
+      "Compré comida, preparé la cena y esperé a que mi hijo viniera a comer."
+    ],
+    "ja": [
+      "息子",
+      "買い物をして夕食を作り、息子が食べに来るのを待ちました。"
+    ],
+    "fr": [
+      "fils",
+      "J’ai fait les courses, préparé le dîner et attendu que mon fils vienne manger."
+    ]
+  },
+  "wuu-3f88293e": {
+    "es": [
+      "empezar",
+      "Cuando llegamos, ya habían empezado a bailar."
+    ],
+    "ja": [
+      "始める",
+      "私たちが着いた時には、もう踊り始めていました。"
+    ],
+    "fr": [
+      "commencer",
+      "Quand nous sommes arrivés, ils avaient déjà commencé à danser."
+    ]
+  },
+  "wuu-3148aa5a": {
+    "es": [
+      "llamar por teléfono",
+      "¡Apareció mi teléfono! Alguien me llamó para decirme que fuera a recogerlo."
+    ],
+    "ja": [
+      "電話する",
+      "携帯が見つかりました。拾った人から取りに来るよう電話がありました！"
+    ],
+    "fr": [
+      "téléphoner",
+      "On a retrouvé mon téléphone ! Quelqu’un m’a appelé pour me dire de venir le chercher !"
+    ]
+  },
+  "wuu-547930bf": {
+    "es": [
+      "mañana",
+      "Me voy mañana, pero todavía no he hecho la maleta."
+    ],
+    "ja": [
+      "明日",
+      "明日出発するのに、まだ荷造りをしていません。"
+    ],
+    "fr": [
+      "demain",
+      "Je pars demain, mais je n’ai toujours pas fait ma valise."
+    ]
+  },
+  "wuu-548433e1": {
+    "es": [
+      "conducir",
+      "Ayer hacía muy buen tiempo, así que decidimos salir en coche."
+    ],
+    "ja": [
+      "車を運転する",
+      "昨日はいい天気だったので、車で出かけることにしました。"
+    ],
+    "fr": [
+      "conduire",
+      "Il faisait très beau hier, alors nous avons décidé de sortir en voiture."
+    ]
+  },
+  "wuu-cf7108d9": {
+    "es": [
+      "casa",
+      "Si tu nueva casa está lista, iré a ayudarte con la mudanza."
+    ],
+    "ja": [
+      "家",
+      "新しい家の準備ができたなら、引っ越しを手伝いに行きます。"
+    ],
+    "fr": [
+      "maison",
+      "Si ton nouveau logement est prêt, je viendrai t’aider à déménager."
+    ]
+  },
+  "wuu-6d5968b0": {
+    "es": [
+      "despertarse",
+      "Normalmente me despierto muy temprano."
+    ],
+    "ja": [
+      "目が覚める",
+      "たいてい、とても早く目が覚めます。"
+    ],
+    "fr": [
+      "se réveiller",
+      "D’habitude, je me réveille très tôt."
+    ]
+  },
+  "wuu-0d481e01": {
+    "es": [
+      "largo",
+      "Hace mucho que no hago ejercicio."
+    ],
+    "ja": [
+      "長い",
+      "長いこと運動していません。"
+    ],
+    "fr": [
+      "long",
+      "Cela fait longtemps que je n’ai pas fait de sport."
+    ]
+  },
+  "wuu-7adf5802": {
+    "es": [
+      "tú",
+      "Si no me lo hubieras recordado, jamás se me habría ocurrido."
+    ],
+    "ja": [
+      "あなた",
+      "思い出させてくれなかったら、全然思いつかなかったでしょう。"
+    ],
+    "fr": [
+      "tu",
+      "Si tu ne me l’avais pas rappelé, je n’y aurais jamais pensé."
+    ]
+  }
+}

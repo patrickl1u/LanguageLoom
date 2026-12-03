@@ -1,0 +1,3 @@
+# IndexTTS2 application source. Keep this full commit SHA aligned with
+# INDEXTTS_SOURCE_REVISION in the deployment overlays.
+git+https://github.com/index-tts/index-tts.git@5ad340363609b81c16858b8aeff9c3d777886e20#egg=indextts

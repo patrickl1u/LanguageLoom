@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Anki Setup</title>
+    <link rel="stylesheet" href="/static/style.css">
+    {% if active_session %}<script type="module" src="/static/anki_registration_vnc.js"></script>{% endif %}
+    {% if onboarding %}<script type="module" src="/static/registration_queue.js"></script>{% endif %}
+  </head>
+  <body>
+    <header class="topbar">
+      <span class="brand">Anki Setup</span>
+    </header>
+    <main>
+      {% if message %}<p class="message" role="status">{{ message }}</p>{% endif %}
+      {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+      <section class="panel stack" data-registration-status-root data-registration-status-url="/setup/status" data-registration-status-state="{{ registration_status_state }}" data-registration-status-poll-seconds="{{ registration_status_poll_seconds if onboarding else 5 }}">
+        {% if not onboarding %}
+        <h1>Session unavailable</h1>
+        <p>Return to Discord and run <code>/setup</code> for a new private link.</p>
+        {% else %}
+        <h1>{{ onboarding.display_name }}</h1>
+        <p class="muted">Discord {{ onboarding.discord_user_id }} · {{ onboarding.status }}</p>
+
+        {% if onboarding.status == "approved" %}
+        <form method="post" action="/setup/language" class="stack">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <label>Initial language
+            <select name="language_pack_id" required>
+              {% for language in languages %}
+              <option value="{{ language.language_pack_id }}">{{ language.display_name }}</option>
+              {% endfor %}
+            </select>
+          </label>
+          <label>Deck name
+            <input name="deck_name" placeholder="Uses the language default">
+          </label>
+          <button type="submit">Continue</button>
+        </form>
+        {% elif onboarding.status == "configuring" %}
+          <dl>
+            <div><dt>Language</dt><dd>{{ onboarding.selected_language_pack_id }}</dd></div>
+            <div><dt>Deck</dt><dd>{{ target.deck_name }}</dd></div>
+            <div><dt>Note type</dt><dd>{{ target.model_name }}</dd></div>
+          </dl>
+          {% if active_session %}
+          <div id="registration-vnc-screen" class="vnc-screen" data-vnc-ws="{{ vnc_ws_path }}" data-vnc-timeout-seconds="{{ vnc_session_timeout_seconds }}">
+            <span data-vnc-status>Connecting...</span>
+          </div>
+          <form method="post" action="/setup/registration/finish">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+            <button type="submit">Save AnkiWeb Login and Start Sync</button>
+          </form>
+          <form method="post" action="/setup/registration/cancel">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+            <button type="submit" class="danger">Cancel Registration Session</button>
+          </form>
+          {% elif registration_admission and registration_admission.state == "turn_ready" %}
+          <p role="status" data-registration-status>A registration desktop is ready. Accept within {{ registration_admission.seconds_remaining }} seconds; your five-minute login timer starts only after acceptance.</p>
+          <form method="post" action="/setup/registration/accept">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+            <button type="submit">Accept Turn and Open AnkiWeb Login</button>
+          </form>
+          <form method="post" action="/setup/registration/cancel">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+            <button type="submit" class="secondary">Leave Queue</button>
+          </form>
+          {% elif registration_admission and registration_admission.state == "waiting" %}
+          <p role="status" data-registration-status>Waiting for a registration desktop. Queue position: {{ registration_admission.position }}.</p>
+          <p class="muted">Keep this page open so your place remains active.</p>
+          <form method="post" action="/setup/registration/cancel">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+            <button type="submit" class="secondary">Leave Queue</button>
+          </form>
+          {% else %}
+          <form method="post" action="/setup/registration/start">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+            <button type="submit">Open AnkiWeb Login</button>
+          </form>
+          {% endif %}
+        {% elif onboarding.status == "syncing" %}
+        <h2>Provisioning</h2>
+        <p data-registration-status>Sync status: {{ onboarding.sync_status or "queued" }}</p>
+        {% if onboarding.sync_error %}
+        <p class="error" role="alert">{{ onboarding.sync_error }}</p>
+        <form method="post" action="/setup/sync">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <button type="submit">Retry Sync</button>
+        </form>
+        {% endif %}
+        {% elif onboarding.status == "completed" %}
+        <h2>Ready</h2>
+        <p>Your private Anki collection and initial study target are ready.</p>
+        {% else %}
+        <p>This onboarding request is {{ onboarding.status }}.</p>
+        {% endif %}
+        {% endif %}
+      </section>
+    </main>
+  </body>
+</html>

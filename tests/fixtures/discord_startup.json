@@ -1,0 +1,19 @@
+{
+  "ANKI_BUILDER_ENV": "production",
+  "ANKI_BUILDER_RUNTIME_DIR": "/var/lib/anki-builder",
+  "ANKI_BUILDER_DATA_DIR": "/var/lib/anki-builder/data",
+  "ANKI_BUILDER_BOT_READY_FILE": "/tmp/anki-builder/bot-ready",
+  "DISCORD_BOT_TOKEN": "synthetic-startup-probe-never-connect",
+  "DISCORD_COMMAND_SCOPE": "global",
+  "ANKI_DRY_RUN": "false",
+  "ANKI_CONNECT_URL": "http://external.invalid:8765",
+  "ANKI_RUNTIME_GATEWAY_URL": "http://external.invalid:8790",
+  "ANKI_REGISTRATION_INSTANCES_JSON": "[]",
+  "INDEXTTS_ENABLED": "true",
+  "SENSE_AUTO_SPLIT_ENABLED": "true",
+  "SENSE_AUTO_SPLIT_EXPOSURE_MODE": "all_authorized",
+  "SENSE_AUTO_SPLIT_HANLP_MODEL_PATH": "/opt/auto-split/hanlp/bundle",
+  "SENSE_AUTO_SPLIT_OLLAMA_BASE_URL": "http://external.invalid:11434",
+  "CORPUS_SERVICE_URL": "http://external.invalid:8792",
+  "CORPUS_SERVICE_AUTH_TOKEN": "synthetic-startup-probe-never-connect"
+}

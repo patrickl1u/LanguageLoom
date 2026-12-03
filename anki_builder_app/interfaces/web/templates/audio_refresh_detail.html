@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Audio Update · Anki Builder{% endblock %}
+{% block content %}
+<section class="panel stack" data-audio-refresh-root data-audio-refresh-url="{{ status_url }}" data-audio-job-id="{{ job.id }}">
+  <p><a href="/admin/audio-refresh">All audio updates</a></p>
+  <h1>Audio Update</h1>
+  <p>Profile <strong>{{ job.profile_id }}</strong> · Application user {{ job.app_user_id }}</p>
+  <p>Deck: <strong>{{ job.deck_name }}</strong><br>Saved voice: <strong>{{ job.voice }}</strong></p>
+  <dl>
+    <dt>State</dt><dd data-audio-field="state_label">{{ job.state_label }}</dd>
+    <dt>Notes processed / total</dt><dd data-audio-field="notes">{{ job.notes }}</dd>
+    <dt>Audio clips</dt><dd data-audio-field="clips">{{ job.clips }}</dd>
+    <dt>Phase</dt><dd data-audio-field="phase">{{ job.phase }}</dd>
+    <dt>Sync</dt><dd data-audio-field="sync">{{ job.sync }}</dd>
+    <dt>Wait or attention reason</dt><dd data-audio-field="reason">{{ job.reason or "None" }}</dd>
+    <dt>Requested</dt><dd>{{ job.created_at }}</dd>
+    <dt>Updated</dt><dd data-audio-field="updated_at">{{ job.updated_at }}</dd>
+  </dl>
+  <p role="status" data-audio-refresh-status>Refreshing every 5 seconds for up to 15 minutes. Reload this page to continue later.</p>
+  <p>Custom audio is preserved. Cancellation stops future notes and keeps completed updates. The owner can reopen this job using <strong>View audio progress</strong> in Discord profile settings.</p>
+  <p class="muted">Request {{ job.id }} · Saved settings revision {{ job.settings_revision }}</p>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/audio_refresh.js" defer></script>{% endblock %}

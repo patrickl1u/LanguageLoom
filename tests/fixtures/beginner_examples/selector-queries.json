@@ -1,0 +1,247 @@
+[
+  {
+    "id": "q01",
+    "forms": [
+      "喝水"
+    ],
+    "pos": "Verb",
+    "sense": "to drink water",
+    "split": "development",
+    "siblings": [],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q02",
+    "forms": [
+      "吃饭",
+      "喫飯"
+    ],
+    "pos": "Verb",
+    "sense": "to eat a meal",
+    "split": "development",
+    "siblings": [],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q03",
+    "forms": [
+      "朋友"
+    ],
+    "pos": "Noun",
+    "sense": "friend",
+    "split": "development",
+    "siblings": [],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q04",
+    "forms": [
+      "学习",
+      "學習"
+    ],
+    "pos": "Verb",
+    "sense": "to learn; to study",
+    "split": "development",
+    "siblings": [],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q05",
+    "forms": [
+      "喜欢",
+      "喜歡"
+    ],
+    "pos": "Verb",
+    "sense": "to like",
+    "split": "development",
+    "siblings": [],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q06",
+    "forms": [
+      "帮助",
+      "幫助"
+    ],
+    "pos": "Verb",
+    "sense": "to help",
+    "split": "development",
+    "siblings": [],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q07",
+    "forms": [
+      "包容"
+    ],
+    "pos": "Verb",
+    "sense": "to tolerate; to accept differences",
+    "split": "development",
+    "siblings": [],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q08",
+    "forms": [
+      "净土",
+      "淨土",
+      "凈土"
+    ],
+    "pos": "Noun",
+    "sense": "the Buddhist Pure Land",
+    "split": "development",
+    "siblings": [
+      "an unspoiled or peaceful place, figuratively"
+    ],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q09",
+    "forms": [
+      "净土",
+      "淨土",
+      "凈土"
+    ],
+    "pos": "Noun",
+    "sense": "an unspoiled or peaceful place, figuratively",
+    "split": "development",
+    "siblings": [
+      "the Buddhist Pure Land"
+    ],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q10",
+    "forms": [
+      "苹果",
+      "蘋果"
+    ],
+    "pos": "Noun",
+    "sense": "an apple, the fruit",
+    "split": "development",
+    "siblings": [
+      "Apple, the company"
+    ],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q11",
+    "forms": [
+      "苹果",
+      "蘋果"
+    ],
+    "pos": "Noun",
+    "sense": "Apple, the company",
+    "split": "development",
+    "siblings": [
+      "an apple, the fruit"
+    ],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q12",
+    "forms": [
+      "花"
+    ],
+    "pos": "Noun",
+    "sense": "flower",
+    "split": "development",
+    "siblings": [],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q13",
+    "forms": [
+      "开",
+      "開"
+    ],
+    "pos": "Verb",
+    "sense": "to open",
+    "split": "development",
+    "siblings": [],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q14",
+    "forms": [
+      "生气",
+      "生氣"
+    ],
+    "pos": "Verb",
+    "sense": "to become angry",
+    "split": "development",
+    "siblings": [],
+    "definition_provenance": "benchmark query; verify against active dictionary before qualification"
+  },
+  {
+    "id": "q22",
+    "forms": [
+      "胶带",
+      "膠帶"
+    ],
+    "pos": "Noun",
+    "sense": "adhesive tape",
+    "split": "heldout",
+    "siblings": [],
+    "definition_provenance": "local CC-CEDICT snapshot sha256:9e81379e1e53d54cdf04c9e0dba22fdb9e37e23d236dc481b05fa06c5e43eb5e; verify release dictionary at qualification"
+  },
+  {
+    "id": "q23",
+    "forms": [
+      "药膏",
+      "藥膏"
+    ],
+    "pos": "Noun",
+    "sense": "ointment",
+    "split": "heldout",
+    "siblings": [],
+    "definition_provenance": "local CC-CEDICT snapshot sha256:9e81379e1e53d54cdf04c9e0dba22fdb9e37e23d236dc481b05fa06c5e43eb5e; verify release dictionary at qualification"
+  },
+  {
+    "id": "q24",
+    "forms": [
+      "打哈欠"
+    ],
+    "pos": "Verb",
+    "sense": "to yawn",
+    "split": "heldout",
+    "siblings": [],
+    "definition_provenance": "local CC-CEDICT snapshot sha256:9e81379e1e53d54cdf04c9e0dba22fdb9e37e23d236dc481b05fa06c5e43eb5e; verify release dictionary at qualification"
+  },
+  {
+    "id": "q25",
+    "forms": [
+      "洗头",
+      "洗頭"
+    ],
+    "pos": "Verb",
+    "sense": "to wash one's hair",
+    "split": "heldout",
+    "siblings": [],
+    "definition_provenance": "local CC-CEDICT snapshot sha256:9e81379e1e53d54cdf04c9e0dba22fdb9e37e23d236dc481b05fa06c5e43eb5e; verify release dictionary at qualification"
+  },
+  {
+    "id": "q26",
+    "forms": [
+      "刮胡子",
+      "刮鬍子"
+    ],
+    "pos": "Verb",
+    "sense": "to shave",
+    "split": "heldout",
+    "siblings": [],
+    "definition_provenance": "local CC-CEDICT snapshot sha256:9e81379e1e53d54cdf04c9e0dba22fdb9e37e23d236dc481b05fa06c5e43eb5e; verify release dictionary at qualification"
+  },
+  {
+    "id": "q27",
+    "forms": [
+      "牙线",
+      "牙線"
+    ],
+    "pos": "Noun",
+    "sense": "dental floss",
+    "split": "heldout",
+    "siblings": [],
+    "definition_provenance": "local CC-CEDICT snapshot sha256:9e81379e1e53d54cdf04c9e0dba22fdb9e37e23d236dc481b05fa06c5e43eb5e; verify release dictionary at qualification"
+  }
+]

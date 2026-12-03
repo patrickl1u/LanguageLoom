@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Anki Builder{% endblock %}</title>
+    <script src="/static/theme.js"></script>
+    <link rel="stylesheet" href="/static/style.css">
+    {% block head %}{% endblock %}
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="{% if web_acting_user %}/profiles{% else %}/admin/users{% endif %}">Anki Builder</a>
+      <div class="topbar-actions">
+        <nav class="nav" aria-label="Primary">
+          {% if web_acting_user %}<div class="nav-group">
+            <span class="nav-group-label">Study</span>
+            <div class="nav-links">
+              <a href="/profiles">Targets</a>
+              <a href="/addcards">Add Cards</a>
+              <a href="/translate">Translate</a>
+              <a href="/browse">Browse</a>
+            </div>
+          </div>{% endif %}
+          <div class="nav-group">
+            <span class="nav-group-label">Operations</span>
+            <div class="nav-links">
+              <a href="/status">Status</a>
+              <a href="/admin/sync-queue">Sync Queue</a>
+              <a href="/admin/audio-refresh">Audio Updates</a>
+            </div>
+          </div>
+          <div class="nav-group">
+            <span class="nav-group-label">Admin</span>
+            <div class="nav-links">
+              <a href="/admin">Users</a>
+              <a href="/admin/anki-registration">Anki Setup</a>
+            </div>
+          </div>
+        </nav>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark mode">
+          <span id="theme-toggle-label">Dark</span>
+        </button>
+      </div>
+    </header>
+    {% if web_acting_user %}
+    <aside class="acting-user-banner" role="status">
+      <div>
+        Session {{ web_acting_user.session_label }} is acting as
+        {{ web_acting_user.display_name }} ({{ web_acting_user.user_id }}).
+      </div>
+      <form method="post" action="/admin/acting-user/clear">
+        {% include "_csrf_input.html" %}
+        <button type="submit" class="secondary">Clear selection</button>
+      </form>
+    </aside>
+    {% endif %}
+    {% if active_profile %}<aside class="context-bar" aria-label="Active context">
+      <dl>
+        <div><dt>Environment</dt><dd><strong>{{ runtime_environment }}</strong></dd></div>
+        <div><dt>User</dt><dd>{{ web_user_id }}</dd></div>
+        <div><dt>Study target</dt><dd><strong>{{ active_profile.display_name }}</strong> <span class="muted">{{ active_profile.profile_id }}</span></dd></div>
+        <div><dt>Language</dt><dd>{{ active_profile.language_pack_id }}</dd></div>
+        <div><dt>Deck</dt><dd>{{ active_profile.deck_name }}</dd></div>
+        <div><dt>Note type</dt><dd>{{ active_profile.model_name }}</dd></div>
+        <div><dt>Default</dt><dd>{% if active_profile.is_default %}Yes{% else %}No{% endif %}</dd></div>
+      </dl>
+    </aside>{% endif %}
+    <main>
+      {% if message %}<p class="message" role="status">{{ message }}</p>{% endif %}
+      {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+      {% block content %}{% endblock %}
+    </main>
+    {% block scripts %}{% endblock %}
+  </body>
+</html>

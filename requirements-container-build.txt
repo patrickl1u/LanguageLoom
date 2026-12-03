@@ -1,0 +1,6 @@
+# Build backends used for hash-locked source distributions and the pinned
+# IndexTTS source. These are installed before dependency builds so an unknown
+# backend fails closed instead of being resolved dynamically.
+
+hatchling==1.27.0
+setuptools==84.0.0

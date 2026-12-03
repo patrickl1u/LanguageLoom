@@ -1,0 +1,236 @@
+{% extends "base.html" %}
+{% block title %}Admin · Anki Builder{% endblock %}
+{% block content %}
+<section class="panel stack">
+  <h1>Admin</h1>
+
+  <section class="subpanel stack">
+    <h2>Onboarding Requests</h2>
+    <p role="status">New self-service admission is {{ "paused" if onboarding_admission_paused else "open" }}. Active setup and sync work is unaffected.</p>
+    <form method="post" action="/admin/onboarding/admission/{{ 'resume' if onboarding_admission_paused else 'pause' }}">
+      {% include "_csrf_input.html" %}
+      <button type="submit" class="secondary">{{ "Resume New Onboarding" if onboarding_admission_paused else "Pause New Onboarding" }}</button>
+    </form>
+    {% if onboarding_requests %}
+    <div class="table-scroll" role="region" aria-label="Onboarding requests" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th>User</th>
+            <th>Status</th>
+            <th>Initial target</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for item in onboarding_requests %}
+          <tr>
+            <td>
+              <strong>{{ item.display_name }}</strong><br>
+              <span class="muted">{{ item.discord_user_id }}</span>
+            </td>
+            <td>
+              {{ item.status }}
+              {% if item.sync_status %}<div class="muted">sync: {{ item.sync_status }}</div>{% endif %}
+              {% if item.sync_error %}<div>{{ item.sync_error }}</div>{% endif %}
+            </td>
+            <td>
+              {{ item.selected_language_pack_id or "not selected" }}
+              {% if item.target_id %}<div class="muted">{{ item.target_id }}</div>{% endif %}
+            </td>
+            <td>
+              <div class="actions">
+                <form method="post" action="/admin/onboarding/{{ item.app_user_id }}/approve">
+                  {% include "_csrf_input.html" %}
+                  <button type="submit" {% if item.status not in ("requested", "denied") %}disabled{% endif %}>Approve</button>
+                </form>
+                <form method="post" action="/admin/onboarding/{{ item.app_user_id }}/deny">
+                  {% include "_csrf_input.html" %}
+                  <button type="submit" class="danger" {% if item.status not in ("requested", "approved") %}disabled{% endif %}>Deny</button>
+                </form>
+              </div>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <p class="muted">No onboarding requests.</p>
+    {% endif %}
+  </section>
+
+  <section class="subpanel stack">
+    <h2>Acting User</h2>
+    <p class="muted">Select the registered user whose study data this browser session should access.</p>
+    <form method="post" action="/admin/acting-user" class="actions">
+      {% include "_csrf_input.html" %}
+      <label class="grow">Act as
+        <select name="user_id">
+          {% for row in users %}
+          <option value="{{ row.user_id }}" {% if row.is_effective %}selected{% endif %}>
+            {{ row.display_name }} ({{ row.user_id }})
+          </option>
+          {% endfor %}
+        </select>
+      </label>
+      <button type="submit" {% if not users %}disabled{% endif %}>Select user</button>
+    </form>
+    {% if web_acting_user %}
+    <form method="post" action="/admin/acting-user/clear">
+      {% include "_csrf_input.html" %}
+      <button type="submit" class="secondary">Clear selection</button>
+    </form>
+    {% endif %}
+  </section>
+
+  <section class="subpanel stack">
+    <h2>Users</h2>
+    <div class="actions">
+      <form method="post" action="/admin/users" class="actions grow">
+        {% include "_csrf_input.html" %}
+        <label>User ID
+          <input name="user_id" inputmode="numeric" required>
+        </label>
+        <label>Name
+          <input name="display_name" placeholder="Optional">
+        </label>
+        <button type="submit">Add User</button>
+      </form>
+      <form method="post" action="/admin/sync-all">
+        {% include "_csrf_input.html" %}
+        <button type="submit">Sync All Registered Users</button>
+      </form>
+    </div>
+    <div class="table-scroll" role="region" aria-label="Users and study targets" tabindex="0">
+    <table class="admin-users-table">
+      <thead>
+        <tr>
+          <th>User</th>
+          <th>Registered Account</th>
+          <th>Anki Endpoints</th>
+          <th>Study Targets</th>
+          <th>Sync Jobs</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in users %}
+        <tr>
+          <td>
+            <strong>{{ row.display_name }}</strong><br>
+            <span class="muted">{{ row.user_id }}</span>
+            {% if row.is_effective %}<div>effective user</div>{% endif %}
+            <div class="muted">{{ row.status }}</div>
+            <div>Selected: {{ row.selected_profile_id }}</div>
+            <form method="post" action="/admin/users/{{ row.user_id }}/name" class="inline-form">
+              {% include "_csrf_input.html" %}
+              <label>Name
+                <input name="display_name" value="{{ row.display_name }}">
+              </label>
+              <button type="submit" class="secondary">Save</button>
+            </form>
+            <form method="post" action="/admin/users/{{ row.user_id }}/discord-id" class="inline-form">
+              {% include "_csrf_input.html" %}
+              <label>Discord ID
+                <input name="discord_user_id" value="{{ row.user_id }}">
+              </label>
+              <button type="submit" class="secondary">Update</button>
+            </form>
+          </td>
+          <td>
+            {% if row.registered_account %}
+            <strong>{{ row.registered_account.display_label or row.user_id }}</strong><br>
+            <span class="muted">{{ row.registered_account.registration_status }}</span>
+            {% if row.registered_account.sync_status %}
+            <div>Current sync status: {{ row.registered_account.sync_status }}</div>
+            <div>Last successful collection sync: {{ row.registered_account.last_successful_sync_at or "Not recorded" }}</div>
+            <div>Last sync activity (may be an attempt or queue update): {{ row.registered_account.last_sync_at or "Not recorded" }}</div>
+            {% endif %}
+            {% if row.registered_account.last_sync_error %}
+            <div>{{ row.registered_account.last_sync_error }}</div>
+            {% endif %}
+            {% else %}
+            <span class="muted">not registered</span>
+            {% endif %}
+          </td>
+          <td>
+            {% if row.endpoints %}
+            {% for endpoint in row.endpoints %}
+            <div class="profile-summary">
+              <strong>{{ endpoint.display_label or endpoint.account_id }}</strong>
+              <span class="muted">{{ endpoint.account_id }}</span><br>
+              {{ endpoint.anki_connect_url }} · {{ endpoint.registration_status }}
+            </div>
+            {% endfor %}
+            {% else %}
+            <span class="muted">none</span>
+            {% endif %}
+          </td>
+          <td>
+            {% if row.targets %}
+            {% for target in row.targets %}
+            <div class="profile-summary">
+              <strong>{{ target.display_name }}</strong>
+              <span class="muted">{{ target.profile_id }}</span><br>
+              {{ target.language_pack_id }} · {{ target.deck_name }} · {{ target.model_name }}
+              {% if target.lookup_deck_name %}<div class="muted">Lookup: {{ target.lookup_deck_name }}</div>{% endif %}
+              <form method="post" action="/admin/users/{{ row.user_id }}/targets/{{ target.profile_id }}/delete" class="stack">
+                {% include "_csrf_input.html" %}
+                <label>Delete target confirmation
+                  <input name="confirm_target_id" placeholder="{{ target.profile_id }}" autocomplete="off" required>
+                </label>
+                <button type="submit" class="danger">Delete Target</button>
+              </form>
+            </div>
+            {% endfor %}
+            {% else %}
+            <span class="muted">none</span>
+            {% endif %}
+          </td>
+          <td>
+            {% if row.jobs %}
+            {% for job in row.jobs %}
+            <div class="profile-summary">
+              <strong>{{ job.status }}</strong>
+              <span class="muted">{{ job.id }}</span><br>
+              profiles {{ job.profile_count }} ·
+              attempts {{ job.attempts }}/{{ job.max_attempts }}
+              {% if job.error_text %}<div>{{ job.error_text }}</div>{% endif %}
+            </div>
+            {% endfor %}
+            {% else %}
+            <span class="muted">none</span>
+            {% endif %}
+          </td>
+          <td>
+            <div class="stack">
+              <form method="post" action="/admin/users/{{ row.user_id }}/sync">
+                {% include "_csrf_input.html" %}
+                <button type="submit" {% if not row.registered_account %}disabled{% endif %}>Sync User</button>
+              </form>
+              <a class="button secondary" href="/admin/users/{{ row.user_id }}/settings/export">Export Settings</a>
+              <form method="post" action="/admin/users/{{ row.user_id }}/settings/import" enctype="multipart/form-data" class="stack">
+                {% include "_csrf_input.html" %}
+                <label>Import Settings
+                  <input type="file" name="settings" accept="application/json,.json" required>
+                </label>
+                <button type="submit" class="secondary">Import</button>
+              </form>
+              <form method="post" action="/admin/users/{{ row.user_id }}/delete" class="stack">
+                {% include "_csrf_input.html" %}
+                <label>Delete confirmation
+                  <input name="confirm_user_id" placeholder="{{ row.user_id }}">
+                </label>
+                <button type="submit" class="danger">Delete User</button>
+              </form>
+            </div>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    </div>
+  </section>
+</section>
+{% endblock %}

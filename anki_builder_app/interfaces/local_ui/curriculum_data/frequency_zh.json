@@ -1,0 +1,2506 @@
+{
+  "language": "zh",
+  "source_id": "frequencywords-2018-zh_cn",
+  "items": [
+    {
+      "rank": 1,
+      "wordform": "的",
+      "count": 3957141
+    },
+    {
+      "rank": 2,
+      "wordform": "我",
+      "count": 3669472
+    },
+    {
+      "rank": 3,
+      "wordform": "你",
+      "count": 3282942
+    },
+    {
+      "rank": 4,
+      "wordform": "了",
+      "count": 2141739
+    },
+    {
+      "rank": 5,
+      "wordform": "是",
+      "count": 1670639
+    },
+    {
+      "rank": 6,
+      "wordform": "在",
+      "count": 1023023
+    },
+    {
+      "rank": 7,
+      "wordform": "他",
+      "count": 904210
+    },
+    {
+      "rank": 8,
+      "wordform": "我们",
+      "count": 827393
+    },
+    {
+      "rank": 9,
+      "wordform": "不",
+      "count": 725410
+    },
+    {
+      "rank": 10,
+      "wordform": "吗",
+      "count": 652753
+    },
+    {
+      "rank": 11,
+      "wordform": "好",
+      "count": 558010
+    },
+    {
+      "rank": 12,
+      "wordform": "什么",
+      "count": 534934
+    },
+    {
+      "rank": 13,
+      "wordform": "有",
+      "count": 511680
+    },
+    {
+      "rank": 14,
+      "wordform": "就",
+      "count": 504482
+    },
+    {
+      "rank": 15,
+      "wordform": "吧",
+      "count": 502836
+    },
+    {
+      "rank": 16,
+      "wordform": "她",
+      "count": 488294
+    },
+    {
+      "rank": 17,
+      "wordform": "这",
+      "count": 440271
+    },
+    {
+      "rank": 18,
+      "wordform": "知道",
+      "count": 437631
+    },
+    {
+      "rank": 19,
+      "wordform": "说",
+      "count": 413852
+    },
+    {
+      "rank": 20,
+      "wordform": "都",
+      "count": 413654
+    },
+    {
+      "rank": 21,
+      "wordform": "去",
+      "count": 370927
+    },
+    {
+      "rank": 22,
+      "wordform": "很",
+      "count": 365403
+    },
+    {
+      "rank": 23,
+      "wordform": "啊",
+      "count": 358257
+    },
+    {
+      "rank": 24,
+      "wordform": "要",
+      "count": 352653
+    },
+    {
+      "rank": 25,
+      "wordform": "也",
+      "count": 336670
+    },
+    {
+      "rank": 26,
+      "wordform": "他们",
+      "count": 330294
+    },
+    {
+      "rank": 27,
+      "wordform": "和",
+      "count": 323973
+    },
+    {
+      "rank": 28,
+      "wordform": "那",
+      "count": 323364
+    },
+    {
+      "rank": 29,
+      "wordform": "想",
+      "count": 317123
+    },
+    {
+      "rank": 30,
+      "wordform": "人",
+      "count": 315856
+    },
+    {
+      "rank": 31,
+      "wordform": "会",
+      "count": 312399
+    },
+    {
+      "rank": 32,
+      "wordform": "一个",
+      "count": 286202
+    },
+    {
+      "rank": 33,
+      "wordform": "来",
+      "count": 279006
+    },
+    {
+      "rank": 34,
+      "wordform": "把",
+      "count": 259336
+    },
+    {
+      "rank": 35,
+      "wordform": "对",
+      "count": 257560
+    },
+    {
+      "rank": 36,
+      "wordform": "没有",
+      "count": 257229
+    },
+    {
+      "rank": 37,
+      "wordform": "做",
+      "count": 256927
+    },
+    {
+      "rank": 38,
+      "wordform": "不是",
+      "count": 253201
+    },
+    {
+      "rank": 39,
+      "wordform": "让",
+      "count": 235971
+    },
+    {
+      "rank": 40,
+      "wordform": "给",
+      "count": 232587
+    },
+    {
+      "rank": 41,
+      "wordform": "you",
+      "count": 222568
+    },
+    {
+      "rank": 42,
+      "wordform": "可以",
+      "count": 213363
+    },
+    {
+      "rank": 43,
+      "wordform": "i",
+      "count": 209342
+    },
+    {
+      "rank": 44,
+      "wordform": "你们",
+      "count": 207368
+    },
+    {
+      "rank": 45,
+      "wordform": "呢",
+      "count": 203137
+    },
+    {
+      "rank": 46,
+      "wordform": "但",
+      "count": 200270
+    },
+    {
+      "rank": 47,
+      "wordform": "l",
+      "count": 195889
+    },
+    {
+      "rank": 48,
+      "wordform": "到",
+      "count": 195057
+    },
+    {
+      "rank": 49,
+      "wordform": "还",
+      "count": 192818
+    },
+    {
+      "rank": 50,
+      "wordform": "现在",
+      "count": 191204
+    },
+    {
+      "rank": 51,
+      "wordform": "the",
+      "count": 185415
+    },
+    {
+      "rank": 52,
+      "wordform": "这个",
+      "count": 184608
+    },
+    {
+      "rank": 53,
+      "wordform": "能",
+      "count": 183817
+    },
+    {
+      "rank": 54,
+      "wordform": "怎么",
+      "count": 174335
+    },
+    {
+      "rank": 55,
+      "wordform": "就是",
+      "count": 174001
+    },
+    {
+      "rank": 56,
+      "wordform": "跟",
+      "count": 172998
+    },
+    {
+      "rank": 57,
+      "wordform": "如果",
+      "count": 171340
+    },
+    {
+      "rank": 58,
+      "wordform": "没",
+      "count": 171205
+    },
+    {
+      "rank": 59,
+      "wordform": "它",
+      "count": 170019
+    },
+    {
+      "rank": 60,
+      "wordform": "走",
+      "count": 169161
+    },
+    {
+      "rank": 61,
+      "wordform": "上",
+      "count": 163659
+    },
+    {
+      "rank": 62,
+      "wordform": "得",
+      "count": 157393
+    },
+    {
+      "rank": 63,
+      "wordform": "被",
+      "count": 156912
+    },
+    {
+      "rank": 64,
+      "wordform": "这里",
+      "count": 155860
+    },
+    {
+      "rank": 65,
+      "wordform": "这样",
+      "count": 154329
+    },
+    {
+      "rank": 66,
+      "wordform": "个",
+      "count": 148111
+    },
+    {
+      "rank": 67,
+      "wordform": "看",
+      "count": 142855
+    },
+    {
+      "rank": 68,
+      "wordform": "事",
+      "count": 136748
+    },
+    {
+      "rank": 69,
+      "wordform": "to",
+      "count": 136030
+    },
+    {
+      "rank": 70,
+      "wordform": "自己",
+      "count": 134251
+    },
+    {
+      "rank": 71,
+      "wordform": "着",
+      "count": 133440
+    },
+    {
+      "rank": 72,
+      "wordform": "谁",
+      "count": 127180
+    },
+    {
+      "rank": 73,
+      "wordform": "过",
+      "count": 126905
+    },
+    {
+      "rank": 74,
+      "wordform": "不会",
+      "count": 126661
+    },
+    {
+      "rank": 75,
+      "wordform": "a",
+      "count": 123511
+    },
+    {
+      "rank": 76,
+      "wordform": "告诉",
+      "count": 121954
+    },
+    {
+      "rank": 77,
+      "wordform": "s",
+      "count": 120272
+    },
+    {
+      "rank": 78,
+      "wordform": "为什么",
+      "count": 119165
+    },
+    {
+      "rank": 79,
+      "wordform": "不能",
+      "count": 118579
+    },
+    {
+      "rank": 80,
+      "wordform": "真的",
+      "count": 117819
+    },
+    {
+      "rank": 81,
+      "wordform": "m",
+      "count": 117308
+    },
+    {
+      "rank": 82,
+      "wordform": "先生",
+      "count": 115604
+    },
+    {
+      "rank": 83,
+      "wordform": "只是",
+      "count": 115329
+    },
+    {
+      "rank": 84,
+      "wordform": "不要",
+      "count": 114532
+    },
+    {
+      "rank": 85,
+      "wordform": "这是",
+      "count": 113425
+    },
+    {
+      "rank": 86,
+      "wordform": "已经",
+      "count": 111924
+    },
+    {
+      "rank": 87,
+      "wordform": "再",
+      "count": 108389
+    },
+    {
+      "rank": 88,
+      "wordform": "哦",
+      "count": 107476
+    },
+    {
+      "rank": 89,
+      "wordform": "需要",
+      "count": 104694
+    },
+    {
+      "rank": 90,
+      "wordform": "it",
+      "count": 104540
+    },
+    {
+      "rank": 91,
+      "wordform": "因为",
+      "count": 103803
+    },
+    {
+      "rank": 92,
+      "wordform": "谢谢",
+      "count": 103359
+    },
+    {
+      "rank": 93,
+      "wordform": "像",
+      "count": 102722
+    },
+    {
+      "rank": 94,
+      "wordform": "这么",
+      "count": 100276
+    },
+    {
+      "rank": 95,
+      "wordform": "可能",
+      "count": 98736
+    },
+    {
+      "rank": 96,
+      "wordform": "但是",
+      "count": 97940
+    },
+    {
+      "rank": 97,
+      "wordform": "那个",
+      "count": 97172
+    },
+    {
+      "rank": 98,
+      "wordform": "所以",
+      "count": 95494
+    },
+    {
+      "rank": 99,
+      "wordform": "喜欢",
+      "count": 94248
+    },
+    {
+      "rank": 100,
+      "wordform": "又",
+      "count": 92798
+    },
+    {
+      "rank": 101,
+      "wordform": "叫",
+      "count": 92723
+    },
+    {
+      "rank": 102,
+      "wordform": "快",
+      "count": 92473
+    },
+    {
+      "rank": 103,
+      "wordform": "我要",
+      "count": 91413
+    },
+    {
+      "rank": 104,
+      "wordform": "觉得",
+      "count": 90238
+    },
+    {
+      "rank": 105,
+      "wordform": "别",
+      "count": 89878
+    },
+    {
+      "rank": 106,
+      "wordform": "听",
+      "count": 88997
+    },
+    {
+      "rank": 107,
+      "wordform": "找",
+      "count": 88902
+    },
+    {
+      "rank": 108,
+      "wordform": "里",
+      "count": 88316
+    },
+    {
+      "rank": 109,
+      "wordform": "还有",
+      "count": 86154
+    },
+    {
+      "rank": 110,
+      "wordform": "时候",
+      "count": 85885
+    },
+    {
+      "rank": 111,
+      "wordform": "东西",
+      "count": 85443
+    },
+    {
+      "rank": 112,
+      "wordform": "等",
+      "count": 84043
+    },
+    {
+      "rank": 113,
+      "wordform": "死",
+      "count": 83694
+    },
+    {
+      "rank": 114,
+      "wordform": "多",
+      "count": 83326
+    },
+    {
+      "rank": 115,
+      "wordform": "从",
+      "count": 82805
+    },
+    {
+      "rank": 116,
+      "wordform": "我会",
+      "count": 82721
+    },
+    {
+      "rank": 117,
+      "wordform": "一起",
+      "count": 82570
+    },
+    {
+      "rank": 118,
+      "wordform": "and",
+      "count": 81874
+    },
+    {
+      "rank": 119,
+      "wordform": "应该",
+      "count": 80917
+    },
+    {
+      "rank": 120,
+      "wordform": "我們",
+      "count": 80892
+    },
+    {
+      "rank": 121,
+      "wordform": "这些",
+      "count": 80491
+    },
+    {
+      "rank": 122,
+      "wordform": "that",
+      "count": 79991
+    },
+    {
+      "rank": 123,
+      "wordform": "t",
+      "count": 78421
+    },
+    {
+      "rank": 124,
+      "wordform": "请",
+      "count": 78036
+    },
+    {
+      "rank": 125,
+      "wordform": "孩子",
+      "count": 77837
+    },
+    {
+      "rank": 126,
+      "wordform": "看到",
+      "count": 76397
+    },
+    {
+      "rank": 127,
+      "wordform": "一下",
+      "count": 75952
+    },
+    {
+      "rank": 128,
+      "wordform": "那么",
+      "count": 75600
+    },
+    {
+      "rank": 129,
+      "wordform": "为",
+      "count": 75445
+    },
+    {
+      "rank": 130,
+      "wordform": "嗎",
+      "count": 75041
+    },
+    {
+      "rank": 131,
+      "wordform": "而",
+      "count": 73889
+    },
+    {
+      "rank": 132,
+      "wordform": "of",
+      "count": 71888
+    },
+    {
+      "rank": 133,
+      "wordform": "您",
+      "count": 71712
+    },
+    {
+      "rank": 134,
+      "wordform": "才",
+      "count": 71045
+    },
+    {
+      "rank": 135,
+      "wordform": "用",
+      "count": 70127
+    },
+    {
+      "rank": 136,
+      "wordform": "还是",
+      "count": 69657
+    },
+    {
+      "rank": 137,
+      "wordform": "嗯",
+      "count": 68924
+    },
+    {
+      "rank": 138,
+      "wordform": "问题",
+      "count": 68808
+    },
+    {
+      "rank": 139,
+      "wordform": "工作",
+      "count": 68195
+    },
+    {
+      "rank": 140,
+      "wordform": "一样",
+      "count": 67580
+    },
+    {
+      "rank": 141,
+      "wordform": "呀",
+      "count": 66299
+    },
+    {
+      "rank": 142,
+      "wordform": "开始",
+      "count": 65701
+    },
+    {
+      "rank": 143,
+      "wordform": "吃",
+      "count": 65392
+    },
+    {
+      "rank": 144,
+      "wordform": "嘿",
+      "count": 64649
+    },
+    {
+      "rank": 145,
+      "wordform": "当",
+      "count": 64152
+    },
+    {
+      "rank": 146,
+      "wordform": "真",
+      "count": 63782
+    },
+    {
+      "rank": 147,
+      "wordform": "中",
+      "count": 62747
+    },
+    {
+      "rank": 148,
+      "wordform": "然后",
+      "count": 62651
+    },
+    {
+      "rank": 149,
+      "wordform": "看看",
+      "count": 62631
+    },
+    {
+      "rank": 150,
+      "wordform": "說",
+      "count": 62539
+    },
+    {
+      "rank": 151,
+      "wordform": "地方",
+      "count": 61961
+    },
+    {
+      "rank": 152,
+      "wordform": "一定",
+      "count": 61403
+    },
+    {
+      "rank": 153,
+      "wordform": "将",
+      "count": 61310
+    },
+    {
+      "rank": 154,
+      "wordform": "希望",
+      "count": 61212
+    },
+    {
+      "rank": 155,
+      "wordform": "朋友",
+      "count": 61124
+    },
+    {
+      "rank": 156,
+      "wordform": "今天",
+      "count": 59831
+    },
+    {
+      "rank": 157,
+      "wordform": "拿",
+      "count": 59701
+    },
+    {
+      "rank": 158,
+      "wordform": "一",
+      "count": 59154
+    },
+    {
+      "rank": 159,
+      "wordform": "啦",
+      "count": 59038
+    },
+    {
+      "rank": 160,
+      "wordform": "in",
+      "count": 58965
+    },
+    {
+      "rank": 161,
+      "wordform": "事情",
+      "count": 58749
+    },
+    {
+      "rank": 162,
+      "wordform": "一直",
+      "count": 58600
+    },
+    {
+      "rank": 163,
+      "wordform": "所有",
+      "count": 58300
+    },
+    {
+      "rank": 164,
+      "wordform": "we",
+      "count": 58049
+    },
+    {
+      "rank": 165,
+      "wordform": "找到",
+      "count": 57999
+    },
+    {
+      "rank": 166,
+      "wordform": "什麼",
+      "count": 57953
+    },
+    {
+      "rank": 167,
+      "wordform": "哪",
+      "count": 57922
+    },
+    {
+      "rank": 168,
+      "wordform": "当然",
+      "count": 57824
+    },
+    {
+      "rank": 169,
+      "wordform": "们",
+      "count": 57747
+    },
+    {
+      "rank": 170,
+      "wordform": "回来",
+      "count": 57701
+    },
+    {
+      "rank": 171,
+      "wordform": "不想",
+      "count": 57531
+    },
+    {
+      "rank": 172,
+      "wordform": "更",
+      "count": 56704
+    },
+    {
+      "rank": 173,
+      "wordform": "最",
+      "count": 56437
+    },
+    {
+      "rank": 174,
+      "wordform": "帮",
+      "count": 56384
+    },
+    {
+      "rank": 175,
+      "wordform": "is",
+      "count": 56183
+    },
+    {
+      "rank": 176,
+      "wordform": "没事",
+      "count": 54978
+    },
+    {
+      "rank": 177,
+      "wordform": "只",
+      "count": 54737
+    },
+    {
+      "rank": 178,
+      "wordform": "那些",
+      "count": 54687
+    },
+    {
+      "rank": 179,
+      "wordform": "可",
+      "count": 54677
+    },
+    {
+      "rank": 180,
+      "wordform": "明白",
+      "count": 54299
+    },
+    {
+      "rank": 181,
+      "wordform": "的话",
+      "count": 54266
+    },
+    {
+      "rank": 182,
+      "wordform": "爸爸",
+      "count": 54140
+    },
+    {
+      "rank": 183,
+      "wordform": "what",
+      "count": 54049
+    },
+    {
+      "rank": 184,
+      "wordform": "下",
+      "count": 54021
+    },
+    {
+      "rank": 185,
+      "wordform": "太",
+      "count": 53888
+    },
+    {
+      "rank": 186,
+      "wordform": "离开",
+      "count": 53576
+    },
+    {
+      "rank": 187,
+      "wordform": "一切",
+      "count": 53550
+    },
+    {
+      "rank": 188,
+      "wordform": "时间",
+      "count": 53544
+    },
+    {
+      "rank": 189,
+      "wordform": "相信",
+      "count": 53265
+    },
+    {
+      "rank": 190,
+      "wordform": "chffffff",
+      "count": 53035
+    },
+    {
+      "rank": 191,
+      "wordform": "妈妈",
+      "count": 52775
+    },
+    {
+      "rank": 192,
+      "wordform": "想要",
+      "count": 52767
+    },
+    {
+      "rank": 193,
+      "wordform": "爱",
+      "count": 52273
+    },
+    {
+      "rank": 194,
+      "wordform": "发生",
+      "count": 52014
+    },
+    {
+      "rank": 195,
+      "wordform": "打",
+      "count": 51894
+    },
+    {
+      "rank": 196,
+      "wordform": "点",
+      "count": 51607
+    },
+    {
+      "rank": 197,
+      "wordform": "來",
+      "count": 51606
+    },
+    {
+      "rank": 198,
+      "wordform": "钱",
+      "count": 51381
+    },
+    {
+      "rank": 199,
+      "wordform": "大",
+      "count": 51218
+    },
+    {
+      "rank": 200,
+      "wordform": "起来",
+      "count": 51203
+    },
+    {
+      "rank": 201,
+      "wordform": "me",
+      "count": 51126
+    },
+    {
+      "rank": 202,
+      "wordform": "真是",
+      "count": 50761
+    },
+    {
+      "rank": 203,
+      "wordform": "你好",
+      "count": 50640
+    },
+    {
+      "rank": 204,
+      "wordform": "抱歉",
+      "count": 50333
+    },
+    {
+      "rank": 205,
+      "wordform": "必须",
+      "count": 50284
+    },
+    {
+      "rank": 206,
+      "wordform": "认为",
+      "count": 50036
+    },
+    {
+      "rank": 207,
+      "wordform": "一点",
+      "count": 49989
+    },
+    {
+      "rank": 208,
+      "wordform": "非常",
+      "count": 49809
+    },
+    {
+      "rank": 209,
+      "wordform": "那里",
+      "count": 48875
+    },
+    {
+      "rank": 210,
+      "wordform": "对不起",
+      "count": 48834
+    },
+    {
+      "rank": 211,
+      "wordform": "天",
+      "count": 48822
+    },
+    {
+      "rank": 212,
+      "wordform": "也许",
+      "count": 48806
+    },
+    {
+      "rank": 213,
+      "wordform": "大家",
+      "count": 48356
+    },
+    {
+      "rank": 214,
+      "wordform": "哪里",
+      "count": 48077
+    },
+    {
+      "rank": 215,
+      "wordform": "有人",
+      "count": 48030
+    },
+    {
+      "rank": 216,
+      "wordform": "该",
+      "count": 47800
+    },
+    {
+      "rank": 217,
+      "wordform": "意思",
+      "count": 47296
+    },
+    {
+      "rank": 218,
+      "wordform": "杀",
+      "count": 45836
+    },
+    {
+      "rank": 219,
+      "wordform": "准备",
+      "count": 45490
+    },
+    {
+      "rank": 220,
+      "wordform": "并",
+      "count": 45252
+    },
+    {
+      "rank": 221,
+      "wordform": "出来",
+      "count": 45071
+    },
+    {
+      "rank": 222,
+      "wordform": "this",
+      "count": 44886
+    },
+    {
+      "rank": 223,
+      "wordform": "与",
+      "count": 43845
+    },
+    {
+      "rank": 224,
+      "wordform": "时",
+      "count": 43426
+    },
+    {
+      "rank": 225,
+      "wordform": "不过",
+      "count": 43421
+    },
+    {
+      "rank": 226,
+      "wordform": "一些",
+      "count": 43319
+    },
+    {
+      "rank": 227,
+      "wordform": "为了",
+      "count": 42835
+    },
+    {
+      "rank": 228,
+      "wordform": "带",
+      "count": 42790
+    },
+    {
+      "rank": 229,
+      "wordform": "女人",
+      "count": 42510
+    },
+    {
+      "rank": 230,
+      "wordform": "he",
+      "count": 42444
+    },
+    {
+      "rank": 231,
+      "wordform": "pos",
+      "count": 42272
+    },
+    {
+      "rank": 232,
+      "wordform": "这儿",
+      "count": 41851
+    },
+    {
+      "rank": 233,
+      "wordform": "后",
+      "count": 41251
+    },
+    {
+      "rank": 234,
+      "wordform": "只有",
+      "count": 41172
+    },
+    {
+      "rank": 235,
+      "wordform": "过来",
+      "count": 41005
+    },
+    {
+      "rank": 236,
+      "wordform": "比",
+      "count": 40956
+    },
+    {
+      "rank": 237,
+      "wordform": "一次",
+      "count": 40766
+    },
+    {
+      "rank": 238,
+      "wordform": "得到",
+      "count": 39988
+    },
+    {
+      "rank": 239,
+      "wordform": "и",
+      "count": 39923
+    },
+    {
+      "rank": 240,
+      "wordform": "很多",
+      "count": 39668
+    },
+    {
+      "rank": 241,
+      "wordform": "on",
+      "count": 39645
+    },
+    {
+      "rank": 242,
+      "wordform": "任何",
+      "count": 39594
+    },
+    {
+      "rank": 243,
+      "wordform": "这种",
+      "count": 39590
+    },
+    {
+      "rank": 244,
+      "wordform": "for",
+      "count": 39580
+    },
+    {
+      "rank": 245,
+      "wordform": "小",
+      "count": 39473
+    },
+    {
+      "rank": 246,
+      "wordform": "怎么样",
+      "count": 39364
+    },
+    {
+      "rank": 247,
+      "wordform": "對",
+      "count": 38384
+    },
+    {
+      "rank": 248,
+      "wordform": "感觉",
+      "count": 38329
+    },
+    {
+      "rank": 249,
+      "wordform": "年",
+      "count": 38181
+    },
+    {
+      "rank": 250,
+      "wordform": "是不是",
+      "count": 37975
+    },
+    {
+      "rank": 251,
+      "wordform": "以为",
+      "count": 37929
+    },
+    {
+      "rank": 252,
+      "wordform": "fn",
+      "count": 37796
+    },
+    {
+      "rank": 253,
+      "wordform": "而且",
+      "count": 37779
+    },
+    {
+      "rank": 254,
+      "wordform": "my",
+      "count": 37770
+    },
+    {
+      "rank": 255,
+      "wordform": "your",
+      "count": 37719
+    },
+    {
+      "rank": 256,
+      "wordform": "前",
+      "count": 37674
+    },
+    {
+      "rank": 257,
+      "wordform": "生活",
+      "count": 37632
+    },
+    {
+      "rank": 258,
+      "wordform": "男人",
+      "count": 37624
+    },
+    {
+      "rank": 259,
+      "wordform": "之前",
+      "count": 37558
+    },
+    {
+      "rank": 260,
+      "wordform": "喂",
+      "count": 37491
+    },
+    {
+      "rank": 261,
+      "wordform": "问",
+      "count": 37160
+    },
+    {
+      "rank": 262,
+      "wordform": "发现",
+      "count": 37040
+    },
+    {
+      "rank": 263,
+      "wordform": "噢",
+      "count": 36705
+    },
+    {
+      "rank": 264,
+      "wordform": "可是",
+      "count": 36669
+    },
+    {
+      "rank": 265,
+      "wordform": "快点",
+      "count": 36485
+    },
+    {
+      "rank": 266,
+      "wordform": "嗨",
+      "count": 36184
+    },
+    {
+      "rank": 267,
+      "wordform": "妈",
+      "count": 36011
+    },
+    {
+      "rank": 268,
+      "wordform": "两个",
+      "count": 35966
+    },
+    {
+      "rank": 269,
+      "wordform": "不用",
+      "count": 35781
+    },
+    {
+      "rank": 270,
+      "wordform": "re",
+      "count": 35622
+    },
+    {
+      "rank": 271,
+      "wordform": "地",
+      "count": 35498
+    },
+    {
+      "rank": 272,
+      "wordform": "向",
+      "count": 35398
+    },
+    {
+      "rank": 273,
+      "wordform": "名字",
+      "count": 35374
+    },
+    {
+      "rank": 274,
+      "wordform": "have",
+      "count": 35319
+    },
+    {
+      "rank": 275,
+      "wordform": "没错",
+      "count": 35015
+    },
+    {
+      "rank": 276,
+      "wordform": "was",
+      "count": 34979
+    },
+    {
+      "rank": 277,
+      "wordform": "no",
+      "count": 34644
+    },
+    {
+      "rank": 278,
+      "wordform": "见",
+      "count": 34008
+    },
+    {
+      "rank": 279,
+      "wordform": "do",
+      "count": 33806
+    },
+    {
+      "rank": 280,
+      "wordform": "世界",
+      "count": 33790
+    },
+    {
+      "rank": 281,
+      "wordform": "沒",
+      "count": 33365
+    },
+    {
+      "rank": 282,
+      "wordform": "记得",
+      "count": 33268
+    },
+    {
+      "rank": 283,
+      "wordform": "住",
+      "count": 33258
+    },
+    {
+      "rank": 284,
+      "wordform": "新",
+      "count": 33132
+    },
+    {
+      "rank": 285,
+      "wordform": "be",
+      "count": 33128
+    },
+    {
+      "rank": 286,
+      "wordform": "不错",
+      "count": 33113
+    },
+    {
+      "rank": 287,
+      "wordform": "肯定",
+      "count": 33061
+    },
+    {
+      "rank": 288,
+      "wordform": "最好",
+      "count": 33033
+    },
+    {
+      "rank": 289,
+      "wordform": "not",
+      "count": 32986
+    },
+    {
+      "rank": 290,
+      "wordform": "不行",
+      "count": 32963
+    },
+    {
+      "rank": 291,
+      "wordform": "等等",
+      "count": 32945
+    },
+    {
+      "rank": 292,
+      "wordform": "嘛",
+      "count": 32723
+    },
+    {
+      "rank": 293,
+      "wordform": "出去",
+      "count": 32723
+    },
+    {
+      "rank": 294,
+      "wordform": "么",
+      "count": 32274
+    },
+    {
+      "rank": 295,
+      "wordform": "先",
+      "count": 32196
+    },
+    {
+      "rank": 296,
+      "wordform": "為",
+      "count": 32036
+    },
+    {
+      "rank": 297,
+      "wordform": "亲爱",
+      "count": 31933
+    },
+    {
+      "rank": 298,
+      "wordform": "或",
+      "count": 31727
+    },
+    {
+      "rank": 299,
+      "wordform": "can",
+      "count": 31652
+    },
+    {
+      "rank": 300,
+      "wordform": "are",
+      "count": 31467
+    },
+    {
+      "rank": 301,
+      "wordform": "don",
+      "count": 31442
+    },
+    {
+      "rank": 302,
+      "wordform": "他們",
+      "count": 31420
+    },
+    {
+      "rank": 303,
+      "wordform": "担心",
+      "count": 31339
+    },
+    {
+      "rank": 304,
+      "wordform": "如何",
+      "count": 31320
+    },
+    {
+      "rank": 305,
+      "wordform": "到底",
+      "count": 31107
+    },
+    {
+      "rank": 306,
+      "wordform": "有点",
+      "count": 30851
+    },
+    {
+      "rank": 307,
+      "wordform": "最后",
+      "count": 30725
+    },
+    {
+      "rank": 308,
+      "wordform": "小姐",
+      "count": 30706
+    },
+    {
+      "rank": 309,
+      "wordform": "上帝",
+      "count": 30372
+    },
+    {
+      "rank": 310,
+      "wordform": "认识",
+      "count": 30285
+    },
+    {
+      "rank": 311,
+      "wordform": "know",
+      "count": 30210
+    },
+    {
+      "rank": 312,
+      "wordform": "會",
+      "count": 30165
+    },
+    {
+      "rank": 313,
+      "wordform": "正在",
+      "count": 30153
+    },
+    {
+      "rank": 314,
+      "wordform": "那样",
+      "count": 29969
+    },
+    {
+      "rank": 315,
+      "wordform": "父亲",
+      "count": 29719
+    },
+    {
+      "rank": 316,
+      "wordform": "高兴",
+      "count": 29700
+    },
+    {
+      "rank": 317,
+      "wordform": "明天",
+      "count": 29587
+    },
+    {
+      "rank": 318,
+      "wordform": "重要",
+      "count": 29507
+    },
+    {
+      "rank": 319,
+      "wordform": "跑",
+      "count": 29295
+    },
+    {
+      "rank": 320,
+      "wordform": "警察",
+      "count": 29120
+    },
+    {
+      "rank": 321,
+      "wordform": "只要",
+      "count": 29107
+    },
+    {
+      "rank": 322,
+      "wordform": "干什么",
+      "count": 29067
+    },
+    {
+      "rank": 323,
+      "wordform": "好像",
+      "count": 29033
+    },
+    {
+      "rank": 324,
+      "wordform": "再见",
+      "count": 28825
+    },
+    {
+      "rank": 325,
+      "wordform": "月",
+      "count": 28795
+    },
+    {
+      "rank": 326,
+      "wordform": "我能",
+      "count": 28783
+    },
+    {
+      "rank": 327,
+      "wordform": "继续",
+      "count": 28740
+    },
+    {
+      "rank": 328,
+      "wordform": "出",
+      "count": 28686
+    },
+    {
+      "rank": 329,
+      "wordform": "今晚",
+      "count": 28650
+    },
+    {
+      "rank": 330,
+      "wordform": "all",
+      "count": 28615
+    },
+    {
+      "rank": 331,
+      "wordform": "他妈的",
+      "count": 28590
+    },
+    {
+      "rank": 332,
+      "wordform": "with",
+      "count": 28509
+    },
+    {
+      "rank": 333,
+      "wordform": "回家",
+      "count": 28350
+    },
+    {
+      "rank": 334,
+      "wordform": "它们",
+      "count": 28308
+    },
+    {
+      "rank": 335,
+      "wordform": "多少",
+      "count": 28247
+    },
+    {
+      "rank": 336,
+      "wordform": "电话",
+      "count": 28178
+    },
+    {
+      "rank": 337,
+      "wordform": "听到",
+      "count": 27995
+    },
+    {
+      "rank": 338,
+      "wordform": "干嘛",
+      "count": 27736
+    },
+    {
+      "rank": 339,
+      "wordform": "just",
+      "count": 27636
+    },
+    {
+      "rank": 340,
+      "wordform": "干",
+      "count": 27619
+    },
+    {
+      "rank": 341,
+      "wordform": "but",
+      "count": 27545
+    },
+    {
+      "rank": 342,
+      "wordform": "医生",
+      "count": 27452
+    },
+    {
+      "rank": 343,
+      "wordform": "要是",
+      "count": 27266
+    },
+    {
+      "rank": 344,
+      "wordform": "女孩",
+      "count": 27105
+    },
+    {
+      "rank": 345,
+      "wordform": "so",
+      "count": 27018
+    },
+    {
+      "rank": 346,
+      "wordform": "這",
+      "count": 27018
+    },
+    {
+      "rank": 347,
+      "wordform": "所",
+      "count": 27006
+    },
+    {
+      "rank": 348,
+      "wordform": "讓",
+      "count": 26978
+    },
+    {
+      "rank": 349,
+      "wordform": "马上",
+      "count": 26720
+    },
+    {
+      "rank": 350,
+      "wordform": "过去",
+      "count": 26646
+    },
+    {
+      "rank": 351,
+      "wordform": "以前",
+      "count": 26399
+    },
+    {
+      "rank": 352,
+      "wordform": "they",
+      "count": 26083
+    },
+    {
+      "rank": 353,
+      "wordform": "儿子",
+      "count": 26024
+    },
+    {
+      "rank": 354,
+      "wordform": "哪儿",
+      "count": 25634
+    },
+    {
+      "rank": 355,
+      "wordform": "说话",
+      "count": 25586
+    },
+    {
+      "rank": 356,
+      "wordform": "买",
+      "count": 25518
+    },
+    {
+      "rank": 357,
+      "wordform": "看起来",
+      "count": 25511
+    },
+    {
+      "rank": 358,
+      "wordform": "fnmicrosoft",
+      "count": 25467
+    },
+    {
+      "rank": 359,
+      "wordform": "一個",
+      "count": 25462
+    },
+    {
+      "rank": 360,
+      "wordform": "yahei",
+      "count": 25436
+    },
+    {
+      "rank": 361,
+      "wordform": "完全",
+      "count": 25423
+    },
+    {
+      "rank": 362,
+      "wordform": "该死",
+      "count": 25331
+    },
+    {
+      "rank": 363,
+      "wordform": "there",
+      "count": 25303
+    },
+    {
+      "rank": 364,
+      "wordform": "美国",
+      "count": 25172
+    },
+    {
+      "rank": 365,
+      "wordform": "怎样",
+      "count": 25165
+    },
+    {
+      "rank": 366,
+      "wordform": "回去",
+      "count": 25126
+    },
+    {
+      "rank": 367,
+      "wordform": "以",
+      "count": 24974
+    },
+    {
+      "rank": 368,
+      "wordform": "却",
+      "count": 24940
+    },
+    {
+      "rank": 369,
+      "wordform": "其他",
+      "count": 24825
+    },
+    {
+      "rank": 370,
+      "wordform": "永远",
+      "count": 24688
+    },
+    {
+      "rank": 371,
+      "wordform": "家伙",
+      "count": 24679
+    },
+    {
+      "rank": 372,
+      "wordform": "之后",
+      "count": 24566
+    },
+    {
+      "rank": 373,
+      "wordform": "怎麼",
+      "count": 24413
+    },
+    {
+      "rank": 374,
+      "wordform": "看见",
+      "count": 24365
+    },
+    {
+      "rank": 375,
+      "wordform": "或者",
+      "count": 24021
+    },
+    {
+      "rank": 376,
+      "wordform": "b",
+      "count": 24015
+    },
+    {
+      "rank": 377,
+      "wordform": "小心",
+      "count": 23400
+    },
+    {
+      "rank": 378,
+      "wordform": "fnsimhei",
+      "count": 23351
+    },
+    {
+      "rank": 379,
+      "wordform": "行",
+      "count": 23301
+    },
+    {
+      "rank": 380,
+      "wordform": "别人",
+      "count": 23278
+    },
+    {
+      "rank": 381,
+      "wordform": "成为",
+      "count": 23248
+    },
+    {
+      "rank": 382,
+      "wordform": "写",
+      "count": 23064
+    },
+    {
+      "rank": 383,
+      "wordform": "不到",
+      "count": 22964
+    },
+    {
+      "rank": 384,
+      "wordform": "here",
+      "count": 22934
+    },
+    {
+      "rank": 385,
+      "wordform": "情况",
+      "count": 22913
+    },
+    {
+      "rank": 386,
+      "wordform": "get",
+      "count": 22845
+    },
+    {
+      "rank": 387,
+      "wordform": "送",
+      "count": 22802
+    },
+    {
+      "rank": 388,
+      "wordform": "伙计",
+      "count": 22702
+    },
+    {
+      "rank": 389,
+      "wordform": "一天",
+      "count": 22615
+    },
+    {
+      "rank": 390,
+      "wordform": "玩",
+      "count": 22502
+    },
+    {
+      "rank": 391,
+      "wordform": "见到",
+      "count": 22417
+    },
+    {
+      "rank": 392,
+      "wordform": "放",
+      "count": 22359
+    },
+    {
+      "rank": 393,
+      "wordform": "晚上",
+      "count": 22343
+    },
+    {
+      "rank": 394,
+      "wordform": "喝",
+      "count": 22343
+    },
+    {
+      "rank": 395,
+      "wordform": "总是",
+      "count": 22325
+    },
+    {
+      "rank": 396,
+      "wordform": "好好",
+      "count": 22178
+    },
+    {
+      "rank": 397,
+      "wordform": "琌",
+      "count": 22168
+    },
+    {
+      "rank": 398,
+      "wordform": "号",
+      "count": 22150
+    },
+    {
+      "rank": 399,
+      "wordform": "如此",
+      "count": 22150
+    },
+    {
+      "rank": 400,
+      "wordform": "家",
+      "count": 22081
+    },
+    {
+      "rank": 401,
+      "wordform": "坐",
+      "count": 22044
+    },
+    {
+      "rank": 402,
+      "wordform": "了解",
+      "count": 21944
+    },
+    {
+      "rank": 403,
+      "wordform": "like",
+      "count": 21931
+    },
+    {
+      "rank": 404,
+      "wordform": "有没有",
+      "count": 21883
+    },
+    {
+      "rank": 405,
+      "wordform": "兄弟",
+      "count": 21871
+    },
+    {
+      "rank": 406,
+      "wordform": "没什么",
+      "count": 21850
+    },
+    {
+      "rank": 407,
+      "wordform": "我来",
+      "count": 21764
+    },
+    {
+      "rank": 408,
+      "wordform": "结束",
+      "count": 21743
+    },
+    {
+      "rank": 409,
+      "wordform": "机会",
+      "count": 21719
+    },
+    {
+      "rank": 410,
+      "wordform": "已",
+      "count": 21707
+    },
+    {
+      "rank": 411,
+      "wordform": "安全",
+      "count": 21662
+    },
+    {
+      "rank": 412,
+      "wordform": "拜托",
+      "count": 21530
+    },
+    {
+      "rank": 413,
+      "wordform": "决定",
+      "count": 21480
+    },
+    {
+      "rank": 414,
+      "wordform": "穿",
+      "count": 21460
+    },
+    {
+      "rank": 415,
+      "wordform": "确定",
+      "count": 21435
+    },
+    {
+      "rank": 416,
+      "wordform": "里面",
+      "count": 21222
+    },
+    {
+      "rank": 417,
+      "wordform": "呃",
+      "count": 21202
+    },
+    {
+      "rank": 418,
+      "wordform": "怎么办",
+      "count": 21189
+    },
+    {
+      "rank": 419,
+      "wordform": "还好",
+      "count": 21062
+    },
+    {
+      "rank": 420,
+      "wordform": "无法",
+      "count": 21037
+    },
+    {
+      "rank": 421,
+      "wordform": "小时",
+      "count": 21036
+    },
+    {
+      "rank": 422,
+      "wordform": "站",
+      "count": 21015
+    },
+    {
+      "rank": 423,
+      "wordform": "清楚",
+      "count": 21001
+    },
+    {
+      "rank": 424,
+      "wordform": "有些",
+      "count": 20997
+    },
+    {
+      "rank": 425,
+      "wordform": "错",
+      "count": 20914
+    },
+    {
+      "rank": 426,
+      "wordform": "這個",
+      "count": 20849
+    },
+    {
+      "rank": 427,
+      "wordform": "帮助",
+      "count": 20849
+    },
+    {
+      "rank": 428,
+      "wordform": "长官",
+      "count": 20785
+    },
+    {
+      "rank": 429,
+      "wordform": "out",
+      "count": 20778
+    },
+    {
+      "rank": 430,
+      "wordform": "ll",
+      "count": 20747
+    },
+    {
+      "rank": 431,
+      "wordform": "公司",
+      "count": 20745
+    },
+    {
+      "rank": 432,
+      "wordform": "up",
+      "count": 20632
+    },
+    {
+      "rank": 433,
+      "wordform": "打电话",
+      "count": 20621
+    },
+    {
+      "rank": 434,
+      "wordform": "房子",
+      "count": 20426
+    },
+    {
+      "rank": 435,
+      "wordform": "根本",
+      "count": 20419
+    },
+    {
+      "rank": 436,
+      "wordform": "懂",
+      "count": 20399
+    },
+    {
+      "rank": 437,
+      "wordform": "办法",
+      "count": 20396
+    },
+    {
+      "rank": 438,
+      "wordform": "go",
+      "count": 20323
+    },
+    {
+      "rank": 439,
+      "wordform": "不管",
+      "count": 20313
+    },
+    {
+      "rank": 440,
+      "wordform": "混蛋",
+      "count": 20306
+    },
+    {
+      "rank": 441,
+      "wordform": "关于",
+      "count": 20217
+    },
+    {
+      "rank": 442,
+      "wordform": "right",
+      "count": 20195
+    },
+    {
+      "rank": 443,
+      "wordform": "she",
+      "count": 20158
+    },
+    {
+      "rank": 444,
+      "wordform": "搞",
+      "count": 20122
+    },
+    {
+      "rank": 445,
+      "wordform": "计划",
+      "count": 19959
+    },
+    {
+      "rank": 446,
+      "wordform": "唯一",
+      "count": 19772
+    },
+    {
+      "rank": 447,
+      "wordform": "来说",
+      "count": 19688
+    },
+    {
+      "rank": 448,
+      "wordform": "女儿",
+      "count": 19614
+    },
+    {
+      "rank": 449,
+      "wordform": "one",
+      "count": 19317
+    },
+    {
+      "rank": 450,
+      "wordform": "看着",
+      "count": 19249
+    },
+    {
+      "rank": 451,
+      "wordform": "宝贝",
+      "count": 19208
+    },
+    {
+      "rank": 452,
+      "wordform": "每个",
+      "count": 19176
+    },
+    {
+      "rank": 453,
+      "wordform": "about",
+      "count": 19166
+    },
+    {
+      "rank": 454,
+      "wordform": "怎么回事",
+      "count": 19113
+    },
+    {
+      "rank": 455,
+      "wordform": "個",
+      "count": 19106
+    },
+    {
+      "rank": 456,
+      "wordform": "其实",
+      "count": 19073
+    },
+    {
+      "rank": 457,
+      "wordform": "漂亮",
+      "count": 19069
+    },
+    {
+      "rank": 458,
+      "wordform": "黑体",
+      "count": 19019
+    },
+    {
+      "rank": 459,
+      "wordform": "這樣",
+      "count": 18925
+    },
+    {
+      "rank": 460,
+      "wordform": "车",
+      "count": 18851
+    },
+    {
+      "rank": 461,
+      "wordform": "if",
+      "count": 18655
+    },
+    {
+      "rank": 462,
+      "wordform": "人们",
+      "count": 18560
+    },
+    {
+      "rank": 463,
+      "wordform": "真正",
+      "count": 18550
+    },
+    {
+      "rank": 464,
+      "wordform": "甚至",
+      "count": 18542
+    },
+    {
+      "rank": 465,
+      "wordform": "那边",
+      "count": 18527
+    },
+    {
+      "rank": 466,
+      "wordform": "弄",
+      "count": 18497
+    },
+    {
+      "rank": 467,
+      "wordform": "开",
+      "count": 18483
+    },
+    {
+      "rank": 468,
+      "wordform": "不好",
+      "count": 18386
+    },
+    {
+      "rank": 469,
+      "wordform": "him",
+      "count": 18350
+    },
+    {
+      "rank": 470,
+      "wordform": "喔",
+      "count": 18228
+    },
+    {
+      "rank": 471,
+      "wordform": "回",
+      "count": 18149
+    },
+    {
+      "rank": 472,
+      "wordform": "进来",
+      "count": 18144
+    },
+    {
+      "rank": 473,
+      "wordform": "裏",
+      "count": 17945
+    },
+    {
+      "rank": 474,
+      "wordform": "夫人",
+      "count": 17915
+    },
+    {
+      "rank": 475,
+      "wordform": "之",
+      "count": 17902
+    },
+    {
+      "rank": 476,
+      "wordform": "at",
+      "count": 17876
+    },
+    {
+      "rank": 477,
+      "wordform": "ぃ",
+      "count": 17778
+    },
+    {
+      "rank": 478,
+      "wordform": "愿意",
+      "count": 17725
+    },
+    {
+      "rank": 479,
+      "wordform": "麻烦",
+      "count": 17699
+    },
+    {
+      "rank": 480,
+      "wordform": "now",
+      "count": 17698
+    },
+    {
+      "rank": 481,
+      "wordform": "睡",
+      "count": 17644
+    },
+    {
+      "rank": 482,
+      "wordform": "哇",
+      "count": 17641
+    },
+    {
+      "rank": 483,
+      "wordform": "就要",
+      "count": 17547
+    },
+    {
+      "rank": 484,
+      "wordform": "打算",
+      "count": 17525
+    },
+    {
+      "rank": 485,
+      "wordform": "完",
+      "count": 17502
+    },
+    {
+      "rank": 486,
+      "wordform": "故事",
+      "count": 17449
+    },
+    {
+      "rank": 487,
+      "wordform": "一种",
+      "count": 17433
+    },
+    {
+      "rank": 488,
+      "wordform": "害怕",
+      "count": 17332
+    },
+    {
+      "rank": 489,
+      "wordform": "救",
+      "count": 17299
+    },
+    {
+      "rank": 490,
+      "wordform": "手",
+      "count": 17286
+    },
+    {
+      "rank": 491,
+      "wordform": "房间",
+      "count": 17234
+    },
+    {
+      "rank": 492,
+      "wordform": "由",
+      "count": 17218
+    },
+    {
+      "rank": 493,
+      "wordform": "後",
+      "count": 17192
+    },
+    {
+      "rank": 494,
+      "wordform": "那儿",
+      "count": 17180
+    },
+    {
+      "rank": 495,
+      "wordform": "衣服",
+      "count": 17176
+    },
+    {
+      "rank": 496,
+      "wordform": "枪",
+      "count": 17168
+    },
+    {
+      "rank": 497,
+      "wordform": "母亲",
+      "count": 17158
+    },
+    {
+      "rank": 498,
+      "wordform": "got",
+      "count": 17149
+    },
+    {
+      "rank": 499,
+      "wordform": "另",
+      "count": 17067
+    },
+    {
+      "rank": 500,
+      "wordform": "下来",
+      "count": 17025
+    }
+  ]
+}

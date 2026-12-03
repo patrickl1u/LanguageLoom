@@ -1,0 +1,3999 @@
+{
+  "en.after.time.1": {
+    "reading": "ˈæftɚ",
+    "example": "I will see him after I get back.",
+    "tatoeba": 20453,
+    "example_reading": "aɪ wɪl sˈiː hˌɪm ˈæftɚɹ aɪ ɡɛt bˈæk"
+  },
+  "en.afternoon.time.1": {
+    "reading": "ˌæftɚnˈuːn",
+    "example": "Will it clear up this afternoon?",
+    "tatoeba": 240081,
+    "example_reading": "wɪl ɪt klˈɪɹ ˌʌp ðɪs ˌæftɚnˈuːn"
+  },
+  "en.airport.n.1": {
+    "reading": "ˈɛɹpoːɹt",
+    "example": "Where can I get the airport bus?",
+    "tatoeba": 18199,
+    "example_reading": "wˌɛɹ kæn aɪ ɡɛt ðɪ ˈɛɹpoːɹt bˈʌs"
+  },
+  "en.always.frequency.1": {
+    "reading": "ˈɔːlweɪz",
+    "example": "You are always as busy as a bee.",
+    "tatoeba": 16760,
+    "example_reading": "juː ɑːɹ ˈɔːlweɪz æz bˈɪzi æz ɐ bˈiː"
+  },
+  "en.aspect.completed.1": {
+    "reading": "ˈeɪt",
+    "example_reading": "aɪ ˈeɪt bɹˈɛd"
+  },
+  "en.aspect.experience.1": {
+    "reading": "hˈæv",
+    "example_reading": "aɪ hɐvbɪn hˈɪɹ bᵻfˈoːɹ"
+  },
+  "en.aspect.intention.1": {
+    "reading": "wˈɪl",
+    "example_reading": "aɪ wɪl tɹˈævəl təmˈɑːɹoʊ"
+  },
+  "en.aspect.negation.1": {
+    "reading": "nˈɑːt",
+    "example_reading": "aɪɐm nˌɑːt ɹˈɛdi"
+  },
+  "en.bad.adj.1": {
+    "reading": "bˈæd",
+    "example": "He wishes to erase bad memories.",
+    "tatoeba": 2119,
+    "example_reading": "hiː wˈɪʃᵻz tʊ ᵻɹˈeɪs bˈæd mˈɛmɚɹiz"
+  },
+  "en.because.1": {
+    "reading": "aɪ lˈaɪk ðɪs bˈʊk bɪkˈʌz ɪɾ ɪz ˈɪntɹɛstɪŋ",
+    "example": "I like this café because it is quiet.",
+    "example_reading": "aɪ lˈaɪk ðɪs kæfˈeɪ bɪkˈʌz ɪɾ ɪz kwˈaɪət"
+  },
+  "en.bed.n.1": {
+    "reading": "bˈɛd",
+    "example": "It is time for you to go to bed.",
+    "tatoeba": 31666,
+    "example_reading": "ɪɾ ɪz tˈaɪm fɔːɹ juː tə ɡˌoʊ tə bˈɛd"
+  },
+  "en.before.time.1": {
+    "reading": "bᵻfˈoːɹ",
+    "example": "Spring will be here before long.",
+    "tatoeba": 18770,
+    "example_reading": "spɹˈɪŋ wɪl biː hˈɪɹ bᵻfˌoːɹ lˈɔŋ"
+  },
+  "en.big.adj.1": {
+    "reading": "bˈɪɡ",
+    "example": "The company suffered big losses.",
+    "tatoeba": 49059,
+    "example_reading": "ðə kˈʌmpəni sˈʌfɚd bˈɪɡ lˈɔsᵻz"
+  },
+  "en.book.n.1": {
+    "reading": "bˈʊk",
+    "example": "You must return the book to him.",
+    "tatoeba": 16571,
+    "example_reading": "juː mˈʌst ɹᵻtˈɜːn ðə bˈʊk tə hˌɪm"
+  },
+  "en.bread.n.1": {
+    "reading": "bɹˈɛd",
+    "example": "We eat buttered bread for lunch.",
+    "tatoeba": 22813,
+    "example_reading": "wiː ˈiːt bˈʌɾɚd bɹˈɛd fɔːɹ lˈʌntʃ"
+  },
+  "en.cat.n.1": {
+    "reading": "kˈæt",
+    "example": "Under the table was a black cat.",
+    "tatoeba": 39626,
+    "example_reading": "ˌʌndɚ ðə tˈeɪbəl wʌzɐ blˈæk kˈæt"
+  },
+  "en.chair.n.1": {
+    "reading": "tʃˈɛɹ",
+    "example": "Your chair is identical to mine.",
+    "tatoeba": 17420,
+    "example_reading": "jʊɹ tʃˈɛɹ ɪz aɪdˈɛntɪkəl tə mˈaɪn"
+  },
+  "en.child.family.1": {
+    "reading": "tʃˈaɪld",
+    "example": "That child resembles his father.",
+    "tatoeba": 47444,
+    "example_reading": "ðæt tʃˈaɪld ɹᵻzˈɛmbəlz hɪz fˈɑːðɚ"
+  },
+  "en.city.n.1": {
+    "reading": "sˈɪɾi",
+    "example": "Which way goes to the city hall?",
+    "tatoeba": 37951,
+    "example_reading": "wˌɪtʃ wˈeɪ ɡoʊz tə ðə sˈɪɾi hˈɔːl"
+  },
+  "en.coffee.drink.1": {
+    "reading": "kˈɔfi",
+    "example": "A cup of coffee cleared my head.",
+    "tatoeba": 27373,
+    "example_reading": "ɐ kˈʌp ʌv kˈɔfi klˈɪɹd maɪ hˈɛd"
+  },
+  "en.come.v.1": {
+    "reading": "kˈʌm",
+    "example": "You don't have to come tomorrow.",
+    "tatoeba": 5997,
+    "example_reading": "juː dˈoʊnt hæv tə kˈʌm təmˈɑːɹoʊ"
+  },
+  "en.connect.but.1": {
+    "reading": "bˌʌt",
+    "example_reading": "aɪ wˈɔnt tə ɡˈoʊ bˌʌt aɪ kænˈɑːt"
+  },
+  "en.connect.if.1": {
+    "reading": "ɪf",
+    "example_reading": "ɪf aɪ hæv tˈaɪm aɪ wɪl ɡˈoʊ"
+  },
+  "en.connect.reason.1": {
+    "reading": "bɪkˈʌz",
+    "example_reading": "aɪ ɡˌoʊ bɪkˈʌz aɪ hæv tˈaɪm"
+  },
+  "en.connect.then.1": {
+    "reading": "ðˈɛn",
+    "example_reading": "fˈɜːst aɪ ɹˈiːd ðˈɛn aɪ ɹˈaɪt"
+  },
+  "en.contrast.1": {
+    "reading": "ɔːlðˈoʊ ɪt wʌz ɹˈeɪnɪŋ wiː wɛnt ˈaʊt",
+    "example": "Although it was cold, we went out.",
+    "example_reading": "ɔːlðˈoʊ ɪt wʌz kˈoʊld wiː wɛnt ˈaʊt"
+  },
+  "en.country.n.1": {
+    "reading": "kˈʌntɹi",
+    "example": "Do you eat rice in your country?",
+    "tatoeba": 17151,
+    "example_reading": "dˈuː juː ˈiːt ɹˈaɪs ɪn jʊɹ kˈʌntɹi"
+  },
+  "en.day.unit.1": {
+    "reading": "dˈeɪ",
+    "example": "A strong wind blew all day long.",
+    "tatoeba": 19229,
+    "example_reading": "ɐ stɹˈɔŋ wˈɪnd blˈuː ˈɔːl dˈeɪ lˈɔŋ"
+  },
+  "en.degree.also.1": {
+    "reading": "ˈɔːlsoʊ",
+    "example_reading": "aɪ ˈɔːlsoʊ ɡˈoʊ"
+  },
+  "en.degree.more.1": {
+    "reading": "mˈoːɹ",
+    "example_reading": "mˈoːɹ wˈɔːɾɚ"
+  },
+  "en.degree.only.1": {
+    "reading": "ˈoʊnli",
+    "example_reading": "aɪ ˈoʊnli wˈɔnt wˈɔːɾɚ"
+  },
+  "en.degree.very.1": {
+    "reading": "vˈɛɹi",
+    "example_reading": "vˈɛɹi ɡˈʊd"
+  },
+  "en.disagree.1": {
+    "reading": "aɪ ˌʌndɚstˈænd bˌʌt aɪ dˌɪsɐɡɹˈiː",
+    "example": "I understand your idea, but I disagree.",
+    "example_reading": "aɪ ˌʌndɚstˈænd jʊɹ aɪdˈiə bˌʌt aɪ dˌɪsɐɡɹˈiː"
+  },
+  "en.do.v.1": {
+    "reading": "dˈuː",
+    "example": "I don't know what to do anymore.",
+    "tatoeba": 1443,
+    "example_reading": "aɪ dˈoʊnt nˈoʊ wʌt tə dˈuː ˌɛnɪmˈoːɹ"
+  },
+  "en.door.n.1": {
+    "reading": "dˈoːɹ",
+    "example": "We stood at the door and waited.",
+    "tatoeba": 28835,
+    "example_reading": "wiː stˈʊd æt ðə dˈoːɹ ænd wˈeɪɾᵻd"
+  },
+  "en.drink.v.1": {
+    "reading": "dɹˈɪŋk",
+    "example": "I can't drink the beer any more.",
+    "tatoeba": 31641,
+    "example_reading": "aɪ kˈænt dɹˈɪŋk ðə bˈɪɹ ˌɛni mˈoːɹ"
+  },
+  "en.eat.v.1": {
+    "reading": "ˈiːt",
+    "example": "You had better not eat too much.",
+    "tatoeba": 15984,
+    "example_reading": "juː hæd bˈɛɾɚ nˌɑːt ˈiːt tˈuː mʌtʃ"
+  },
+  "en.eight.number.1": {
+    "reading": "ˈeɪt",
+    "example": "He goes to bed at eight o'clock.",
+    "tatoeba": 47532,
+    "example_reading": "hiː ɡoʊz tə bˈɛd æɾ ˈeɪt əklˈɑːk"
+  },
+  "en.excuse.attention.1": {
+    "reading": "ɛkskjˈuːs mˌiː",
+    "example": "Excuse me, do you have the time?",
+    "tatoeba": 51446,
+    "example_reading": "ɛkskjˈuːs mˌiː dˈuː juː hæv ðə tˈaɪm"
+  },
+  "en.exit.n.1": {
+    "reading": "ˈɛɡzɪt",
+    "example": "I'll get you at the school exit.",
+    "tatoeba": 4541266,
+    "example_reading": "aɪl ɡɛt juː æt ðə skˈuːl ˈɛɡzɪt"
+  },
+  "en.experience.1": {
+    "reading": "aɪ hɐvbɪn hˈɪɹ bᵻfˈoːɹ",
+    "example": "I have been to this museum before.",
+    "example_reading": "aɪ hɐvbɪn tə ðɪs mjuːzˈiəm bᵻfˈoːɹ"
+  },
+  "en.family.n.1": {
+    "reading": "fˈæmɪli",
+    "example": "Our family budget is in the red.",
+    "tatoeba": 23575,
+    "example_reading": "ˌaʊɚ fˈæmɪli bˈʌdʒɪt ɪz ɪnðə ɹˈɛd"
+  },
+  "en.far.place.1": {
+    "reading": "fˈɑːɹ",
+    "example": "Your answer is far from perfect.",
+    "tatoeba": 16952,
+    "example_reading": "jʊɹ ˈænsɚɹ ɪz fˈɑːɹ fɹʌm pˈɜːfɛkt"
+  },
+  "en.father.family.1": {
+    "reading": "fˈɑːðɚ",
+    "example": "That child resembles his father.",
+    "tatoeba": 47444,
+    "example_reading": "ðæt tʃˈaɪld ɹᵻzˈɛmbəlz hɪz fˈɑːðɚ"
+  },
+  "en.find.v.1": {
+    "reading": "fˈaɪnd",
+    "example": "Can you help me find my keys?",
+    "example_reading": "kæn juː hˈɛlp mˌiː fˈaɪnd maɪ kˈiːz"
+  },
+  "en.first.sequence.1": {
+    "reading": "fˈɜːst",
+    "example": "First, you have to stop smoking.",
+    "tatoeba": 16285,
+    "example_reading": "fˈɜːst juː hæv tə stˈɑːp smˈoʊkɪŋ"
+  },
+  "en.five.number.1": {
+    "reading": "fˈaɪv",
+    "example": "Five gallons of regular, please.",
+    "tatoeba": 29527,
+    "example_reading": "fˈaɪv ɡˈælənz ʌv ɹˈɛɡjʊlɚ plˈiːz"
+  },
+  "en.food.n.1": {
+    "reading": "fˈuːd",
+    "example": "Our supply of food is exhausted.",
+    "tatoeba": 23385,
+    "example_reading": "ˌaʊɚ səplˈaɪ ʌv fˈuːd ɪz ɛɡzˈɔːstᵻd"
+  },
+  "en.four.number.1": {
+    "reading": "fˈoːɹ",
+    "example": "Four multiplied by two is eight.",
+    "tatoeba": 72604,
+    "example_reading": "fˈoːɹ mˌʌltɪplˈaɪd baɪ tˈuː ɪz ˈeɪt"
+  },
+  "en.friend.person.1": {
+    "reading": "fɹˈɛnd",
+    "example": "Ricky, this is my friend Suzuki.",
+    "tatoeba": 29680,
+    "example_reading": "ɹˈɪki ðɪs ɪz maɪ fɹˈɛnd suːzˈuːki"
+  },
+  "en.give.v.1": {
+    "reading": "ɡˈɪv",
+    "example": "If you are free, give me a hand.",
+    "tatoeba": 6016,
+    "example_reading": "ɪf juː ɑːɹ fɹˈiː ɡˈɪv mˌiː ɐ hˈænd"
+  },
+  "en.go.v.1": {
+    "reading": "ɡˈoʊ",
+    "example": "Pick up your things and go away.",
+    "tatoeba": 2305,
+    "example_reading": "pˈɪk ˌʌp jʊɹ θˈɪŋz ænd ɡˌoʊ ɐwˈeɪ"
+  },
+  "en.good.adj.1": {
+    "reading": "ɡˈʊd",
+    "example": "You and I are very good friends.",
+    "tatoeba": 17603,
+    "example_reading": "juː ænd aɪ ɑːɹ vˈɛɹi ɡˈʊd fɹˈɛndz"
+  },
+  "en.goodbye.1": {
+    "reading": "ɡʊdbˈaɪ",
+    "example": "She said goodbye to me for good.",
+    "tatoeba": 314160,
+    "example_reading": "ʃiː sˈɛd ɡʊdbˈaɪ tə mˌiː fɔːɹ ɡˈʊd"
+  },
+  "en.he.pronoun.1": {
+    "reading": "hiː",
+    "example": "He wishes to erase bad memories.",
+    "tatoeba": 2119,
+    "example_reading": "hiː wˈɪʃᵻz tʊ ᵻɹˈeɪs bˈæd mˈɛmɚɹiz"
+  },
+  "en.hear.v.1": {
+    "reading": "hˈɪɹ",
+    "example": "First, I should hear both sides.",
+    "tatoeba": 32730,
+    "example_reading": "fˈɜːst aɪ ʃˌʊd hˈɪɹ bˈoʊθ sˈaɪdz"
+  },
+  "en.hello.1": {
+    "reading": "həlˈoʊ",
+    "example": "Please say hello to your family.",
+    "tatoeba": 38901,
+    "example_reading": "plˈiːz sˈeɪ həlˈoʊ tə jʊɹ fˈæmɪli"
+  },
+  "en.help.v.1": {
+    "reading": "hˈɛlp",
+    "example": "Can you help me find my keys?",
+    "example_reading": "kæn juː hˈɛlp mˌiː fˈaɪnd maɪ kˈiːz"
+  },
+  "en.here.place.1": {
+    "reading": "hˈɪɹ",
+    "example": "You are secure from danger here.",
+    "tatoeba": 16714,
+    "example_reading": "juː ɑːɹ sᵻkjˈʊɹ fɹʌm dˈeɪndʒɚ hˈɪɹ"
+  },
+  "en.home.n.1": {
+    "reading": "hˈaʊs",
+    "example": "The house on the corner is ours.",
+    "tatoeba": 21672,
+    "example_reading": "ðə hˈaʊs ɔnðə kˈɔːɹnɚɹ ɪz aʊɚz"
+  },
+  "en.hospital.n.1": {
+    "reading": "hˈɑːspɪɾəl",
+    "example": "He works in a big city hospital.",
+    "tatoeba": 301212,
+    "example_reading": "hiː wˈɜːks ɪn ɐ bˈɪɡ sˈɪɾi hˈɑːspɪɾəl"
+  },
+  "en.hotel.n.1": {
+    "reading": "hoʊtˈɛl",
+    "example": "I prefer a hotel by the airport.",
+    "tatoeba": 18203,
+    "example_reading": "aɪ pɹɪfˈɜːɹ ɐ hoʊtˈɛl baɪ ðɪ ˈɛɹpoːɹt"
+  },
+  "en.hour.unit.1": {
+    "reading": "ˈaʊɚ",
+    "example": "You can hire a boat by the hour.",
+    "tatoeba": 33717,
+    "example_reading": "juː kæn hˈaɪɚɹ ɐ bˈoʊt baɪ ðɪ ˈaʊɚ"
+  },
+  "en.how.question.1": {
+    "reading": "hˈaʊ",
+    "example": "You don't know how worried I am.",
+    "tatoeba": 16096,
+    "example_reading": "juː dˈoʊnt nˈoʊ hˌaʊ wˈʌɹid aɪˈæm"
+  },
+  "en.i.pronoun.1": {
+    "reading": "ˈaɪ",
+    "example": "I don't know if I have the time.",
+    "tatoeba": 1292,
+    "example_reading": "aɪ dˈoʊnt nˈoʊ ɪf aɪ hæv ðə tˈaɪm"
+  },
+  "en.identity.copula.1": {
+    "reading": "æm",
+    "example_reading": "aɪɐm ˈɑːnə"
+  },
+  "en.identity.possession.1": {
+    "reading": "mˈaɪ",
+    "example_reading": "maɪ bˈʊk"
+  },
+  "en.identity.question.1": {
+    "reading": "ɑːɹ",
+    "example_reading": "ɑːɹ juː ˈɑːnə"
+  },
+  "en.important.adj.1": {
+    "reading": "ɪmpˈoːɹtənt",
+    "example": "An important post was given Tom.",
+    "tatoeba": 266601,
+    "example_reading": "ɐn ɪmpˈoːɹtənt pˈoʊst wʌz ɡˈɪvən tˈɑːm"
+  },
+  "en.know.v.1": {
+    "reading": "nˈoʊ",
+    "example": "I don't know if I have the time.",
+    "tatoeba": 1292,
+    "example_reading": "aɪ dˈoʊnt nˈoʊ ɪf aɪ hæv ðə tˈaɪm"
+  },
+  "en.last.sequence.1": {
+    "reading": "æt ðɪ ˈɛnd",
+    "example": "At the end of March we'll marry.",
+    "tatoeba": 72708,
+    "example_reading": "æt ðɪ ˈɛnd ʌv mˈɑːɹtʃ wiːl mˈæɹi"
+  },
+  "en.left.direction.1": {
+    "reading": "lˈɛft",
+    "example": "Turn left at the next street.",
+    "example_reading": "tˈɜːn lˈɛft æt ðə nˈɛkst stɹˈiːt"
+  },
+  "en.like.v.1": {
+    "reading": "lˈaɪk",
+    "example": "Would you like to dance with me?",
+    "tatoeba": 1654,
+    "example_reading": "wʊd juː lˈaɪk tə dˈæns wɪð mˌiː"
+  },
+  "en.location.at.1": {
+    "reading": "æt",
+    "example_reading": "aɪɐm æt hˈoʊm"
+  },
+  "en.location.companion.1": {
+    "reading": "wɪð",
+    "example_reading": "aɪ ɡˌoʊ wɪð ˈɑːnə"
+  },
+  "en.location.destination.1": {
+    "reading": "tuː",
+    "example_reading": "aɪ ɡˌoʊ tə skˈuːl"
+  },
+  "en.location.origin.1": {
+    "reading": "fɹʌm",
+    "example_reading": "aɪ kˈʌm fɹʌm mədɹˈɪd"
+  },
+  "en.maybe.stance.1": {
+    "reading": "mˈeɪbiː",
+    "example": "Maybe he will be a good teacher.",
+    "tatoeba": 40569,
+    "example_reading": "mˈeɪbiː hiː wɪl biː ɐ ɡˈʊd tˈiːtʃɚ"
+  },
+  "en.meeting.1": {
+    "reading": "nˈaɪs tə mˈiːt juː",
+    "example": "Nice to meet you, Ms. Garcia.",
+    "example_reading": "nˈaɪs tə mˈiːt juː ˌɛmˈɛs ɡɑːɹsˈiːɐ"
+  },
+  "en.minute.unit.1": {
+    "reading": "mˈɪnɪt",
+    "example": "He missed the train by a minute.",
+    "tatoeba": 73033,
+    "example_reading": "hiː mˈɪst ðə tɹˈeɪn baɪ ɐ mˈɪnɪt"
+  },
+  "en.money.n.1": {
+    "reading": "mˈʌni",
+    "example": "The bank keeps money for people.",
+    "tatoeba": 18423,
+    "example_reading": "ðə bˈæŋk kˈiːps mˈʌni fɔːɹ pˈiːpəl"
+  },
+  "en.month.unit.1": {
+    "reading": "mˈʌnθ",
+    "example": "The lady moved here a month ago.",
+    "tatoeba": 46605,
+    "example_reading": "ðə lˈeɪdi mˈuːvd hˈɪɹ ɐ mˈʌnθ ɐɡˈoʊ"
+  },
+  "en.morning.time.1": {
+    "reading": "mˈɔːɹnɪŋ",
+    "example": "The train was late this morning.",
+    "tatoeba": 62597,
+    "example_reading": "ðə tɹˈeɪn wʌz lˈeɪt ðɪs mˈɔːɹnɪŋ"
+  },
+  "en.mother.family.1": {
+    "reading": "mˈʌðɚ",
+    "example": "Meg is the double of her mother.",
+    "tatoeba": 31820,
+    "example_reading": "mˈɛɡ ɪz ðə dˈʌbəl ʌv hɜː mˈʌðɚ"
+  },
+  "en.name.1": {
+    "reading": "maɪ nˈeɪm ɪz ˈɑːnə",
+    "example": "My name is Luis, and I live in Madrid.",
+    "example_reading": "maɪ nˈeɪm ɪz lˈuːɪs ænd aɪ lˈɪv ɪn mədɹˈɪd"
+  },
+  "en.name.n.1": {
+    "reading": "nˈeɪm",
+    "example": "That boy won't tell me his name.",
+    "tatoeba": 45413,
+    "example_reading": "ðæt bˈɔɪ woʊnt tˈɛl mˌiː hɪz nˈeɪm"
+  },
+  "en.near.place.1": {
+    "reading": "nˈɪɹ",
+    "example": "Is there a McDonald's near here?",
+    "tatoeba": 18739,
+    "example_reading": "ɪz ðɛɹ ɐ mək dˈɑːnəldz nˌɪɹ hˈɪɹ"
+  },
+  "en.never.frequency.1": {
+    "reading": "nˈɛvɚ",
+    "example": "I would never have guessed that.",
+    "tatoeba": 1600,
+    "example_reading": "aɪ wʊd nˈɛvɚ hæv ɡˈɛst ðˈæt"
+  },
+  "en.new.adj.1": {
+    "reading": "nˈuː",
+    "example": "Tourism generated many new jobs.",
+    "tatoeba": 20931,
+    "example_reading": "tˈʊɹɹɪzəm dʒˈɛnɚɹˌeɪɾᵻd mˈɛni nˈuː dʒˈɑːbz"
+  },
+  "en.next-week.1": {
+    "reading": "nˈɛkst wˈiːk aɪ wɪl tɹˈævəl",
+    "example": "Next week I will visit my sister.",
+    "example_reading": "nˈɛkst wˈiːk aɪ wɪl vˈɪzɪt maɪ sˈɪstɚ"
+  },
+  "en.night.time.1": {
+    "reading": "nˈaɪt",
+    "example": "The rain never let up all night.",
+    "tatoeba": 26702,
+    "example_reading": "ðə ɹˈeɪn nˈɛvɚ lˈɛt ˌʌp ˈɔːl nˈaɪt"
+  },
+  "en.no.response.1": {
+    "reading": "nˈoʊ",
+    "example": "No, I made coffee instead of tea.",
+    "example_reading": "nˈoʊ aɪ mˌeɪd kˈɔfi ɪnstˈɛd ʌv tˈiː"
+  },
+  "en.now.time.1": {
+    "reading": "nˈaʊ",
+    "example": "You may as well do the task now.",
+    "tatoeba": 16593,
+    "example_reading": "juː mˈeɪ æz wˈɛl dˈuː ðə tˈæsk nˈaʊ"
+  },
+  "en.okay.response.1": {
+    "reading": "oʊkˈeɪ",
+    "example": "Are the party preparations okay?",
+    "tatoeba": 35650,
+    "example_reading": "ɑːɹ ðə pˈɑːɹɾi pɹˌɛpɚɹˈeɪʃənz oʊkˈeɪ"
+  },
+  "en.old.adj.1": {
+    "reading": "ˈoʊld",
+    "example": "We live in an old house.",
+    "example_reading": "wiː lˈɪv ɪn ɐn ˈoʊld hˈaʊs"
+  },
+  "en.one.1": {
+    "reading": "wˈʌn",
+    "example": "I need one ticket for the train.",
+    "example_reading": "aɪ nˈiːd wˈʌn tˈɪkɪt fɚðə tɹˈeɪn"
+  },
+  "en.passport.n.1": {
+    "reading": "pˈæspoːɹt",
+    "example": "May I see your passport, please?",
+    "tatoeba": 35267,
+    "example_reading": "mˈeɪ aɪ sˈiː jʊɹ pˈæspoːɹt plˈiːz"
+  },
+  "en.person.n.1": {
+    "reading": "pˈɜːsən",
+    "example": "How much is the tour per person?",
+    "tatoeba": 60893,
+    "example_reading": "hˌaʊ mˈʌtʃ ɪz ðə tˈʊɹ pɜː pˈɜːsən"
+  },
+  "en.phone.n.1": {
+    "reading": "fˈoʊn",
+    "example": "Where can one make a phone call?",
+    "tatoeba": 1713,
+    "example_reading": "wˌɛɹ kæn wˈʌn mˌeɪk ɐ fˈoʊn kˈɔːl"
+  },
+  "en.please.1": {
+    "reading": "plˈiːz",
+    "example": "Could you do me a favour please?",
+    "tatoeba": 6124,
+    "example_reading": "kʊd juː dˈuː mˌiː ɐ fˈeɪvɚ plˈiːz"
+  },
+  "en.prefer.1": {
+    "reading": "aɪ pɹɪfˈɜː tə tɹˈævəl baɪ tɹˈeɪn",
+    "example": "I prefer to travel by bus.",
+    "example_reading": "aɪ pɹɪfˈɜː tə tɹˈævəl baɪ bˈʌs"
+  },
+  "en.read.v.1": {
+    "reading": "ɹˈiːd",
+    "example": "I read a book every morning.",
+    "example_reading": "aɪ ɹˈiːd ɐ bˈʊk ˈɛvɹi mˈɔːɹnɪŋ"
+  },
+  "en.reflection.1": {
+    "reading": "ɪf aɪ hæd mˈoːɹ tˈaɪm aɪ wʊd stˈeɪ lˈɔŋɡɚ",
+    "example": "If I had more money, I would travel more.",
+    "example_reading": "ɪf aɪ hæd mˈoːɹ mˈʌni aɪ wʊd tɹˈævəl mˈoːɹ"
+  },
+  "en.request.join.1": {
+    "reading": "ænd",
+    "example_reading": "bɹˈɛd ænd wˈɔːɾɚ"
+  },
+  "en.request.object.1": {
+    "reading": "hɜː",
+    "example_reading": "aɪ sˈiː hɜː"
+  },
+  "en.request.one-object.1": {
+    "reading": "ˈeɪ",
+    "example_reading": "ɐ bˈʊk"
+  },
+  "en.request.want.1": {
+    "reading": "wˈɔnt",
+    "example_reading": "aɪ wˈɔnt wˈɔːɾɚ"
+  },
+  "en.rice.food.1": {
+    "reading": "kˈʊkt ɹˈaɪs",
+    "example": "I don't want to eat cooked rice.",
+    "tatoeba": 1509564,
+    "example_reading": "aɪ dˈoʊnt wˈɔnt tʊ ˈiːt kˈʊkt ɹˈaɪs"
+  },
+  "en.right.direction.1": {
+    "reading": "ɹˈaɪt",
+    "example": "The shop is on your right.",
+    "example_reading": "ðə ʃˈɑːp ɪz ˌɔn jʊɹ ɹˈaɪt"
+  },
+  "en.room.n.1": {
+    "reading": "ɹˈuːm",
+    "example": "The flowers brightened the room.",
+    "tatoeba": 23767,
+    "example_reading": "ðə flˈaʊɚz bɹˈaɪʔn̩d ðə ɹˈuːm"
+  },
+  "en.school.n.1": {
+    "reading": "skˈuːl",
+    "example": "You won't be in time for school.",
+    "tatoeba": 16003,
+    "example_reading": "juː woʊnt biː ɪn tˈaɪm fɔːɹ skˈuːl"
+  },
+  "en.see.v.1": {
+    "reading": "sˈiː",
+    "example": "I will see him after I get back.",
+    "tatoeba": 20453,
+    "example_reading": "aɪ wɪl sˈiː hˌɪm ˈæftɚɹ aɪ ɡɛt bˈæk"
+  },
+  "en.sequence.1": {
+    "reading": "fˈɜːst wiː ɚɹˈaɪvd ðˈɛn wiː lˈʊkt fɚɹə hoʊtˈɛl",
+    "example": "First we ate, then we went to the museum.",
+    "example_reading": "fˈɜːst wiː ˈeɪt ðˈɛn wiː wɛnt tə ðə mjuːzˈiəm"
+  },
+  "en.seven.number.1": {
+    "reading": "sˈɛvən",
+    "example": "I have to be back home by seven.",
+    "tatoeba": 72351,
+    "example_reading": "aɪ hæv təbi bˈæk hˈoʊm baɪ sˈɛvən"
+  },
+  "en.she.pronoun.1": {
+    "reading": "ʃiː",
+    "example": "She's asking for the impossible.",
+    "tatoeba": 2095,
+    "example_reading": "ʃiːz ˈæskɪŋ fɚðɪ ɪmpˈɑːsᵻbəl"
+  },
+  "en.shop.n.1": {
+    "reading": "ʃˈɑːp",
+    "example": "Many paintings hang in the shop.",
+    "tatoeba": 41042,
+    "example_reading": "mˈɛni pˈeɪntɪŋz hˈæŋ ɪnðə ʃˈɑːp"
+  },
+  "en.six.number.1": {
+    "reading": "sˈɪks",
+    "example": "You should come home before six.",
+    "tatoeba": 72410,
+    "example_reading": "juː ʃˌʊd kˈʌm hˈoʊm bᵻfˌoːɹ sˈɪks"
+  },
+  "en.sleep.v.1": {
+    "reading": "slˈiːp",
+    "example": "I usually sleep for eight hours.",
+    "example_reading": "aɪ jˈuːʒuːəli slˈiːp fɔːɹ ˈeɪt ˈaʊɚz"
+  },
+  "en.small.adj.1": {
+    "reading": "smˈɔːl",
+    "example": "The small dog tried to get away.",
+    "tatoeba": 46552,
+    "example_reading": "ðə smˈɔːl dˈɑːɡ tɹˈaɪd tə ɡɛt ɐwˈeɪ"
+  },
+  "en.sorry.apology.1": {
+    "reading": "sˈɑːɹi",
+    "example": "Sorry, the book is out of stock.",
+    "tatoeba": 43918,
+    "example_reading": "sˈɑːɹi ðə bˈʊk ɪz ˌaʊɾəv stˈɑːk"
+  },
+  "en.speak.v.1": {
+    "reading": "spˈiːk",
+    "example": "You can't speak French, can you?",
+    "tatoeba": 16429,
+    "example_reading": "juː kˈænt spˈiːk fɹˈɛntʃ kˈæn juː"
+  },
+  "en.station.n.1": {
+    "reading": "stˈeɪʃən",
+    "example": "We ran on as far as the station.",
+    "tatoeba": 25983,
+    "example_reading": "wiː ɹˈæn ˌɔn æz fˈɑːɹ æz ðə stˈeɪʃən"
+  },
+  "en.street.n.1": {
+    "reading": "stɹˈiːt",
+    "example": "The street runs along the river.",
+    "tatoeba": 44979,
+    "example_reading": "ðə stɹˈiːt ɹˈʌnz ɐlˈɔŋ ðə ɹˈɪvɚ"
+  },
+  "en.sun.n.1": {
+    "reading": "sˈʌn",
+    "example": "The fruits are dried in the sun.",
+    "tatoeba": 23944,
+    "example_reading": "ðə fɹˈuːts ɑːɹ dɹˈaɪd ɪnðə sˈʌn"
+  },
+  "en.table.n.1": {
+    "reading": "tˈeɪbəl",
+    "example": "Would you wipe the table for me?",
+    "tatoeba": 39589,
+    "example_reading": "wʊd juː wˈaɪp ðə tˈeɪbəl fɔːɹ mˌiː"
+  },
+  "en.take.v.1": {
+    "reading": "tˈeɪk",
+    "example": "You always take things too easy.",
+    "tatoeba": 16764,
+    "example_reading": "juː ˈɔːlweɪz tˈeɪk θˈɪŋz tˈuː ˈiːzi"
+  },
+  "en.tea.drink.1": {
+    "reading": "tˈiː",
+    "example": "Would you like a cup of tea now?",
+    "tatoeba": 54219,
+    "example_reading": "wʊd juː lˈaɪk ɐ kˈʌp ʌv tˈiː nˈaʊ"
+  },
+  "en.thanks.1": {
+    "reading": "θˈæŋk juː",
+    "example": "No, thank you. I'm just looking.",
+    "tatoeba": 66813,
+    "example_reading": "nˈoʊ θˈæŋk juː aɪm dʒˈʌst lˈʊkɪŋ"
+  },
+  "en.there.place.1": {
+    "reading": "ðˈɛɹ",
+    "example": "I left my bag over there.",
+    "example_reading": "aɪ lˈɛft maɪ bˈæɡ ˌoʊvɚ ðˈɛɹ"
+  },
+  "en.they.pronoun.1": {
+    "reading": "ðeɪ",
+    "example": "They say that he hates to study.",
+    "tatoeba": 23596,
+    "example_reading": "ðeɪ sˈeɪ ðæt hiː hˈeɪts tə stˈʌdi"
+  },
+  "en.think.v.1": {
+    "reading": "θˈɪŋk",
+    "example": "I think you should see a doctor.",
+    "tatoeba": 28054,
+    "example_reading": "aɪ θˈɪŋk juː ʃˌʊd sˈiː ɐ dˈɑːktɚ"
+  },
+  "en.three.number.1": {
+    "reading": "θɹˈiː",
+    "example": "Divide the cake among you three.",
+    "tatoeba": 17628,
+    "example_reading": "dᵻvˈaɪd ðə kˈeɪk ɐmˌʌŋ juː θɹˈiː"
+  },
+  "en.ticket.n.1": {
+    "reading": "tˈɪkɪt",
+    "example": "Show your ticket at the barrier.",
+    "tatoeba": 22272,
+    "example_reading": "ʃˈoʊ jʊɹ tˈɪkɪt æt ðə bˈæɹiɚ"
+  },
+  "en.time.n.1": {
+    "reading": "tˈaɪm",
+    "example": "I don't know if I have the time.",
+    "tatoeba": 1292,
+    "example_reading": "aɪ dˈoʊnt nˈoʊ ɪf aɪ hæv ðə tˈaɪm"
+  },
+  "en.today.1": {
+    "reading": "tədˈeɪ",
+    "example": "Have you read today's paper yet?",
+    "tatoeba": 31376,
+    "example_reading": "hæv juː ɹˈɛd tədˈeɪz pˈeɪpɚ jˈɛt"
+  },
+  "en.tomorrow.1": {
+    "reading": "təmˈɑːɹoʊ",
+    "example": "You don't have to come tomorrow.",
+    "tatoeba": 5997,
+    "example_reading": "juː dˈoʊnt hæv tə kˈʌm təmˈɑːɹoʊ"
+  },
+  "en.true.adj.1": {
+    "reading": "tɹˈuː",
+    "example": "That story is true.",
+    "example_reading": "ðæt stˈoːɹi ɪz tɹˈuː"
+  },
+  "en.two.1": {
+    "reading": "tˈuː",
+    "example": "The two of us don't belong here.",
+    "tatoeba": 22611,
+    "example_reading": "ðə tˈuː ʌv ˌʌs dˈoʊnt bᵻlˈɔŋ hˈɪɹ"
+  },
+  "en.understand.v.1": {
+    "reading": "ˌʌndɚstˈænd",
+    "example": "I understand what you're saying.",
+    "tatoeba": 239652,
+    "example_reading": "aɪ ˌʌndɚstˈænd wʌt jʊɹ sˈeɪɪŋ"
+  },
+  "en.wait.request.1": {
+    "reading": "wˈʌn mˈoʊmənt plˈiːz",
+    "example": "One moment, please. Stay in line.",
+    "tatoeba": 6818661,
+    "example_reading": "wˈʌn mˈoʊmənt plˈiːz stˈeɪ ɪn lˈaɪn"
+  },
+  "en.wait.v.1": {
+    "reading": "wˈeɪt",
+    "example": "Let's wait for the rain to stop.",
+    "tatoeba": 26982,
+    "example_reading": "lˈɛts wˈeɪt fɚðə ɹˈeɪn tə stˈɑːp"
+  },
+  "en.water.n.1": {
+    "reading": "wˈɔːɾɚ",
+    "example": "The milk was diluted with water.",
+    "tatoeba": 19476,
+    "example_reading": "ðə mˈɪlk wʌz daɪlˈuːɾᵻd wɪð wˈɔːɾɚ"
+  },
+  "en.we.pronoun.1": {
+    "reading": "wiː",
+    "example": "Come on! We're going to be late.",
+    "tatoeba": 19650,
+    "example_reading": "kˈʌm ˈɔn wɪɹ ɡˌoʊɪŋ təbi lˈeɪt"
+  },
+  "en.week.unit.1": {
+    "reading": "wˈiːk",
+    "example": "I had bought it the week before.",
+    "tatoeba": 42727,
+    "example_reading": "aɪ hæd bˈɔːt ɪt ðə wˈiːk bᵻfˈoːɹ"
+  },
+  "en.wellbeing.1": {
+    "reading": "hˈaʊ ɑːɹ juː",
+    "example": "How are you today?",
+    "example_reading": "hˌaʊ ɑːɹ juː tədˈeɪ"
+  },
+  "en.what.question.1": {
+    "reading": "wˌʌt",
+    "example": "I don't know what to do anymore.",
+    "tatoeba": 1443,
+    "example_reading": "aɪ dˈoʊnt nˈoʊ wʌt tə dˈuː ˌɛnɪmˈoːɹ"
+  },
+  "en.when.question.1": {
+    "reading": "wˌɛn",
+    "example": "It doesn't matter when you come.",
+    "tatoeba": 65959,
+    "example_reading": "ɪt dˈʌzənt mˈæɾɚ wɛn juː kˈʌm"
+  },
+  "en.where.question.1": {
+    "reading": "wˈɛɹ",
+    "example": "Where can one make a phone call?",
+    "tatoeba": 1713,
+    "example_reading": "wˌɛɹ kæn wˈʌn mˌeɪk ɐ fˈoʊn kˈɔːl"
+  },
+  "en.who.question.1": {
+    "reading": "hˈuː",
+    "example": "Do you know who Rie Miyazawa is?",
+    "tatoeba": 16211,
+    "example_reading": "dˈuː juː nˈoʊ hˌuː ɹˈiː mˌɪjɐzˈɑːwə ɪz"
+  },
+  "en.why.question.1": {
+    "reading": "wˈaɪ",
+    "example": "Why do you want to study abroad?",
+    "tatoeba": 16456,
+    "example_reading": "wˌaɪ dˈuː juː wˈɔnt tə stˈʌdi ɐbɹˈɔːd"
+  },
+  "en.work.v.1": {
+    "reading": "wˈɜːk",
+    "example": "You must work very hard on duty.",
+    "tatoeba": 18825,
+    "example_reading": "juː mˈʌst wˈɜːk vˈɛɹi hˈɑːɹd ˌɔn dˈuːɾi"
+  },
+  "en.write.v.1": {
+    "reading": "ɹˈaɪt",
+    "example": "Give me something to write with.",
+    "tatoeba": 25090,
+    "example_reading": "ɡˈɪv mˌiː sˈʌmθɪŋ tə ɹˈaɪt wɪð"
+  },
+  "en.year.unit.1": {
+    "reading": "jˈɪɹ",
+    "example": "It's warm for this time of year.",
+    "tatoeba": 242060,
+    "example_reading": "ɪts wˈɔːɹm fɔːɹ ðɪs tˈaɪm ʌv jˈɪɹ"
+  },
+  "en.yes.response.1": {
+    "reading": "jˈɛs",
+    "example": "Yes, I have seen one many times.",
+    "tatoeba": 35574,
+    "example_reading": "jˈɛs aɪ hæv sˈiːn wˈʌn mˈɛni tˈaɪmz"
+  },
+  "en.yesterday.1": {
+    "reading": "jˈɛstɚdˌeɪ aɪ wɛnt tə ðə stˈeɪʃən",
+    "example": "Yesterday I went to the market.",
+    "example_reading": "jˈɛstɚdˌeɪ aɪ wɛnt tə ðə mˈɑːɹkɪt"
+  },
+  "en.yesterday.time.1": {
+    "reading": "jˈɛstɚdˌeɪ",
+    "example": "We discussed the plan yesterday.",
+    "tatoeba": 29086,
+    "example_reading": "wiː dɪskˈʌst ðə plˈæn jˈɛstɚdˌeɪ"
+  },
+  "en.you.pronoun.1": {
+    "reading": "juː",
+    "example": "Would you like to dance with me?",
+    "tatoeba": 1654,
+    "example_reading": "wʊd juː lˈaɪk tə dˈæns wɪð mˌiː"
+  },
+  "es.after.time.1": {
+    "reading": "despwˈes",
+    "example": "Después de todo el dolor se fue.",
+    "tatoeba": 824994,
+    "example_reading": "despwˈes ðe tˈoðo el ðolˈoɾ se fwˈe"
+  },
+  "es.afternoon.time.1": {
+    "reading": "tˈaɾðe",
+    "example": "Hoy estudio por la tarde.",
+    "example_reading": "ˈoɪ estˈuðjo poɾ la tˈaɾðe"
+  },
+  "es.airport.n.1": {
+    "reading": "ˌaeɾopwˈeɾto",
+    "example": "Nos tropezamos en el aeropuerto.",
+    "tatoeba": 1441358,
+    "example_reading": "nos tɾˌopeθˈamos en el ˌaeɾopwˈeɾto"
+  },
+  "es.always.frequency.1": {
+    "reading": "sjˈempɾe",
+    "example": "Siempre doy algo a los mendigos.",
+    "tatoeba": 436288,
+    "example_reading": "sjˈempɾe ðˈoɪ ˈalɣo a los mendˈiɣos"
+  },
+  "es.aspect.completed.1": {
+    "reading": "komˈi",
+    "example_reading": "aʝˈeɾ komˈi pˈan"
+  },
+  "es.aspect.experience.1": {
+    "reading": "ˈe",
+    "example_reading": "ˈe estˈaðo akˈi ˈantes"
+  },
+  "es.aspect.intention.1": {
+    "reading": "bˈoɪ",
+    "example_reading": "bˈoɪ a βjaxˈaɾ maɲˈana"
+  },
+  "es.aspect.negation.1": {
+    "reading": "nˈo",
+    "example_reading": "nˈo tˈɛŋɡo tjˈempo"
+  },
+  "es.bad.adj.1": {
+    "reading": "mˈalo",
+    "example": "No es malo, sino un poco pesado.",
+    "tatoeba": 489534,
+    "example_reading": "nˈo ˈes mˈalo sˈino ˈum pˈoko pesˈaðo"
+  },
+  "es.because.1": {
+    "reading": "me ɣˈusta ˈeste lˈiβɾo pˌoɾke ˈes ˌinteɾesˈante",
+    "example": "Me gusta este café porque es tranquilo.",
+    "example_reading": "me ɣˈusta ˈeste kafˈe pˌoɾke ˈes tɾankˈilo"
+  },
+  "es.bed.n.1": {
+    "reading": "kˈama",
+    "example": "Ahora deberías volver a la cama.",
+    "tatoeba": 545226,
+    "example_reading": "aˈoɾa ðˌeβeɾˈias βolβˈeɾ a la kˈama"
+  },
+  "es.before.time.1": {
+    "reading": "ˈantes",
+    "example": "Él no está tan gordo como antes.",
+    "tatoeba": 339562,
+    "example_reading": "ˈel nˈo estˈa tˈaŋ ɡˈoɾðo kˌomo ˈantes"
+  },
+  "es.big.adj.1": {
+    "reading": "ɡɾˈande",
+    "example": "Esa habitación no es tan grande.",
+    "tatoeba": 347509,
+    "example_reading": "ˈesa ˌaβitaθjˈon nˈo ˈes tˈaŋ ɡɾˈande"
+  },
+  "es.book.n.1": {
+    "reading": "lˈiβɾo",
+    "example": "Merece la pena leer aquel libro.",
+    "tatoeba": 329916,
+    "example_reading": "meɾˈeθe la pˈena leˈeɾ akˈel lˈiβɾo"
+  },
+  "es.bread.n.1": {
+    "reading": "pˈan",
+    "example": "Compraré un poco de queso y pan.",
+    "tatoeba": 972851,
+    "example_reading": "kˌompɾaɾˈe ˈum pˈoko ðe kˈeso i pˈan"
+  },
+  "es.cat.n.1": {
+    "reading": "ɡˈato",
+    "example": "¡Mira! Hay un gato en la cocina.",
+    "tatoeba": 346297,
+    "example_reading": "mˈiɾa ˈaɪ ˈuŋ ɡˈato en la koθˈina"
+  },
+  "es.chair.n.1": {
+    "reading": "sˈiʎa",
+    "example": "Esta silla es demasiado pequeña.",
+    "tatoeba": 463271,
+    "example_reading": "ˈesta sˈiʎa ˈes ðˌemasjˈaðo pekˈeɲa"
+  },
+  "es.child.family.1": {
+    "reading": "nˈiɲo",
+    "example": "Eso puede hacerlo hasta un niño.",
+    "tatoeba": 346420,
+    "example_reading": "ˈeso pwˈeðe aθˈeɾlo ˌasta ˈun nˈiɲo"
+  },
+  "es.city.n.1": {
+    "reading": "θjuðˈad",
+    "example": "¿Tu escuela está en esta ciudad?",
+    "tatoeba": 536637,
+    "example_reading": "tu eskwˈela estˈa en ˈesta θjuðˈad"
+  },
+  "es.coffee.drink.1": {
+    "reading": "kafˈe",
+    "example": "¿Cuál te gusta mejor, té o café?",
+    "tatoeba": 565818,
+    "example_reading": "kwˈal te ɣˈusta mexˈoɾ tˈe o kafˈe"
+  },
+  "es.come.v.1": {
+    "reading": "benˈiɾ",
+    "example": "Es una pena que no puedas venir.",
+    "tatoeba": 330149,
+    "example_reading": "ˈes ˈuna pˈena ke nˈo pwˈeðas βenˈiɾ"
+  },
+  "es.connect.but.1": {
+    "reading": "pˈeɾo",
+    "example_reading": "kjˈeɾo ˈiɾ pˌeɾo nˈo pwˈeðo"
+  },
+  "es.connect.if.1": {
+    "reading": "sˈi",
+    "example_reading": "si tˈɛŋɡo tjˈempo bˈoɪ"
+  },
+  "es.connect.reason.1": {
+    "reading": "pˈoɾke",
+    "example_reading": "bˈoɪ pˌoɾke tˈɛŋɡo tjˈempo"
+  },
+  "es.connect.then.1": {
+    "reading": "luˈeɣo",
+    "example_reading": "pɾimˈeɾo lˈeo luˈeɣo eskɾˈiβo"
+  },
+  "es.contrast.1": {
+    "reading": "ˌaʊnke ʎoβˈia salˈimos",
+    "example": "Aunque hacía frío, salimos.",
+    "example_reading": "ˌaʊnke aθˈia fɾˈio salˈimos"
+  },
+  "es.country.n.1": {
+    "reading": "paˈis",
+    "example": "El clima de este país es cálido.",
+    "tatoeba": 339620,
+    "example_reading": "el klˈima ðe ˈeste paˈis ˈes kˈaliðo"
+  },
+  "es.day.unit.1": {
+    "reading": "dˈia",
+    "example": "Ese fue el mejor día de mi vida.",
+    "tatoeba": 331209,
+    "example_reading": "ˈese fwˈe el mexˈoɾ ðˈia ðe mi βˈiða"
+  },
+  "es.degree.also.1": {
+    "reading": "tambjˈen",
+    "example_reading": "ʝˈo tambjˈem bˈoɪ"
+  },
+  "es.degree.more.1": {
+    "reading": "mˈas",
+    "example_reading": "mˈas ˈaɣwa"
+  },
+  "es.degree.only.1": {
+    "reading": "sˈolo",
+    "example_reading": "sˈolo kjˈeɾo ˈaɣwa"
+  },
+  "es.degree.very.1": {
+    "reading": "mˈuj",
+    "example_reading": "mˈuj βwˈeno"
+  },
+  "es.disagree.1": {
+    "reading": "entjˈɛndo pˌeɾo nˈo estˈoɪ ðe akwˈeɾðo",
+    "example": "Entiendo tu idea, pero no estoy de acuerdo.",
+    "example_reading": "entjˈɛndo tu iðˈea pˌeɾo nˈo estˈoɪ ðe akwˈeɾðo"
+  },
+  "es.do.v.1": {
+    "reading": "aθˈeɾ",
+    "example": "¡Hay demasiadas cosas que hacer!",
+    "tatoeba": 2850,
+    "example_reading": "ˈaɪ ðˌemasjˈaðas kˈosas ke aθˈeɾ"
+  },
+  "es.door.n.1": {
+    "reading": "pwˈeɾta",
+    "example": "Un hombre feo llamó a mi puerta.",
+    "tatoeba": 526341,
+    "example_reading": "ˈun ˈombɾe fˈeo ʎamˈo a mi pwˈeɾta"
+  },
+  "es.drink.v.1": {
+    "reading": "beβˈeɾ",
+    "example": "Mi hijo comenzó a beber y fumar.",
+    "tatoeba": 880903,
+    "example_reading": "mi ˈixo kˌomenθˈo a βeβˈeɾ i fumˈaɾ"
+  },
+  "es.eat.v.1": {
+    "reading": "komˈeɾ",
+    "example": "Él pidió que le dieran de comer.",
+    "tatoeba": 339665,
+    "example_reading": "ˈel piðjˈo ke le ðjˈeɾan de komˈeɾ"
+  },
+  "es.eight.number.1": {
+    "reading": "ˈotʃo",
+    "example": "Él se fue de la casa a las ocho.",
+    "tatoeba": 817057,
+    "example_reading": "ˈel se fwˈe ðe la kˈasa a las ˈotʃo"
+  },
+  "es.excuse.attention.1": {
+    "reading": "diskˈulpe",
+    "example": "Disculpe, ¿dónde está la salida?",
+    "tatoeba": 3425644,
+    "example_reading": "diskˈulpe dˈonde estˈa la salˈiða"
+  },
+  "es.exit.n.1": {
+    "reading": "salˈiða",
+    "example": "La salida está al final del pasillo.",
+    "example_reading": "la salˈiða estˈa al finˈal ðel pasˈiʎo"
+  },
+  "es.experience.1": {
+    "reading": "ʝˈa ˈe estˈaðo akˈi",
+    "example": "Ya he estado en este museo.",
+    "example_reading": "ʝˈa ˈe estˈaðo en ˈeste musˈeo"
+  },
+  "es.family.n.1": {
+    "reading": "famˈilja",
+    "example": "Te voy a presentar a mi familia.",
+    "tatoeba": 436358,
+    "example_reading": "te βˈoɪ a pɾˌesentˈaɾ a mi famˈilja"
+  },
+  "es.far.place.1": {
+    "reading": "lˈexos",
+    "example": "Mi país está muy lejos de Japón.",
+    "tatoeba": 618871,
+    "example_reading": "mi paˈis estˈa mˈuj lˈexos ðe xapˈon"
+  },
+  "es.father.family.1": {
+    "reading": "pˈaðɾe",
+    "example": "Mi padre acaba de volver a casa.",
+    "tatoeba": 330010,
+    "example_reading": "mi pˈaðɾe akˈaβa ðe βolβˈeɾ a kˈasa"
+  },
+  "es.find.v.1": {
+    "reading": "ˌenkontɾˈaɾ",
+    "example": "Nadie pudo encontrar la caverna.",
+    "tatoeba": 1018684,
+    "example_reading": "nˈaðje pˈuðo ˌenkontɾˈaɾ la kaβˈeɾna"
+  },
+  "es.first.sequence.1": {
+    "reading": "pɾimˈeɾo",
+    "example": "Primero querría pensármelo bien.",
+    "tatoeba": 990495,
+    "example_reading": "pɾimˈeɾo kerˈia pensˈaɾmelo βjˈen"
+  },
+  "es.five.number.1": {
+    "reading": "θˈinko",
+    "example": "La reunión duró hasta las cinco.",
+    "tatoeba": 339029,
+    "example_reading": "la reʊnjˈon duɾˈo ˌasta las θˈinko"
+  },
+  "es.food.n.1": {
+    "reading": "komˈiða",
+    "example": "¿Cuáles son las horas de comida?",
+    "tatoeba": 464503,
+    "example_reading": "kwˈales sˈon las ˈoɾas ðe komˈiða"
+  },
+  "es.four.number.1": {
+    "reading": "kwˈatɾo",
+    "example": "Mi padre murió hace cuatro años.",
+    "tatoeba": 853761,
+    "example_reading": "mi pˈaðɾe muɾjˈo ˈaθe kwˈatɾo ˈaɲos"
+  },
+  "es.friend.person.1": {
+    "reading": "amˈiɣo",
+    "example": "Yo tengo un amigo que es piloto.",
+    "tatoeba": 710492,
+    "example_reading": "ʝˈo tˈɛŋɡo ˈun amˈiɣo ke ˈes pilˈoto"
+  },
+  "es.give.v.1": {
+    "reading": "dˈaɾ",
+    "example": "Te voy a dar un pequeño consejo.",
+    "tatoeba": 1129717,
+    "example_reading": "te βˈoɪ a ðˈaɾ ˈum pekˈeɲo konsˈexo"
+  },
+  "es.go.v.1": {
+    "reading": "ˈiɾ",
+    "example": "Es una pena que no pueda ir hoy.",
+    "tatoeba": 354923,
+    "example_reading": "ˈes ˈuna pˈena ke nˈo pwˈeða ˈiɾ ˈoɪ"
+  },
+  "es.good.adj.1": {
+    "reading": "bwˈeno",
+    "example": "Fumar no es bueno para la salud.",
+    "tatoeba": 344102,
+    "example_reading": "fumˈaɾ nˈo ˈes βwˈeno pˌaɾa la salˈud"
+  },
+  "es.goodbye.1": {
+    "reading": "aðjˈos",
+    "example": "¿Cómo se dice \"adiós\" en alemán?",
+    "tatoeba": 580167,
+    "example_reading": "kˈomo se ðˈiθe aðjˈos en ˌalemˈan"
+  },
+  "es.he.pronoun.1": {
+    "reading": "ˈel",
+    "example": "—¿Cómo te sientes? —preguntó él.",
+    "tatoeba": 127399,
+    "example_reading": "kˈomo te sjˈɛntes pɾˌeɣuntˈo ˈel"
+  },
+  "es.hear.v.1": {
+    "reading": "oˈiɾ",
+    "example": "¿Crees que los peces pueden oír?",
+    "tatoeba": 643724,
+    "example_reading": "kɾˈees ke los pˈeθes pwˈeðen oˈiɾ"
+  },
+  "es.hello.1": {
+    "reading": "ˈola",
+    "example": "Hola, soy Tomoko Sato, de Japón.",
+    "tatoeba": 690746,
+    "example_reading": "ˈola sˈoɪ tomˈoko sˈato de xapˈon"
+  },
+  "es.help.v.1": {
+    "reading": "ˌaʝuðˈaɾ",
+    "example": "Realmente desearía poder ayudar.",
+    "tatoeba": 1522878,
+    "example_reading": "reˈalmˈente ðˌeseaɾˈia poðˈeɾ ˌaʝuðˈaɾ"
+  },
+  "es.here.place.1": {
+    "reading": "akˈi",
+    "example": "Salvo que aquí no es tan simple.",
+    "tatoeba": 2629,
+    "example_reading": "sˈalβo ke akˈi nˈo ˈes tˈan sˈimple"
+  },
+  "es.home.n.1": {
+    "reading": "kˈasa",
+    "example": "Mi padre acaba de volver a casa.",
+    "tatoeba": 330010,
+    "example_reading": "mi pˈaðɾe akˈaβa ðe βolβˈeɾ a kˈasa"
+  },
+  "es.hospital.n.1": {
+    "reading": "ˌospitˈal",
+    "example": "Tom todavía está en el hospital.",
+    "tatoeba": 947073,
+    "example_reading": "tˈom tˌoðaβˈia estˈa en el ˌospitˈal"
+  },
+  "es.hotel.n.1": {
+    "reading": "otˈel",
+    "example": "¿A qué hora debo dejar el hotel?",
+    "tatoeba": 343125,
+    "example_reading": "a kˈe ˈoɾa ðˈeβo ðexˈaɾ el otˈel"
+  },
+  "es.hour.unit.1": {
+    "reading": "ˈoɾa",
+    "example": "Ese anciano me preguntó la hora.",
+    "tatoeba": 338853,
+    "example_reading": "ˈese anθjˈano me pɾˌeɣuntˈo la ˈoɾa"
+  },
+  "es.how.question.1": {
+    "reading": "kˈomo",
+    "example": "—¿Cómo te sientes? —preguntó él.",
+    "tatoeba": 127399,
+    "example_reading": "kˈomo te sjˈɛntes pɾˌeɣuntˈo ˈel"
+  },
+  "es.i.pronoun.1": {
+    "reading": "ʝˈo",
+    "example": "Pero yo entiendo lo que él dice.",
+    "tatoeba": 343840,
+    "example_reading": "pˌeɾo ʝˈo entjˈɛndo lo ke ˈel ðˈiθe"
+  },
+  "es.identity.copula.1": {
+    "reading": "sˈoɪ",
+    "example_reading": "sˈoɪ ˈana"
+  },
+  "es.identity.possession.1": {
+    "reading": "mˈi",
+    "example_reading": "mi lˈiβɾo"
+  },
+  "es.identity.question.1": {
+    "reading": "ˈeɾes",
+    "example_reading": "ˈeɾes ˈana"
+  },
+  "es.important.adj.1": {
+    "reading": "ˌimpoɾtˈante",
+    "example": "Y lo más importante, no mientas.",
+    "tatoeba": 1468152,
+    "example_reading": "i lo mˈas ˌimpoɾtˈante nˈo mjˈɛntas"
+  },
+  "es.know.v.1": {
+    "reading": "saβˈeɾ",
+    "example": "Al no saber qué hacer, la llamé.",
+    "tatoeba": 1130407,
+    "example_reading": "al nˈo saβˈeɾ kˈe aθˈeɾ la ʎamˈe"
+  },
+  "es.last.sequence.1": {
+    "reading": "al finˈal",
+    "example": "Al final encontramos el hotel.",
+    "example_reading": "al finˈal ˌenkontɾˈamos el otˈel"
+  },
+  "es.left.direction.1": {
+    "reading": "iθkjˈeɾða",
+    "example": "Ella se quemó la mano izquierda.",
+    "tatoeba": 340197,
+    "example_reading": "ˈeʎa se kemˈo la mˈano iθkjˈeɾða"
+  },
+  "es.like.v.1": {
+    "reading": "ɡustˈaɾ",
+    "example": "No te preocupes, te va a gustar.",
+    "tatoeba": 4773925,
+    "example_reading": "nˈo te pɾˌeokˈupes te βˈa a ɣustˈaɾ"
+  },
+  "es.location.at.1": {
+    "reading": "ˈen",
+    "example_reading": "estˈoɪ en kˈasa"
+  },
+  "es.location.companion.1": {
+    "reading": "kˈon",
+    "example_reading": "bˈoɪ kon ˈana"
+  },
+  "es.location.destination.1": {
+    "reading": "ˈa",
+    "example_reading": "bˈoɪ a kˈasa"
+  },
+  "es.location.origin.1": {
+    "reading": "dˈe",
+    "example_reading": "bˈɛŋɡo ðe maðɾˈid"
+  },
+  "es.maybe.stance.1": {
+    "reading": "kiθˈas",
+    "example": "Quizás él haya perdido el avión.",
+    "tatoeba": 1179006,
+    "example_reading": "kiθˈas ˈel ˈaʝa peɾðˈiðo el aβjˈon"
+  },
+  "es.meeting.1": {
+    "reading": "mˈutʃo ɣˈusto",
+    "example": "Mucho gusto, señora García.",
+    "example_reading": "mˈutʃo ɣˈusto seɲˈoɾa ɣaɾθˈia"
+  },
+  "es.minute.unit.1": {
+    "reading": "minˈuto",
+    "example": "Él perdió el tren por un minuto.",
+    "tatoeba": 1256201,
+    "example_reading": "ˈel peɾðjˈo el tɾˈem poɾ ˈun minˈuto"
+  },
+  "es.money.n.1": {
+    "reading": "dinˈeɾo",
+    "example": "Este mes estoy escaso de dinero.",
+    "tatoeba": 345139,
+    "example_reading": "ˈeste mˈes estˈoɪ eskˈaso ðe ðinˈeɾo"
+  },
+  "es.month.unit.1": {
+    "reading": "mˈes",
+    "example": "Este mes estoy escaso de dinero.",
+    "tatoeba": 345139,
+    "example_reading": "ˈeste mˈes estˈoɪ eskˈaso ðe ðinˈeɾo"
+  },
+  "es.morning.time.1": {
+    "reading": "maɲˈana",
+    "example": "Por la mañana preparo el desayuno.",
+    "example_reading": "poɾ la maɲˈana pɾepˈaɾo el ðˌesaʝˈuno"
+  },
+  "es.mother.family.1": {
+    "reading": "mˈaðɾe",
+    "example": "Mi madre me tomó la temperatura.",
+    "tatoeba": 332098,
+    "example_reading": "mi mˈaðɾe me tomˈo la tˌempeɾatˈuɾa"
+  },
+  "es.name.1": {
+    "reading": "me ʎˈamo ˈana",
+    "example": "Me llamo Luis y vivo en Madrid.",
+    "example_reading": "me ʎˈamo luˈis i βˈiβo en maðɾˈid"
+  },
+  "es.name.n.1": {
+    "reading": "nˈombɾe",
+    "example": "Su nombre es conocido por todos.",
+    "tatoeba": 346355,
+    "example_reading": "su nˈombɾe ˈes kˌonoθˈiðo poɾ tˈoðos"
+  },
+  "es.near.place.1": {
+    "reading": "θˈeɾka",
+    "example": "Ella se calentó cerca del fuego.",
+    "tatoeba": 525948,
+    "example_reading": "ˈeʎa se kˌalentˈo θˈeɾka ðel fwˈeɣo"
+  },
+  "es.never.frequency.1": {
+    "reading": "nˈunka",
+    "example": "Un japonés nunca haría tal cosa.",
+    "tatoeba": 2725,
+    "example_reading": "ˈun xˌaponˈes nˈunka aɾˈia tˈal kˈosa"
+  },
+  "es.new.adj.1": {
+    "reading": "nwˈeβo",
+    "example": "Déjame conducir tu nuevo Toyota.",
+    "tatoeba": 360339,
+    "example_reading": "dˈexame kˌonduθˈiɾ tu nwˈeβo toʝˈota"
+  },
+  "es.next-week.1": {
+    "reading": "la semˈana ke βjˈene βˈoɪ a βjaxˈaɾ",
+    "example": "La semana que viene voy a visitar a mi hermana.",
+    "example_reading": "la semˈana ke βjˈene βˈoɪ a βˌisitˈaɾ a mi eɾmˈana"
+  },
+  "es.night.time.1": {
+    "reading": "nˈotʃe",
+    "example": "Gracias por una noche agradable.",
+    "tatoeba": 339297,
+    "example_reading": "ɡɾˈaθjas poɾ ˈuna nˈotʃe ˌaɣɾaðˈaβle"
+  },
+  "es.no.response.1": {
+    "reading": "nˈo",
+    "example": "Salvo que aquí no es tan simple.",
+    "tatoeba": 2629,
+    "example_reading": "sˈalβo ke akˈi nˈo ˈes tˈan sˈimple"
+  },
+  "es.now.time.1": {
+    "reading": "aˈoɾa",
+    "example": "Ahora deberías volver a la cama.",
+    "tatoeba": 545226,
+    "example_reading": "aˈoɾa ðˌeβeɾˈias βolβˈeɾ a la kˈama"
+  },
+  "es.okay.response.1": {
+    "reading": "de akwˈeɾðo",
+    "example": "¿Él está de acuerdo con el plan?",
+    "tatoeba": 360159,
+    "example_reading": "ˈel estˈa ðe akwˈeɾðo kon el plˈan"
+  },
+  "es.old.adj.1": {
+    "reading": "bjˈexo",
+    "example": "Uno es nuevo y el otro es viejo.",
+    "tatoeba": 775700,
+    "example_reading": "ˈuno ˈes nwˈeβo i el ˈotɾo ˈes βjˈexo"
+  },
+  "es.one.1": {
+    "reading": "ˈuno",
+    "example": "Entren al autobús de uno en uno.",
+    "tatoeba": 609820,
+    "example_reading": "ˈɛntɾen al ˌaʊtoβˈus ðe ˈuno en ˈuno"
+  },
+  "es.passport.n.1": {
+    "reading": "pˌasapˈoɾte",
+    "example": "¿Qué ha pasado con mi pasaporte?",
+    "tatoeba": 5082900,
+    "example_reading": "kˈe ˈa pasˈaðo kon mi pˌasapˈoɾte"
+  },
+  "es.person.n.1": {
+    "reading": "peɾsˈona",
+    "example": "No sé qué tipo de persona es él.",
+    "tatoeba": 397730,
+    "example_reading": "nˈo sˈe kˈe tˈipo ðe peɾsˈona ˈes ˈel"
+  },
+  "es.phone.n.1": {
+    "reading": "telˈefono",
+    "example": "Una chica me llamó por teléfono.",
+    "tatoeba": 580828,
+    "example_reading": "ˈuna tʃˈika me ʎamˈo poɾ telˈefono"
+  },
+  "es.please.1": {
+    "reading": "poɾ faβˈoɾ",
+    "example": "Absténganse de fumar, por favor.",
+    "tatoeba": 338716,
+    "example_reading": "aβstˈeŋɡanse ðe fumˈaɾ poɾ faβˈoɾ"
+  },
+  "es.prefer.1": {
+    "reading": "pɾefjˈeɾo βjaxˈaɾ en tɾˈen",
+    "example": "Prefiero viajar en autobús.",
+    "example_reading": "pɾefjˈeɾo βjaxˈaɾ en ˌaʊtoβˈus"
+  },
+  "es.read.v.1": {
+    "reading": "leˈeɾ",
+    "example": "Merece la pena leer aquel libro.",
+    "tatoeba": 329916,
+    "example_reading": "meɾˈeθe la pˈena leˈeɾ akˈel lˈiβɾo"
+  },
+  "es.reflection.1": {
+    "reading": "si tuβjˈeɾa mˈas tjˈempo me kˌeðaɾˈia mˈas",
+    "example": "Si tuviera más dinero, viajaría más.",
+    "example_reading": "si tuβjˈeɾa mˈas ðinˈeɾo bjˌaxaɾˈia mˈas"
+  },
+  "es.request.join.1": {
+    "reading": "i",
+    "example_reading": "pˈan i ˈaɣwa"
+  },
+  "es.request.object.1": {
+    "reading": "ˈa",
+    "example_reading": "bˈeo a ˈana"
+  },
+  "es.request.one-object.1": {
+    "reading": "ˈun",
+    "example_reading": "ˈun lˈiβɾo"
+  },
+  "es.request.want.1": {
+    "reading": "kjˈeɾo",
+    "example_reading": "kjˈeɾo ˈaɣwa"
+  },
+  "es.rice.food.1": {
+    "reading": "arˈoθ koθˈiðo",
+    "example": "No quiero comer arroz cocido.",
+    "tatoeba": 1512921,
+    "example_reading": "nˈo kjˈeɾo komˈeɾ arˈoθ koθˈiðo"
+  },
+  "es.right.direction.1": {
+    "reading": "deɾˈetʃa",
+    "example": "La biblioteca está a la derecha.",
+    "tatoeba": 462767,
+    "example_reading": "la βˌiβliotˈeka estˈa a la ðeɾˈetʃa"
+  },
+  "es.room.n.1": {
+    "reading": "ˌaβitaθjˈon",
+    "example": "Él estaba solo en la habitación.",
+    "tatoeba": 339774,
+    "example_reading": "ˈel estˈaβa sˈolo en la ˌaβitaθjˈon"
+  },
+  "es.school.n.1": {
+    "reading": "eskwˈela",
+    "example": "Él va a la escuela en bicicleta.",
+    "tatoeba": 343285,
+    "example_reading": "ˈel βˈa a la eskwˈela em bˌiθiklˈeta"
+  },
+  "es.see.v.1": {
+    "reading": "bˈeɾ",
+    "example": "Mi madre odia ver la televisión.",
+    "tatoeba": 342991,
+    "example_reading": "mi mˈaðɾe ˈoðja βˈeɾ la tˌeleβisjˈon"
+  },
+  "es.sequence.1": {
+    "reading": "pɾimˈeɾo ʎeɣˈamos i luˈeɣo βuskˈamos ˈun otˈel",
+    "example": "Primero comimos y luego fuimos al museo.",
+    "example_reading": "pɾimˈeɾo komˈimos i luˈeɣo fwˈimos al musˈeo"
+  },
+  "es.seven.number.1": {
+    "reading": "sjˈete",
+    "example": "El arcoíris tiene siete colores.",
+    "tatoeba": 339834,
+    "example_reading": "el ˌaɾkoˈiɾis tjˈene sjˈete kolˈoɾes"
+  },
+  "es.she.pronoun.1": {
+    "reading": "ˈeʎa",
+    "example": "¿Cuándo rompió ella esa ventana?",
+    "tatoeba": 338583,
+    "example_reading": "kwˈando rompjˈo ˈeʎa ˈesa βentˈana"
+  },
+  "es.shop.n.1": {
+    "reading": "tjˈɛnda",
+    "example": "Todo es muy caro en esta tienda.",
+    "tatoeba": 434691,
+    "example_reading": "tˈoðo ˈes mˈuj kˈaɾo en ˈesta tjˈɛnda"
+  },
+  "es.six.number.1": {
+    "reading": "sˈeɪs",
+    "example": "Vuelvo a casa antes de las seis.",
+    "tatoeba": 453097,
+    "example_reading": "bwˈelβo a kˈasa ˈantes ðe las sˈeɪs"
+  },
+  "es.sleep.v.1": {
+    "reading": "doɾmˈiɾ",
+    "example": "Mi mujer está intentando dormir.",
+    "tatoeba": 490915,
+    "example_reading": "mi muxˈeɾ estˈa ˌintentˈando ðoɾmˈiɾ"
+  },
+  "es.small.adj.1": {
+    "reading": "pekˈeɲo",
+    "example": "Japón es más pequeño que Canadá.",
+    "tatoeba": 727762,
+    "example_reading": "xapˈon ˈes mˈas pekˈeɲo ke kˌanaðˈa"
+  },
+  "es.sorry.apology.1": {
+    "reading": "lo sjˈɛnto",
+    "example": "Lo siento, no aceptamos cheques.",
+    "tatoeba": 732980,
+    "example_reading": "lo sjˈɛnto nˈo ˌaθepːtˈamos tʃˈekes"
+  },
+  "es.speak.v.1": {
+    "reading": "aβlˈaɾ",
+    "example": "¿Puedo hablar con la Sra. Brown?",
+    "tatoeba": 2799,
+    "example_reading": "pwˈeðo aβlˈaɾ kon la seɲˈoɾa bɾˈown"
+  },
+  "es.station.n.1": {
+    "reading": "ˌestaθjˈon",
+    "example": "¿Dónde está la estación de tren?",
+    "tatoeba": 549015,
+    "example_reading": "dˈonde estˈa la ˌestaθjˈon de tɾˈen"
+  },
+  "es.street.n.1": {
+    "reading": "kˈaʎe",
+    "example": "Había muchos coches en la calle.",
+    "tatoeba": 339661,
+    "example_reading": "aβˈia mˈutʃos kˈotʃes en la kˈaʎe"
+  },
+  "es.sun.n.1": {
+    "reading": "sˈol",
+    "example": "El Sol siempre sale por el este.",
+    "tatoeba": 1173853,
+    "example_reading": "el sˈol sjˈempɾe sˈale poɾ el ˈeste"
+  },
+  "es.table.n.1": {
+    "reading": "mˈesa",
+    "example": "Ella dejó la caja sobre la mesa.",
+    "tatoeba": 345725,
+    "example_reading": "ˈeʎa ðexˈo la kˈaxa sˌoβɾe la mˈesa"
+  },
+  "es.take.v.1": {
+    "reading": "tomˈaɾ",
+    "example": "¿Podría tomar su libro prestado?",
+    "tatoeba": 342970,
+    "example_reading": "poðɾˈia tomˈaɾ su lˈiβɾo pɾestˈaðo"
+  },
+  "es.tea.drink.1": {
+    "reading": "tˈe",
+    "example": "Hablemos mientras tomamos un té.",
+    "tatoeba": 339524,
+    "example_reading": "aβlˈemos mjˌentɾas tomˈamos ˈun tˈe"
+  },
+  "es.thanks.1": {
+    "reading": "ɡɾˈaθjas",
+    "example": "Gracias por una noche agradable.",
+    "tatoeba": 339297,
+    "example_reading": "ɡɾˈaθjas poɾ ˈuna nˈotʃe ˌaɣɾaðˈaβle"
+  },
+  "es.there.place.1": {
+    "reading": "aʎˈi",
+    "example": "Hace diez años ella estaba allí.",
+    "tatoeba": 340393,
+    "example_reading": "ˈaθe ðjˈeθ ˈaɲos ˈeʎa estˈaβa aʎˈi"
+  },
+  "es.they.pronoun.1": {
+    "reading": "ˈeʎos",
+    "example": "Ellos tenían una cultura propia.",
+    "tatoeba": 346548,
+    "example_reading": "ˈeʎos tenˈian ˈuna kultˈuɾa pɾˈopja"
+  },
+  "es.think.v.1": {
+    "reading": "kɾeˈeɾ",
+    "example": "Esto me parece difícil de creer.",
+    "tatoeba": 921753,
+    "example_reading": "ˈesto me paɾˈeθe ðifˈiθil ðe kɾeˈeɾ"
+  },
+  "es.three.number.1": {
+    "reading": "tɾˈes",
+    "example": "Mi padre atrapó tres peces ayer.",
+    "tatoeba": 336396,
+    "example_reading": "mi pˈaðɾe ˌatɾapˈo tɾˈes pˈeθes aʝˈeɾ"
+  },
+  "es.ticket.n.1": {
+    "reading": "biʎˈete",
+    "example": "¿Dónde puedo comprar un billete?",
+    "tatoeba": 687573,
+    "example_reading": "dˈonde pwˈeðo kompɾˈaɾ ˈum biʎˈete"
+  },
+  "es.time.n.1": {
+    "reading": "tjˈempo",
+    "example": "Tengo tiempo para tomar un café.",
+    "example_reading": "tˈɛŋɡo tjˈempo pˌaɾa tomˈaɾ ˈun kafˈe"
+  },
+  "es.today.1": {
+    "reading": "ˈoɪ",
+    "example": "Hoy no hace calor especialmente.",
+    "tatoeba": 329831,
+    "example_reading": "ˈoɪ nˈo ˈaθe kalˈoɾ ˌespeθjˈalmˈente"
+  },
+  "es.tomorrow.1": {
+    "reading": "maɲˈana",
+    "example": "Te llamo mañana por la tarde.",
+    "example_reading": "te ʎˈamo maɲˈana poɾ la tˈaɾðe"
+  },
+  "es.true.adj.1": {
+    "reading": "bˌeɾðaðˈeɾo",
+    "example": "¿Cuál es tu verdadero propósito?",
+    "tatoeba": 859411,
+    "example_reading": "kwˈal ˈes tu βˌeɾðaðˈeɾo pɾopˈosito"
+  },
+  "es.two.1": {
+    "reading": "dˈos",
+    "example": "Así mato dos pájaros de un tiro.",
+    "tatoeba": 3034,
+    "example_reading": "asˈi mˈato ðˈos pˈaxaɾos ðe ˈun tˈiɾo"
+  },
+  "es.understand.v.1": {
+    "reading": "ˌentendˈeɾ",
+    "example": "Él no podía entender la oración.",
+    "tatoeba": 576602,
+    "example_reading": "ˈel nˈo poðˈia ˌentendˈeɾ la ˌoɾaθjˈon"
+  },
+  "es.wait.request.1": {
+    "reading": "ˈun momˈɛnto poɾ faβˈoɾ",
+    "example": "Espera aquí un momento, por favor.",
+    "tatoeba": 560546,
+    "example_reading": "espˈeɾa akˈi ˈun momˈɛnto poɾ faβˈoɾ"
+  },
+  "es.wait.v.1": {
+    "reading": "ˌespeɾˈaɾ",
+    "example": "Vamos a esperar el tren aquí.",
+    "example_reading": "bˈamos a ˌespeɾˈaɾ el tɾˈen akˈi"
+  },
+  "es.water.n.1": {
+    "reading": "ˈaɣwa",
+    "example": "Por favor, dame un vaso de agua.",
+    "tatoeba": 439839,
+    "example_reading": "poɾ faβˈoɾ dˈame ˈum bˈaso ðe ˈaɣwa"
+  },
+  "es.we.pronoun.1": {
+    "reading": "nosˈotɾos",
+    "example": "¿Te gustaría comer con nosotros?",
+    "tatoeba": 672084,
+    "example_reading": "te ɣˌustaɾˈia komˈeɾ kon nosˈotɾos"
+  },
+  "es.week.unit.1": {
+    "reading": "semˈana",
+    "example": "Estuvo enfermo la semana pasada.",
+    "tatoeba": 339567,
+    "example_reading": "estˈuβo emfˈeɾmo la semˈana pasˈaða"
+  },
+  "es.wellbeing.1": {
+    "reading": "kˈomo estˈas",
+    "example": "¿Cómo estás hoy?",
+    "example_reading": "kˈomo estˈas ˈoɪ"
+  },
+  "es.what.question.1": {
+    "reading": "kˈe",
+    "example": "¿Qué vas a comer hoy?",
+    "example_reading": "kˈe βˈas a komˈeɾ ˈoɪ"
+  },
+  "es.when.question.1": {
+    "reading": "kwˈando",
+    "example": "¿Cuándo me podrán devolver esto?",
+    "tatoeba": 329826,
+    "example_reading": "kwˈando me poðɾˈan dˌeβolβˈeɾ ˈesto"
+  },
+  "es.where.question.1": {
+    "reading": "dˈonde",
+    "example": "¿Dónde está la pasta de dientes?",
+    "tatoeba": 473453,
+    "example_reading": "dˈonde estˈa la pˈasta ðe ðjˈɛntes"
+  },
+  "es.who.question.1": {
+    "reading": "kjˈen",
+    "example": "¿Quién compra este tipo de arte?",
+    "tatoeba": 2983,
+    "example_reading": "kjˈen kˈompɾa ˈeste tˈipo ðe ˈaɾte"
+  },
+  "es.why.question.1": {
+    "reading": "poɾ kˈe",
+    "example": "¿Por qué no vienes a visitarnos?",
+    "tatoeba": 2644,
+    "example_reading": "poɾ kˈe nˈo βjˈenes a βˌisitˈaɾnos"
+  },
+  "es.work.v.1": {
+    "reading": "tɾˌaβaxˈaɾ",
+    "example": "Quiero trabajar con su compañía.",
+    "tatoeba": 437078,
+    "example_reading": "kjˈeɾo tɾˌaβaxˈaɾ kon su kˌompaɲˈia"
+  },
+  "es.write.v.1": {
+    "reading": "ˌeskɾiβˈiɾ",
+    "example": "Voy a escribir una carta mañana.",
+    "tatoeba": 727882,
+    "example_reading": "bˈoɪ a ˌeskɾiβˈiɾ ˈuna kˈaɾta maɲˈana"
+  },
+  "es.year.unit.1": {
+    "reading": "ˈaɲo",
+    "example": "El año pasado hubo mucha lluvia.",
+    "tatoeba": 358508,
+    "example_reading": "el ˈaɲo pasˈaðo ˈuβo mˈutʃa ʎˈuβja"
+  },
+  "es.yes.response.1": {
+    "reading": "sˈi",
+    "example": "¿Ella era bachiller? Sí, así es.",
+    "tatoeba": 340221,
+    "example_reading": "ˈeʎa ˈeɾa βˌatʃiʎˈeɾ sˈi asˈi ˈes"
+  },
+  "es.yesterday.1": {
+    "reading": "aʝˈeɾ fwˈi a la ˌestaθjˈon",
+    "example": "Ayer fui al mercado.",
+    "example_reading": "aʝˈeɾ fwˈi al meɾkˈaðo"
+  },
+  "es.yesterday.time.1": {
+    "reading": "aʝˈeɾ",
+    "example": "Mi padre atrapó tres peces ayer.",
+    "tatoeba": 336396,
+    "example_reading": "mi pˈaðɾe ˌatɾapˈo tɾˈes pˈeθes aʝˈeɾ"
+  },
+  "es.you.pronoun.1": {
+    "reading": "tˈu",
+    "example": "Tú no sabes lo que es ser pobre.",
+    "tatoeba": 346396,
+    "example_reading": "tˈu nˈo sˈaβes lo ke ˈes sˈer pˈoβɾe"
+  },
+  "fr.after.time.1": {
+    "reading": "apʁˈɛ",
+    "example": "Je te retrouve après le cours.",
+    "example_reading": "ʒə- tə- ʁətʁˈuv apʁˌɛ lə- kˈuʁ"
+  },
+  "fr.afternoon.time.1": {
+    "reading": "apʁˌɛmidˈi",
+    "example": "Êtes-vous libre cet après-midi ?",
+    "tatoeba": 8469,
+    "example_reading": "ˈɛtvu lˈibʁ sɛt apʁˌɛmidˈi"
+  },
+  "fr.airport.n.1": {
+    "reading": "aeʁopˈɔʁ",
+    "example": "Je suis maintenant à l'aéroport.",
+    "tatoeba": 6539,
+    "example_reading": "ʒə- syˌi mɛ̃tnˈɑ̃ a laeʁopˈɔʁ"
+  },
+  "fr.always.frequency.1": {
+    "reading": "tuʒˈuʁ",
+    "example": "C'est toujours tel que ça a été.",
+    "tatoeba": 3172,
+    "example_reading": "sɛ tuʒˌuʁ tɛl kə sa a etˈe"
+  },
+  "fr.aspect.completed.1": {
+    "reading": "mɑ̃ʒˈe",
+    "example_reading": "ʒe mɑ̃ʒˈe dy- pˈɛ̃"
+  },
+  "fr.aspect.experience.1": {
+    "reading": "deʒˈa",
+    "example_reading": "ʒə- syˌi deʒˈa vənˈy isˈi"
+  },
+  "fr.aspect.intention.1": {
+    "reading": "vˈɛ",
+    "example_reading": "ʒə- vˈɛ vwajaʒˈe dəmˈɛ̃"
+  },
+  "fr.aspect.negation.1": {
+    "reading": "nə-",
+    "example_reading": "ʒə- nə- sˈɛ pˈa"
+  },
+  "fr.aspect.negation.2": {
+    "reading": "pˈa",
+    "example_reading": "ʒə- nə- sˈɛ pˈa"
+  },
+  "fr.bad.adj.1": {
+    "reading": "movˈɛ",
+    "example": "Fumer est mauvais pour la santé.",
+    "tatoeba": 9296,
+    "example_reading": "fymˈe ɛ movˈɛ puʁ la- sɑ̃tˈe"
+  },
+  "fr.because.1": {
+    "reading": "ʒˈɛm sə- lˈivʁ paʁskˌil ɛt ɛ̃teʁɛsˈɑ̃",
+    "example": "J’aime ce café parce qu’il est calme.",
+    "example_reading": "ʒˈɛm sə- kafˈe paʁskˌil ɛ kˈalm"
+  },
+  "fr.bed.n.1": {
+    "reading": "lˈi",
+    "example": "Le livre est sur le lit.",
+    "example_reading": "lə- lˈivʁ ɛ syʁ lə- lˈi"
+  },
+  "fr.before.time.1": {
+    "reading": "avˈɑ̃",
+    "example": "Lavez vos mains avant de manger.",
+    "tatoeba": 332268,
+    "example_reading": "lavˈe vo mˈɛ̃z avˌɑ̃ də- mɑ̃ʒˈe"
+  },
+  "fr.big.adj.1": {
+    "reading": "ɡʁˈɑ̃",
+    "example": "Le jardin est grand.",
+    "example_reading": "lə- ʒaʁdˈɛ̃ ɛ ɡʁˈɑ̃"
+  },
+  "fr.book.n.1": {
+    "reading": "lˈivʁ",
+    "example": "J'avais deux copies de ce livre.",
+    "tatoeba": 7101,
+    "example_reading": "ʒavˈɛ dˈø kopˈi də- sə- lˈivʁ"
+  },
+  "fr.bread.n.1": {
+    "reading": "pˈɛ̃",
+    "example": "Il m'a donné du pain et du lait.",
+    "tatoeba": 132232,
+    "example_reading": "il ma dɔnˈe dy- pˈɛ̃ e dy- lˈɛ"
+  },
+  "fr.cat.n.1": {
+    "reading": "ʃˈa",
+    "example": "Il y avait un chat sur la table.",
+    "tatoeba": 12677,
+    "example_reading": "il i avˈɛt œ̃ ʃˈa syʁ la- tˈabl"
+  },
+  "fr.chair.n.1": {
+    "reading": "ʃˈɛz",
+    "example": "Tu peux t'asseoir sur la chaise.",
+    "tatoeba": 458184,
+    "example_reading": "ty pˈø taswˈaʁ syʁ la- ʃˈɛz"
+  },
+  "fr.child.family.1": {
+    "reading": "ɑ̃fˈɑ̃",
+    "example": "J'ai vu un homme avec un enfant.",
+    "tatoeba": 7300,
+    "example_reading": "ʒe vˈy œ̃n ˈɔm avˌɛk œ̃n ɑ̃fˈɑ̃"
+  },
+  "fr.city.n.1": {
+    "reading": "vˈil",
+    "example": "Je vais rester dans cette ville.",
+    "tatoeba": 8123,
+    "example_reading": "ʒə- vˈɛ ʁɛstˈe dɑ̃ sɛt vˈil"
+  },
+  "fr.coffee.drink.1": {
+    "reading": "kafˈe",
+    "example": "Je n'aime ni le thé, ni le café.",
+    "tatoeba": 6553,
+    "example_reading": "ʒə- nˈɛm ni lə- tˈe ni lə- kafˈe"
+  },
+  "fr.come.v.1": {
+    "reading": "vənˈiʁ",
+    "example": "J'ai pensé qu'il pourrait venir.",
+    "tatoeba": 351176,
+    "example_reading": "ʒe pɑ̃sˈe kil puʁˈɛ vənˈiʁ"
+  },
+  "fr.connect.but.1": {
+    "reading": "mˈɛ",
+    "example_reading": "ʒə- vˈø vənˈiʁ mɛ ʒə- nə- pˈø pˈa"
+  },
+  "fr.connect.if.1": {
+    "reading": "sˈi",
+    "example_reading": "sˈi ʒe lə- tˈɑ̃ ʒə- vjɛ̃dʁˈe"
+  },
+  "fr.connect.reason.1": {
+    "reading": "paʁskˈə",
+    "example_reading": "ʒə- vjˈɛ̃ paʁskˌə ʒe lə- tˈɑ̃"
+  },
+  "fr.connect.then.1": {
+    "reading": "pyˈi",
+    "example_reading": "ʒə- lˈi pyˈi ʒekʁˈi"
+  },
+  "fr.contrast.1": {
+    "reading": "bjˈɛ̃ kil plˈøv nu sɔm sɔʁtˈi",
+    "example": "Bien qu’il fasse froid, nous sommes sortis.",
+    "example_reading": "bjˈɛ̃ kil fˈas fʁwˈa nu sɔm sɔʁtˈi"
+  },
+  "fr.country.n.1": {
+    "reading": "pɛˈi",
+    "example": "Le Japon est un pays industriel.",
+    "tatoeba": 129734,
+    "example_reading": "lə- ʒapˈɔ̃ ɛt œ̃ pɛˈiz ɛ̃dystʁiˈɛl"
+  },
+  "fr.day.unit.1": {
+    "reading": "ʒˈuʁ",
+    "example": "Hier n'était juste pas mon jour.",
+    "tatoeba": 8289,
+    "example_reading": "jˈɛʁ netˈɛ ʒˈyst pa mɔ̃ ʒˈuʁ"
+  },
+  "fr.degree.also.1": {
+    "reading": "osˈi",
+    "example_reading": "mwˌa osˈi ʒi vˈɛ"
+  },
+  "fr.degree.more.1": {
+    "reading": "plˈy",
+    "example_reading": "ply dˈo"
+  },
+  "fr.degree.only.1": {
+    "reading": "sølmˈɑ̃",
+    "example_reading": "ʒə- vˈø sølmˈɑ̃ də- lˈo"
+  },
+  "fr.degree.very.1": {
+    "reading": "tʁˈɛ",
+    "example_reading": "tʁɛ bˈɔ̃"
+  },
+  "fr.disagree.1": {
+    "reading": "ʒə- kɔ̃pʁˈɑ̃ mɛ ʒə- nə- syˌi pa dakˈɔʁ",
+    "example": "Je comprends ton idée, mais je ne suis pas d’accord.",
+    "example_reading": "ʒə- kɔ̃pʁˈɑ̃ tɔ̃n idˈe mɛ ʒə- nə- syˌi pa dakˈɔʁ"
+  },
+  "fr.do.v.1": {
+    "reading": "fˈɛʁ",
+    "example": "J'ai beaucoup de choses à faire.",
+    "tatoeba": 7194,
+    "example_reading": "ʒe bokˌu də- ʃˈozz a fˈɛʁ"
+  },
+  "fr.door.n.1": {
+    "reading": "pˈɔʁt",
+    "example": "Ils t'attendent devant la porte.",
+    "tatoeba": 4149,
+    "example_reading": "il tatˈɑ̃d dəvˈɑ̃ la- pˈɔʁt"
+  },
+  "fr.drink.v.1": {
+    "reading": "bwˈaʁ",
+    "example": "Je désire quelque chose à boire.",
+    "tatoeba": 6759,
+    "example_reading": "ʒə- dezˈiʁ kˌɛlkə ʃˈɔz a bwˈaʁ"
+  },
+  "fr.eat.v.1": {
+    "reading": "mɑ̃ʒˈe",
+    "example": "Il avait à peine de quoi manger.",
+    "tatoeba": 131464,
+    "example_reading": "il avˈɛt a pˈɛn də- kwˌa mɑ̃ʒˈe"
+  },
+  "fr.eight.number.1": {
+    "reading": "yˈit",
+    "example": "Attends jusqu'à dix-huit heures.",
+    "tatoeba": 1313622,
+    "example_reading": "atˈɑ̃ ʒyska dˈizyˈit ˈœʁ"
+  },
+  "fr.excuse.attention.1": {
+    "reading": "ɛkskyzˈemwˈa",
+    "example": "Excusez-moi, avez-vous l'heure ?",
+    "tatoeba": 11955,
+    "example_reading": "ɛkskyzˈemwˈa avˈevu lˈœʁ"
+  },
+  "fr.exit.n.1": {
+    "reading": "sɔʁtˈi",
+    "example": "La sortie se trouve à droite.",
+    "example_reading": "la- sɔʁtˈi sə- tʁˈuv a dʁwˈat"
+  },
+  "fr.experience.1": {
+    "reading": "ʒə- syˌi deʒˈa vənˈy isˈi",
+    "example": "Je suis déjà venu dans ce musée.",
+    "example_reading": "ʒə- syˌi deʒˈa vənˈy dɑ̃ sə- myzˈe"
+  },
+  "fr.family.n.1": {
+    "reading": "famˈij",
+    "example": "La télé ruine la vie de famille.",
+    "tatoeba": 15134,
+    "example_reading": "la- telˈe ʁyˈin la- vˈi də- famˈij"
+  },
+  "fr.far.place.1": {
+    "reading": "lwˈɛ̃",
+    "example": "Ne va pas trop loin devant nous.",
+    "tatoeba": 7972,
+    "example_reading": "nə- vˈa pa tʁo lwˌɛ̃ dəvˈɑ̃ nˈu"
+  },
+  "fr.father.family.1": {
+    "reading": "pˈɛʁ",
+    "example": "Mon père aime voyager par avion.",
+    "tatoeba": 7650,
+    "example_reading": "mɔ̃ pˈɛʁ ˈɛm vwajaʒˈe paʁ avjˈɔ̃"
+  },
+  "fr.find.v.1": {
+    "reading": "tʁuvˈe",
+    "example": "Peux-tu me trouver un logement ?",
+    "tatoeba": 1206609,
+    "example_reading": "pˈøty mə- tʁuvˈe œ̃ loʒmˈɑ̃"
+  },
+  "fr.first.sequence.1": {
+    "reading": "dabˈɔʁ",
+    "example": "Tout d'abord, je dois dire ceci.",
+    "tatoeba": 13421,
+    "example_reading": "tu dabˈɔʁ ʒə- dwˈa dˈiʁ səsˈi"
+  },
+  "fr.five.number.1": {
+    "reading": "sˈɛ̃k",
+    "example": "J'ai été ici depuis cinq heures.",
+    "tatoeba": 7488,
+    "example_reading": "ʒe etˈe isˈi dəpyˌi sˈɛ̃k ˈœʁ"
+  },
+  "fr.food.n.1": {
+    "reading": "nuʁitˈyʁ",
+    "example": "Il aime la nourriture italienne.",
+    "tatoeba": 130504,
+    "example_reading": "il ˈɛm la- nuʁitˈyʁ italjˈɛn"
+  },
+  "fr.four.number.1": {
+    "reading": "kˈatʁ",
+    "example": "Je suis enceinte de quatre mois.",
+    "tatoeba": 4077,
+    "example_reading": "ʒə- syˌiz ɑ̃sˈɛ̃t də- kˈatʁ mwˈa"
+  },
+  "fr.friend.person.1": {
+    "reading": "amˈi",
+    "example": "Il n'a pas d'ami avec qui jouer.",
+    "tatoeba": 14574,
+    "example_reading": "il na pa damˈi avˌɛk ki ʒwˈe"
+  },
+  "fr.give.v.1": {
+    "reading": "dɔnˈe",
+    "example": "Laisse-moi te donner un conseil.",
+    "tatoeba": 139513,
+    "example_reading": "lˈɛsmwˌa tə- dɔnˈe œ̃ kɔ̃sˈɛj"
+  },
+  "fr.go.v.1": {
+    "reading": "alˈe",
+    "example": "J'aimerais aller aux États-Unis.",
+    "tatoeba": 7401,
+    "example_reading": "ʒɛmʁˈɛz alˈe oz etˈazynˈi"
+  },
+  "fr.good.adj.1": {
+    "reading": "bˈɔ̃",
+    "example": "Mon mari est très bon cuisinier.",
+    "tatoeba": 7655,
+    "example_reading": "mɔ̃ maʁˈi ɛ tʁɛ bˈɔ̃ kyizinjˈe"
+  },
+  "fr.goodbye.1": {
+    "reading": "o ʁəvwˈaʁ",
+    "example": "Ne sors pas sans dire au revoir.",
+    "tatoeba": 11637,
+    "example_reading": "nə- sˈɔʁ pa sɑ̃ dˈiʁ o ʁəvwˈaʁ"
+  },
+  "fr.he.pronoun.1": {
+    "reading": "ˈil",
+    "example": "Il arrive à huit heures.",
+    "example_reading": "il aʁˈiv a yˈit ˈœʁ"
+  },
+  "fr.hear.v.1": {
+    "reading": "ɑ̃tˈɑ̃dʁ",
+    "example": "Je suis heureux d'entendre cela.",
+    "tatoeba": 7071,
+    "example_reading": "ʒə- syˌiz øʁˈø dɑ̃tˈɑ̃dʁ səlˈa"
+  },
+  "fr.hello.1": {
+    "reading": "bɔ̃ʒˈuʁ",
+    "example": "Le petit garçon m'a dit bonjour.",
+    "tatoeba": 392050,
+    "example_reading": "lə- pətˈi ɡaʁsˈɔ̃ ma dˈi bɔ̃ʒˈuʁ"
+  },
+  "fr.help.v.1": {
+    "reading": "ɛdˈe",
+    "example": "Je n'ai pas d'amis pour m'aider.",
+    "tatoeba": 6319,
+    "example_reading": "ʒə- ne pa damˈi puʁ mɛdˈe"
+  },
+  "fr.here.place.1": {
+    "reading": "isˈi",
+    "example": "J'ai été ici depuis cinq heures.",
+    "tatoeba": 7488,
+    "example_reading": "ʒe etˈe isˈi dəpyˌi sˈɛ̃k ˈœʁ"
+  },
+  "fr.home.n.1": {
+    "reading": "mɛzˈɔ̃",
+    "example": "Oh, non ! Ma maison est en feu !",
+    "tatoeba": 13010,
+    "example_reading": "ˈɔ nɔ̃ ma- mɛzˈɔ̃ ɛt ɑ̃ fˈø"
+  },
+  "fr.hospital.n.1": {
+    "reading": "opitˈal",
+    "example": "Elle m'a accompagné à l'hôpital.",
+    "tatoeba": 133663,
+    "example_reading": "ɛl ma akɔ̃panjˈe a lopitˈal"
+  },
+  "fr.hotel.n.1": {
+    "reading": "otˈɛl",
+    "example": "L'hôtel Hilton, s'il vous plaît.",
+    "tatoeba": 13179,
+    "example_reading": "lotˈɛl iltˈɔ̃ sil vu plˈɛ"
+  },
+  "fr.hour.unit.1": {
+    "reading": "ˈœʁ",
+    "example": "J'étais à l'heure pour le dîner.",
+    "tatoeba": 7040,
+    "example_reading": "ʒetˈɛz a lˈœʁ puʁ lə- dinˈe"
+  },
+  "fr.how.question.1": {
+    "reading": "kɔmˈɑ̃",
+    "example": "Comment se portent les enfants ?",
+    "tatoeba": 8177,
+    "example_reading": "kɔmˌɑ̃ sə- pˈɔʁt le-z ɑ̃fˈɑ̃"
+  },
+  "fr.i.pronoun.1": {
+    "reading": "ʒə-",
+    "example": "Je ne sais pas si j'ai le temps.",
+    "tatoeba": 3107,
+    "example_reading": "ʒə- nə- sˈɛ pa sˈi ʒe lə- tˈɑ̃"
+  },
+  "fr.identity.copula.1": {
+    "reading": "syˈi",
+    "example_reading": "ʒə- syˌiz anˈa"
+  },
+  "fr.identity.possession.1": {
+    "reading": "mɔ̃",
+    "example_reading": "mɔ̃ lˈivʁ"
+  },
+  "fr.identity.question.1": {
+    "reading": "ˈɛ",
+    "example_reading": "ty ɛz anˈa"
+  },
+  "fr.important.adj.1": {
+    "reading": "ɛ̃pɔʁtˈɑ̃",
+    "example": "Ce problème n'est pas important.",
+    "tatoeba": 1013018,
+    "example_reading": "sə- pʁɔblˈɛm nɛ paz ɛ̃pɔʁtˈɑ̃"
+  },
+  "fr.know.v.1": {
+    "reading": "savwˈaʁ",
+    "example": "Il fait semblant de tout savoir.",
+    "tatoeba": 131674,
+    "example_reading": "il fˈɛ sɑ̃blˈɑ̃ də- tu savwˈaʁ"
+  },
+  "fr.last.sequence.1": {
+    "reading": "a la- fˈɛ̃",
+    "example": "Je l'ai entendue jusqu'à la fin.",
+    "tatoeba": 127813,
+    "example_reading": "ʒə- le ɑ̃tɑ̃dˈy ʒyska la- fˈɛ̃"
+  },
+  "fr.left.direction.1": {
+    "reading": "ɡˈoʃ",
+    "example": "Tourne à gauche au coin suivant.",
+    "tatoeba": 438666,
+    "example_reading": "tˈuʁn a ɡˈoʃ o kwˈɛ̃ syivˈɑ̃"
+  },
+  "fr.like.v.1": {
+    "reading": "ɛmˈe",
+    "example": "Tu te mettras bientôt à l'aimer.",
+    "tatoeba": 499065,
+    "example_reading": "ty tə- mɛtʁˈa bjɛ̃tˈoː a lɛmˈe"
+  },
+  "fr.location.at.1": {
+    "reading": "ˈa",
+    "example_reading": "ʒə- syˌiz a la- mɛzˈɔ̃"
+  },
+  "fr.location.companion.1": {
+    "reading": "avˈɛk",
+    "example_reading": "ʒə- vˈɛ avˌɛk anˈa"
+  },
+  "fr.location.destination.1": {
+    "reading": "o",
+    "example_reading": "ʒə- vˈɛz o maʁʃˈe"
+  },
+  "fr.location.origin.1": {
+    "reading": "də-",
+    "example_reading": "ʒə- vjˈɛ̃ də- paʁˈi"
+  },
+  "fr.maybe.stance.1": {
+    "reading": "pˈøtˈɛtʁ",
+    "example": "Il a peut-être perdu son chemin.",
+    "tatoeba": 133053,
+    "example_reading": "il a pˈøtˈɛtʁ pɛʁdˈy sɔ̃ ʃəmˈɛ̃"
+  },
+  "fr.meeting.1": {
+    "reading": "ʁavˈi də- vu ʁɑ̃kɔ̃tʁˈe",
+    "example": "Ravi de vous rencontrer, madame.",
+    "example_reading": "ʁavˈi də- vu ʁɑ̃kɔ̃tʁˈe madˈam"
+  },
+  "fr.minute.unit.1": {
+    "reading": "minˈyt",
+    "example": "J'ai raté le train d'une minute.",
+    "tatoeba": 14289,
+    "example_reading": "ʒe ʁatˈe lə- tʁˈɛ̃ dyn minˈyt"
+  },
+  "fr.money.n.1": {
+    "reading": "aʁʒˈɑ̃",
+    "example": "Il voit tout en termes d'argent.",
+    "tatoeba": 130966,
+    "example_reading": "il vwˈa tut ɑ̃ tˈɛʁm daʁʒˈɑ̃"
+  },
+  "fr.month.unit.1": {
+    "reading": "mwˈa",
+    "example": "Je suis enceinte de quatre mois.",
+    "tatoeba": 4077,
+    "example_reading": "ʒə- syˌiz ɑ̃sˈɛ̃t də- kˈatʁ mwˈa"
+  },
+  "fr.morning.time.1": {
+    "reading": "matˈɛ̃",
+    "example": "As-tu nourri le chien ce matin ?",
+    "tatoeba": 8487,
+    "example_reading": "atˈy nuʁˈi lə- ʃjˈɛ̃ sə- matˈɛ̃"
+  },
+  "fr.mother.family.1": {
+    "reading": "mˈɛʁ",
+    "example": "Laisse-moi te présenter ma mère.",
+    "tatoeba": 136603,
+    "example_reading": "lˈɛsmwˌa tə- pʁezɑ̃tˈe ma- mˈɛʁ"
+  },
+  "fr.name.1": {
+    "reading": "ʒə- mapˈɛl anˈa",
+    "example": "Je m’appelle Louis et j’habite à Paris.",
+    "example_reading": "ʒə- mapˈɛl lwˈi e ʒabˈit a paʁˈi"
+  },
+  "fr.name.n.1": {
+    "reading": "nˈɔ̃",
+    "example": "Nom et adresse, s'il vous plait.",
+    "tatoeba": 128356,
+    "example_reading": "nˈɔ̃ e adʁˈɛs sil vu plˈɛ"
+  },
+  "fr.near.place.1": {
+    "reading": "pʁˈɛ",
+    "example": "Ma sœur habite près de Yokohama.",
+    "tatoeba": 7616,
+    "example_reading": "ma- sˈœʁ abˈit pʁɛ də- jokoamˈa"
+  },
+  "fr.never.frequency.1": {
+    "reading": "ʒamˈɛ",
+    "example": "Je n'ai jamais aimé la biologie.",
+    "tatoeba": 3133,
+    "example_reading": "ʒə- ne ʒamˌɛz ɛmˈe la- bjoloʒˈi"
+  },
+  "fr.new.adj.1": {
+    "reading": "nuvˈo",
+    "example": "Comment est ce nouveau travail ?",
+    "tatoeba": 14407,
+    "example_reading": "kɔmˌɑ̃ ɛ sə- nuvˈo tʁavˈaj"
+  },
+  "fr.next-week.1": {
+    "reading": "la- səmˈɛn pʁoʃˈɛn ʒə- vˈɛ vwajaʒˈe",
+    "example": "La semaine prochaine, je vais rendre visite à ma sœur.",
+    "example_reading": "la- səmˈɛn pʁoʃˈɛn ʒə- vˈɛ ʁˈɑ̃dʁ vizˈit a ma- sˈœʁ"
+  },
+  "fr.night.time.1": {
+    "reading": "nyˈi",
+    "example": "J’aimerais rester pour une nuit.",
+    "tatoeba": 3479,
+    "example_reading": "ʒɛmʁˈɛ ʁɛstˈe puʁ yn nyˈi"
+  },
+  "fr.no.response.1": {
+    "reading": "nˈɔ̃",
+    "example": "Non, il est déjà parti déjeuner.",
+    "tatoeba": 10645,
+    "example_reading": "nˈɔ̃ il ɛ deʒˈa paʁtˈi deʒønˈe"
+  },
+  "fr.now.time.1": {
+    "reading": "mɛ̃tnˈɑ̃",
+    "example": "Je suis maintenant à l'aéroport.",
+    "tatoeba": 6539,
+    "example_reading": "ʒə- syˌi mɛ̃tnˈɑ̃ a laeʁopˈɔʁ"
+  },
+  "fr.okay.response.1": {
+    "reading": "dakˈɔʁ",
+    "example": "Partons tôt le matin, d'accord ?",
+    "tatoeba": 1259515,
+    "example_reading": "paʁtˈɔ̃ tˈoː lə- matˈɛ̃ dakˈɔʁ"
+  },
+  "fr.old.adj.1": {
+    "reading": "vjˈø",
+    "example": "Ce vieux train roule encore.",
+    "example_reading": "sə- vjˈø tʁˈɛ̃ ʁˈul ɑ̃kˈɔʁ"
+  },
+  "fr.one.1": {
+    "reading": "ˈœ̃",
+    "example": "Il faut un billet par personne.",
+    "example_reading": "il fot œ̃ bijˈɛ paʁ pɛʁsˈɔn"
+  },
+  "fr.passport.n.1": {
+    "reading": "paspˈɔʁ",
+    "example": "Oh non, mon passeport a disparu.",
+    "tatoeba": 3668556,
+    "example_reading": "ˈɔ nˈɔ̃ mɔ̃ paspˈɔʁ a dispaʁˈy"
+  },
+  "fr.person.n.1": {
+    "reading": "pɛʁsˈɔn",
+    "example": "Une personne attend devant la porte.",
+    "example_reading": "yn pɛʁsˈɔn atˈɑ̃ dəvˈɑ̃ la- pˈɔʁt"
+  },
+  "fr.phone.n.1": {
+    "reading": "telefˈɔn",
+    "example": "Je lui en ai parlé au téléphone.",
+    "tatoeba": 7180,
+    "example_reading": "ʒə- lyˌi ɑ̃n e paʁlˈe o telefˈɔn"
+  },
+  "fr.please.1": {
+    "reading": "sil vu plˈɛ",
+    "example": "Un jus de fruit s'il vous plaît.",
+    "tatoeba": 11759,
+    "example_reading": "œ̃ ʒˈy də- fʁyˈi sil vu plˈɛ"
+  },
+  "fr.prefer.1": {
+    "reading": "ʒə- pʁefˈɛʁ vwajaʒˈe ɑ̃ tʁˈɛ̃",
+    "example": "Je préfère voyager en bus.",
+    "example_reading": "ʒə- pʁefˈɛʁ vwajaʒˈe ɑ̃ bˈys"
+  },
+  "fr.read.v.1": {
+    "reading": "lˈiʁ",
+    "example": "Je viens juste de lire ce livre.",
+    "tatoeba": 8551,
+    "example_reading": "ʒə- vjˈɛ̃ ʒˈyst də- lˈiʁ sə- lˈivʁ"
+  },
+  "fr.reflection.1": {
+    "reading": "sˈi ʒavˈɛ ply də- tˈɑ̃ ʒə- ʁɛstʁˈɛ ply lɔ̃tˈɑ̃",
+    "example": "Si j’avais plus d’argent, je voyagerais davantage.",
+    "example_reading": "sˈi ʒavˈɛ ply daʁʒˈɑ̃ ʒə- vwajaʒʁˈɛ davɑ̃tˈaʒ"
+  },
+  "fr.request.join.1": {
+    "reading": "ˈe",
+    "example_reading": "dy- pˈɛ̃ e də- lˈo"
+  },
+  "fr.request.object.1": {
+    "reading": "lˈa-",
+    "example_reading": "ʒə- la- vwˈa"
+  },
+  "fr.request.one-object.1": {
+    "reading": "ˈœ̃",
+    "example_reading": "œ̃ lˈivʁ"
+  },
+  "fr.request.want.1": {
+    "reading": "vˈø",
+    "example_reading": "ʒə- vˈø də- lˈo"
+  },
+  "fr.rice.food.1": {
+    "reading": "ʁˈi kyˈi",
+    "example": "Ajoutez le riz cuit aux légumes.",
+    "example_reading": "aʒutˈe lə- ʁˈi kyˈi o leɡˈym"
+  },
+  "fr.right.direction.1": {
+    "reading": "dʁwˈat",
+    "example": "Bifurquez à droite au carrefour.",
+    "tatoeba": 450495,
+    "example_reading": "bifyʁkˈez a dʁwˈat o kaʁfˈuʁ"
+  },
+  "fr.room.n.1": {
+    "reading": "pjˈɛs",
+    "example": "L'air de cette pièce est pollué.",
+    "tatoeba": 11445,
+    "example_reading": "lˈɛʁ də- sɛt pjˈɛs ɛ pɔlyˈe"
+  },
+  "fr.school.n.1": {
+    "reading": "ekˈɔl",
+    "example": "Notre école est dans ce village.",
+    "tatoeba": 8008,
+    "example_reading": "notʁ ekˈɔl ɛ dɑ̃ sə- vilˈaʒ"
+  },
+  "fr.see.v.1": {
+    "reading": "vwˈaʁ",
+    "example": "Êtes-vous allé voir un médecin ?",
+    "tatoeba": 10847,
+    "example_reading": "ˈɛtvuz alˈe vwˈaʁ œ̃ medəsˈɛ̃"
+  },
+  "fr.sequence.1": {
+    "reading": "dabˈɔʁ nu sɔmz aʁivˈe pyˈi nuz avˈɔ̃ ʃɛʁʃˈe œ̃n otˈɛl",
+    "example": "D’abord, nous avons mangé, puis nous sommes allés au musée.",
+    "example_reading": "dabˈɔʁ nuz avˈɔ̃ mɑ̃ʒˈe pyˈi nu sɔmz alˈez o myzˈe"
+  },
+  "fr.seven.number.1": {
+    "reading": "sˈɛt",
+    "example": "Elle n'a pas moins de sept fils.",
+    "tatoeba": 133700,
+    "example_reading": "ɛl na pa mwˈɛ̃ də- sˈɛt fˈis"
+  },
+  "fr.she.pronoun.1": {
+    "reading": "ˈɛl",
+    "example": "Elle est charmante pour tout ça.",
+    "tatoeba": 12315,
+    "example_reading": "ɛl ɛ ʃaʁmˈɑ̃t puʁ tu sˈa"
+  },
+  "fr.shop.n.1": {
+    "reading": "maɡazˈɛ̃",
+    "example": "Je suis allé à ce magasin avant.",
+    "tatoeba": 335976,
+    "example_reading": "ʒə- syˌiz alˈe a sə- maɡazˈɛ̃ avˈɑ̃"
+  },
+  "fr.six.number.1": {
+    "reading": "sˈis",
+    "example": "Tu peux me faire dix moins six ?",
+    "tatoeba": 9969,
+    "example_reading": "ty pˈø mə- fˈɛʁ dˈi mwˈɛ̃ sˈis"
+  },
+  "fr.sleep.v.1": {
+    "reading": "dɔʁmˈiʁ",
+    "example": "Tu vas devoir dormir à la dure !",
+    "tatoeba": 1316879,
+    "example_reading": "ty vˈa dəvwˈaʁ dɔʁmˈiʁ a la- dˈyʁ"
+  },
+  "fr.small.adj.1": {
+    "reading": "pətˈi",
+    "example": "Mon petit frère regarde la télé.",
+    "tatoeba": 3724,
+    "example_reading": "mɔ̃ pətˈi fʁˈɛʁ ʁəɡˈaʁd la- telˈe"
+  },
+  "fr.sorry.apology.1": {
+    "reading": "paʁdˈɔ̃",
+    "example": "Pardon ! J'ai oublié ton prénom.",
+    "tatoeba": 8104320,
+    "example_reading": "paʁdˈɔ̃ ʒe ubliˈe tɔ̃ pʁenˈɔ̃"
+  },
+  "fr.speak.v.1": {
+    "reading": "paʁlˈe",
+    "example": "Je n'ai pas d'amis à qui parler.",
+    "tatoeba": 7897,
+    "example_reading": "ʒə- ne pa damˈi a ki paʁlˈe"
+  },
+  "fr.station.n.1": {
+    "reading": "ɡˈaʁ",
+    "example": "Notre école est près de la gare.",
+    "tatoeba": 128056,
+    "example_reading": "notʁ ekˈɔl ɛ pʁɛ də- la- ɡˈaʁ"
+  },
+  "fr.street.n.1": {
+    "reading": "ʁˈy",
+    "example": "J'ai rencontré Fred dans la rue.",
+    "tatoeba": 461436,
+    "example_reading": "ʒe ʁɑ̃kɔ̃tʁˈe fʁˈɛd dɑ̃ la- ʁˈy"
+  },
+  "fr.sun.n.1": {
+    "reading": "solˈɛj",
+    "example": "Le soleil d'été tapait sur nous.",
+    "tatoeba": 336744,
+    "example_reading": "lə- solˈɛj detˈe tapˈɛ syʁ nˈu"
+  },
+  "fr.table.n.1": {
+    "reading": "tˈabl",
+    "example": "Il y avait un chat sur la table.",
+    "tatoeba": 12677,
+    "example_reading": "il i avˈɛt œ̃ ʃˈa syʁ la- tˈabl"
+  },
+  "fr.take.v.1": {
+    "reading": "pʁˈɑ̃dʁ",
+    "example": "Je dois prendre des médicaments.",
+    "tatoeba": 6000,
+    "example_reading": "ʒə- dwˈa pʁˈɑ̃dʁ de- medikamˈɑ̃"
+  },
+  "fr.tea.drink.1": {
+    "reading": "tˈe",
+    "example": "Je n'aime ni le thé, ni le café.",
+    "tatoeba": 6553,
+    "example_reading": "ʒə- nˈɛm ni lə- tˈe ni lə- kafˈe"
+  },
+  "fr.thanks.1": {
+    "reading": "mɛʁsˈi",
+    "example": "Non merci. J'ai le ventre plein.",
+    "tatoeba": 10726,
+    "example_reading": "nɔ̃ mɛʁsˈi ʒe lə- vˈɑ̃tʁ plˈɛ̃"
+  },
+  "fr.there.place.1": {
+    "reading": "lˈa",
+    "example": "C'est là que réside le problème.",
+    "tatoeba": 3281,
+    "example_reading": "sɛ lˈa kə ʁezˈid lə- pʁɔblˈɛm"
+  },
+  "fr.they.pronoun.1": {
+    "reading": "ˈil",
+    "example": "Ils t'attendent devant la porte.",
+    "tatoeba": 4149,
+    "example_reading": "il tatˈɑ̃d dəvˈɑ̃ la- pˈɔʁt"
+  },
+  "fr.think.v.1": {
+    "reading": "pɑ̃sˈe",
+    "example": "Je ne peux pas penser autrement.",
+    "tatoeba": 129081,
+    "example_reading": "ʒə- nə- pˈø pa pɑ̃sˈe otʁəmˈɑ̃"
+  },
+  "fr.three.number.1": {
+    "reading": "tʁwˈa",
+    "example": "Je l'ai eu pour trois fois rien.",
+    "tatoeba": 7082,
+    "example_reading": "ʒə- le y puʁ tʁwˈa fwˈa ʁjˈɛ̃"
+  },
+  "fr.ticket.n.1": {
+    "reading": "bijˈɛ",
+    "example": "Je voudrais un billet de train.",
+    "example_reading": "ʒə- vudʁˈɛz œ̃ bijˈɛ də- tʁˈɛ̃"
+  },
+  "fr.time.n.1": {
+    "reading": "tˈɑ̃",
+    "example": "Je ne sais pas si j'ai le temps.",
+    "tatoeba": 3107,
+    "example_reading": "ʒə- nə- sˈɛ pa sˈi ʒe lə- tˈɑ̃"
+  },
+  "fr.today.1": {
+    "reading": "oʒuʁdyˈi",
+    "example": "Aujourd'hui, il fait très chaud.",
+    "tatoeba": 3508,
+    "example_reading": "oʒuʁdyˈi il fˈɛ tʁɛ ʃˈo"
+  },
+  "fr.tomorrow.1": {
+    "reading": "dəmˈɛ̃",
+    "example": "Peter a décidé de partir demain.",
+    "tatoeba": 13144,
+    "example_reading": "(en)pˈiːtə(fr) a desidˈe də- paʁtˈiʁ dəmˈɛ̃"
+  },
+  "fr.true.adj.1": {
+    "reading": "vʁˈɛ",
+    "example": "Est-ce que c’est vrai ?",
+    "example_reading": "ɛs kə sɛ vʁˈɛ"
+  },
+  "fr.two.1": {
+    "reading": "dˈø",
+    "example": "J'avais deux copies de ce livre.",
+    "tatoeba": 7101,
+    "example_reading": "ʒavˈɛ dˈø kopˈi də- sə- lˈivʁ"
+  },
+  "fr.understand.v.1": {
+    "reading": "kɔ̃pʁˈɑ̃dʁ",
+    "example": "Je n'arrive pas à le comprendre.",
+    "tatoeba": 1083610,
+    "example_reading": "ʒə- naʁˈiv paz a lə- kɔ̃pʁˈɑ̃dʁ"
+  },
+  "fr.wait.request.1": {
+    "reading": "œ̃n ɛ̃stˈɑ̃ sil vu plˈɛ",
+    "example": "Un instant, s'il vous plaît !",
+    "tatoeba": 8974770,
+    "example_reading": "œ̃n ɛ̃stˈɑ̃ sil vu plˈɛ"
+  },
+  "fr.wait.v.1": {
+    "reading": "atˈɑ̃dʁ",
+    "example": "Cela ne me fait rien d'attendre.",
+    "tatoeba": 6212,
+    "example_reading": "səlˌa nə- mə- fˈɛ ʁjˌɛ̃ datˈɑ̃dʁ"
+  },
+  "fr.water.n.1": {
+    "reading": "ˈo",
+    "example": "Bill m'a apporté un verre d'eau.",
+    "tatoeba": 136222,
+    "example_reading": "(en)bˈɪl(fr) ma apɔʁtˈe œ̃ vˈɛʁ dˈo"
+  },
+  "fr.we.pronoun.1": {
+    "reading": "nˈu",
+    "example": "Ne va pas trop loin devant nous.",
+    "tatoeba": 7972,
+    "example_reading": "nə- vˈa pa tʁo lwˌɛ̃ dəvˈɑ̃ nˈu"
+  },
+  "fr.week.unit.1": {
+    "reading": "səmˈɛn",
+    "example": "Il m’écrit une fois par semaine.",
+    "tatoeba": 132567,
+    "example_reading": "il mekʁˈit yn fwˈa paʁ səmˈɛn"
+  },
+  "fr.wellbeing.1": {
+    "reading": "kɔmˌɑ̃ alˈevˈu",
+    "example": "Comment allez-vous ce matin ?",
+    "example_reading": "kɔmˌɑ̃ alˈevu sə- matˈɛ̃"
+  },
+  "fr.what.question.1": {
+    "reading": "kwˈa",
+    "example": "Je ne savais pas bien quoi dire.",
+    "tatoeba": 14211,
+    "example_reading": "ʒə- nə- savˈɛ pa bjˈɛ̃ kwˌa dˈiʁ"
+  },
+  "fr.when.question.1": {
+    "reading": "kˈɑ̃",
+    "example": "Quand vas-tu faire des courses ?",
+    "tatoeba": 10716,
+    "example_reading": "kɑ̃ vˈaty fˈɛʁ de- kˈuʁs"
+  },
+  "fr.where.question.1": {
+    "reading": "ˈu",
+    "example": "Je ne savais pas d'où ça venait.",
+    "tatoeba": 3199,
+    "example_reading": "ʒə- nə- savˈɛ pa du sa vənˈɛ"
+  },
+  "fr.who.question.1": {
+    "reading": "kˈi",
+    "example": "Qui a réservé la table ?",
+    "example_reading": "ki a ʁezɛʁvˈe la- tˈabl"
+  },
+  "fr.why.question.1": {
+    "reading": "puʁkwˈa",
+    "example": "Ils ne savent même pas pourquoi.",
+    "tatoeba": 4305,
+    "example_reading": "il nə- sˈav mˈɛm pa puʁkwˈa"
+  },
+  "fr.work.v.1": {
+    "reading": "tʁavajˈe",
+    "example": "Sa mère continuera à travailler.",
+    "tatoeba": 335940,
+    "example_reading": "sa- mˈɛʁ kɔ̃tinyʁˈa a tʁavajˈe"
+  },
+  "fr.write.v.1": {
+    "reading": "ekʁˈiʁ",
+    "example": "Peux-tu l'écrire s'il te plait ?",
+    "tatoeba": 128425,
+    "example_reading": "pˈøty lekʁˈiʁ sil tə- plˈɛ"
+  },
+  "fr.year.unit.1": {
+    "reading": "ˈɑ̃",
+    "example": "Cette montre est garantie un an.",
+    "tatoeba": 181701,
+    "example_reading": "sɛt mˈɔ̃tʁ ɛ ɡaʁɑ̃tˈi œ̃n ˈɑ̃"
+  },
+  "fr.yes.response.1": {
+    "reading": "wˈi",
+    "example": "Oui, elle est ici sur la droite.",
+    "tatoeba": 883804,
+    "example_reading": "wˈi ɛl ɛt isˈi syʁ la- dʁwˈat"
+  },
+  "fr.yesterday.1": {
+    "reading": "jˈɛʁ ʒə- syˌiz alˈe a la- ɡˈaʁ",
+    "example": "Hier, je suis allé au marché.",
+    "example_reading": "jˈɛʁ ʒə- syˌiz alˈe o maʁʃˈe"
+  },
+  "fr.yesterday.time.1": {
+    "reading": "jˈɛʁ",
+    "example": "J'ai préparé le dîner hier soir.",
+    "tatoeba": 6469,
+    "example_reading": "ʒe pʁepaʁˈe lə- dinˈe jˈɛʁ swˈaʁ"
+  },
+  "fr.you.pronoun.1": {
+    "reading": "tˈy",
+    "example": "Est-ce que tu viens avec nous ?",
+    "example_reading": "ɛs kə ty vjˈɛ̃ avˌɛk nˈu"
+  },
+  "ja.after.time.1": {
+    "example": "授業の後、図書館に行きます。",
+    "example_reading": "じゅぎょう の のち、 としょかん に いき ます."
+  },
+  "ja.afternoon.time.1": {
+    "example": "明日の午後は空いてますか？",
+    "tatoeba": 80562,
+    "example_reading": "あした の ごご は あい てますか?"
+  },
+  "ja.airport.n.1": {
+    "example": "彼を見送りに空港に行った。",
+    "tatoeba": 95888,
+    "example_reading": "かれ を みおくり に くうこう に いった."
+  },
+  "ja.always.frequency.1": {
+    "example": "彼女はいつも低い声で話す。",
+    "tatoeba": 93240,
+    "example_reading": "かのじょ はいつも ひくい こえ で はなす."
+  },
+  "ja.aspect.completed.1": {
+    "example_reading": "パンをたべた"
+  },
+  "ja.aspect.experience.1": {
+    "example_reading": "ここにきたことがあります"
+  },
+  "ja.aspect.intention.1": {
+    "example_reading": "あしたいくつもりです"
+  },
+  "ja.aspect.negation.1": {
+    "example_reading": "じかんがない"
+  },
+  "ja.bad.adj.1": {
+    "example": "こいつは悪いウサギだった。",
+    "tatoeba": 4714,
+    "example_reading": "こいつは わるい うさぎ だった."
+  },
+  "ja.because.1": {
+    "example": "このカフェは静かなので好きです。",
+    "example_reading": "この かふぇ は しずか なので すき です."
+  },
+  "ja.bed.n.1": {
+    "example": "彼女はベッドに横になった。",
+    "tatoeba": 91566,
+    "example_reading": "かのじょ は べっど に よこ になった."
+  },
+  "ja.before.time.1": {
+    "example": "駅の前で待っています。",
+    "example_reading": "えき の まえ で まっ ています."
+  },
+  "ja.big.adj.1": {
+    "example": "彼はなんて大きいのだろう。",
+    "tatoeba": 111389,
+    "example_reading": "かれは なんて おおきい のだろう."
+  },
+  "ja.book.n.1": {
+    "example": "駅で本を買いました。",
+    "example_reading": "えき で ほん を かい ました."
+  },
+  "ja.bread.n.1": {
+    "example": "朝はパンを食べます。",
+    "example_reading": "あさ は ぱん を たべ ます."
+  },
+  "ja.cat.n.1": {
+    "example": "彼は高い木から猫を救った。",
+    "tatoeba": 107300,
+    "example_reading": "かれは たかい き から ねこ を すくっ た."
+  },
+  "ja.chair.n.1": {
+    "example": "私達は壊れた椅子を直した。",
+    "tatoeba": 151630,
+    "example_reading": "わたしたち は こわれ た いす を なおし た."
+  },
+  "ja.child.family.1": {
+    "example": "母親の声で子供が出て来た。",
+    "tatoeba": 82814,
+    "example_reading": "ははおや の こえ で こども が でてきた."
+  },
+  "ja.city.n.1": {
+    "example": "名古屋は城で有名な都市だ。",
+    "tatoeba": 80803,
+    "example_reading": "なごや は しろ で ゆうめい な とし だ."
+  },
+  "ja.coffee.drink.1": {
+    "example": "紅茶よりコーヒーがいいな。",
+    "tatoeba": 157134,
+    "example_reading": "こうちゃ より こーひー がいいな."
+  },
+  "ja.come.v.1": {
+    "example": "明日、友達が家に来る予定です。",
+    "example_reading": "あした、 ともだち が いえ に くる よてい です."
+  },
+  "ja.connect.but.1": {
+    "example_reading": "いきたいけど、じかんがない"
+  },
+  "ja.connect.if.1": {
+    "example_reading": "あしたならいけます"
+  },
+  "ja.connect.reason.1": {
+    "example_reading": "じかんがあるので、いきます"
+  },
+  "ja.connect.then.1": {
+    "example_reading": "ほんをよみます。それからかきます"
+  },
+  "ja.contrast.1": {
+    "example": "寒かったですが、出かけました。",
+    "example_reading": "さむか ったですが、 でか けました."
+  },
+  "ja.country.n.1": {
+    "example": "どこの国から来ましたか？",
+    "example_reading": "どこの くに から きま したか?"
+  },
+  "ja.day.unit.1": {
+    "example": "その日は朝から雨でした。",
+    "example_reading": "その にち は あさ から あめ でした."
+  },
+  "ja.degree.also.1": {
+    "example_reading": "わたしもいきます"
+  },
+  "ja.degree.more.1": {
+    "example_reading": "もっとみずをください"
+  },
+  "ja.degree.only.1": {
+    "example_reading": "みずだけください"
+  },
+  "ja.degree.very.1": {
+    "example_reading": "とてもよい"
+  },
+  "ja.disagree.1": {
+    "example": "意見は分かりますが、賛成できません。",
+    "example_reading": "いけん は わか りますが、 さんせい できません."
+  },
+  "ja.do.v.1": {
+    "example": "彼は思ったことを口にする。",
+    "tatoeba": 74132,
+    "example_reading": "かれは おもった ことを くち にする."
+  },
+  "ja.door.n.1": {
+    "example": "僕はドアの取っ手を回した。",
+    "tatoeba": 82047,
+    "example_reading": "ぼくは どあ の とっ て を まわし た."
+  },
+  "ja.drink.v.1": {
+    "example": "ビールを飲むと生き返るね。",
+    "tatoeba": 197648,
+    "example_reading": "びーる を のむ と いきかえる ね."
+  },
+  "ja.eat.v.1": {
+    "example": "僕は全然食べる気がしない。",
+    "tatoeba": 81825,
+    "example_reading": "ぼくは ぜんぜん たべ る きが しない."
+  },
+  "ja.eight.number.1": {
+    "example": "八時に店が開きます。",
+    "example_reading": "はち ときに みせ が ひらき ます."
+  },
+  "ja.excuse.attention.1": {
+    "example": "トピずれです。すみません。",
+    "tatoeba": 75192,
+    "example_reading": "とぴ ずれです. すみません."
+  },
+  "ja.exit.n.1": {
+    "example": "彼らは出口のほうに進んだ。",
+    "tatoeba": 96856,
+    "example_reading": "かれら は でぐち のほうに すすん だ."
+  },
+  "ja.experience.1": {
+    "example": "この博物館に来たことがあります。",
+    "example_reading": "この はくぶつかん に きた ことがあります."
+  },
+  "ja.family.n.1": {
+    "example": "夕食には家族全員がそろう。",
+    "tatoeba": 79106,
+    "example_reading": "ゆうしょく には かぞくぜんいん がそろう."
+  },
+  "ja.far.place.1": {
+    "example": "遠くの兄弟より、良き隣人。",
+    "tatoeba": 76330,
+    "example_reading": "とおく の きょうだい より、 よき りんじん."
+  },
+  "ja.father.family.1": {
+    "example": "父は毎朝散歩します。",
+    "example_reading": "ちち は まいあさ さんぽ します."
+  },
+  "ja.find.v.1": {
+    "example": "トムを見つける必要がある。",
+    "tatoeba": 2138443,
+    "example_reading": "とむ を みつ ける ひつよう がある."
+  },
+  "ja.first.sequence.1": {
+    "example": "まず切符を買いましょう。",
+    "example_reading": "まず きっぷ を かい ましょう."
+  },
+  "ja.five.number.1": {
+    "example": "五時に家に帰ります。",
+    "example_reading": "ごじ に いえ に かえり ます."
+  },
+  "ja.food.n.1": {
+    "example": "彼女は私に食べ物をくれた。",
+    "tatoeba": 89487,
+    "example_reading": "かのじょ は わたし に たべもの をくれた."
+  },
+  "ja.four.number.1": {
+    "example": "四月に学校が始まります。",
+    "example_reading": "しがつ に がっこう が はじまり ます."
+  },
+  "ja.friend.person.1": {
+    "example": "友達より大切なものはない。",
+    "tatoeba": 79291,
+    "example_reading": "ともだち より たいせつ なものはない."
+  },
+  "ja.give.v.1": {
+    "example": "僕が証人になってあげるよ。",
+    "tatoeba": 82373,
+    "example_reading": "ぼく が しょうにん になってあげるよ."
+  },
+  "ja.go.v.1": {
+    "example": "友達と夕ご飯を食べに行く。",
+    "tatoeba": 79315,
+    "example_reading": "ともだち と ゆう ご めし を たべ に いく."
+  },
+  "ja.good.adj.1": {
+    "example": "良いアイデアが思いついた。",
+    "tatoeba": 77899,
+    "example_reading": "よい あいであ が おもい ついた."
+  },
+  "ja.goodbye.1": {
+    "example": "彼女はさようならと言った。",
+    "tatoeba": 92828,
+    "example_reading": "かのじょ はさようならと いった."
+  },
+  "ja.he.pronoun.1": {
+    "example": "彼は毎朝コーヒーを飲みます。",
+    "example_reading": "かれは まいあさ こーひー を のみ ます."
+  },
+  "ja.hear.v.1": {
+    "example": "毎朝ニュースを聞くことにしています。",
+    "example_reading": "まいあさ にゅーす を きく ことにしています."
+  },
+  "ja.hello.1": {
+    "example": "こんにちはジョージ、どう？",
+    "tatoeba": 217287,
+    "example_reading": "こんにちは じょーじ、 どう?"
+  },
+  "ja.help.v.1": {
+    "example": "彼らを助けるつもりですか。",
+    "tatoeba": 95989,
+    "example_reading": "かれら を たすけ るつもりですか."
+  },
+  "ja.here.place.1": {
+    "example": "ここにゴミ捨てるべからず。",
+    "tatoeba": 76763,
+    "example_reading": "ここに ごみ すて るべからず."
+  },
+  "ja.home.n.1": {
+    "example": "来年は新しい家を建てたい。",
+    "tatoeba": 78582,
+    "example_reading": "らいねん は あたらしい いえ を たて たい."
+  },
+  "ja.hospital.n.1": {
+    "example": "母は午前中病院に行きます。",
+    "tatoeba": 83003,
+    "example_reading": "はは は ごぜんちゅう びょういん に いき ます."
+  },
+  "ja.hotel.n.1": {
+    "example": "彼らはホテルで食事をする。",
+    "tatoeba": 97686,
+    "example_reading": "かれら は ほてる で しょくじ をする."
+  },
+  "ja.hour.unit.1": {
+    "example": "駅まで一時間かかります。",
+    "example_reading": "えき まで いちじかん かかります."
+  },
+  "ja.how.question.1": {
+    "example": "駅までどう行きますか？",
+    "example_reading": "えき までどう いき ますか?"
+  },
+  "ja.i.pronoun.1": {
+    "example": "私は違います。あなたです。",
+    "tatoeba": 4748,
+    "example_reading": "わたし は ちがい ます. あなたです."
+  },
+  "ja.identity.copula.1": {
+    "example_reading": "わたしはアナです"
+  },
+  "ja.identity.copula.2": {
+    "example_reading": "わたしはアナです"
+  },
+  "ja.identity.possession.1": {
+    "example_reading": "わたしのほん"
+  },
+  "ja.identity.question.1": {
+    "example_reading": "アナさんですか"
+  },
+  "ja.important.adj.1": {
+    "example": "友情ほど重要なものはない。",
+    "tatoeba": 79390,
+    "example_reading": "ゆうじょう ほど じゅうような ものはない."
+  },
+  "ja.know.v.1": {
+    "example": "彼女は事実を知るに至った。",
+    "tatoeba": 89190,
+    "example_reading": "かのじょ は じじつ を しる に いたっ た."
+  },
+  "ja.last.sequence.1": {
+    "example": "論議は最後に喧嘩になった。",
+    "tatoeba": 77228,
+    "example_reading": "ろんぎ は さいご に けんか になった."
+  },
+  "ja.left.direction.1": {
+    "example": "次の角を左に曲がってください。",
+    "example_reading": "つぎの かく を ひだり に まがっ てください."
+  },
+  "ja.like.v.1": {
+    "example": "生物学は好きになれません。",
+    "tatoeba": 4744,
+    "example_reading": "せいぶつがく は すき になれません."
+  },
+  "ja.location.at.1": {
+    "example_reading": "いえにいます"
+  },
+  "ja.location.companion.1": {
+    "example_reading": "ともだちといきます"
+  },
+  "ja.location.destination.1": {
+    "example_reading": "がっこうへいきます"
+  },
+  "ja.location.origin.1": {
+    "example_reading": "とうきょうからきました"
+  },
+  "ja.maybe.stance.1": {
+    "example": "たぶん彼は成功するだろう。",
+    "tatoeba": 203333,
+    "example_reading": "たぶん かれは せいこう するだろう."
+  },
+  "ja.meeting.1": {
+    "example": "はじめまして、田中です。",
+    "example_reading": "はじめまして、 たなか です."
+  },
+  "ja.minute.unit.1": {
+    "example": "あと五分で着きます。",
+    "example_reading": "あと ごぶ で つき ます."
+  },
+  "ja.money.n.1": {
+    "example": "彼女は服に沢山お金を使う。",
+    "tatoeba": 86843,
+    "example_reading": "かのじょ は ふく に たくさん お きん を つかう."
+  },
+  "ja.month.unit.1": {
+    "example": "月に一度、家族に会います。",
+    "example_reading": "がつ に いちど、 かぞく に あい ます."
+  },
+  "ja.morning.time.1": {
+    "example": "翌朝まで待つしかなかった。",
+    "tatoeba": 78746,
+    "example_reading": "よくちょう まで まつ しかなかった."
+  },
+  "ja.mother.family.1": {
+    "example": "母は毎朝お茶を飲みます。",
+    "example_reading": "はは は まいあさ お ちゃ を のみ ます."
+  },
+  "ja.name.1": {
+    "example": "ユキといいます。東京に住んでいます。",
+    "example_reading": "ゆき といいます. とうきょう に すん でいます."
+  },
+  "ja.name.n.1": {
+    "example": "用紙の一番下に名前を書け。",
+    "tatoeba": 78861,
+    "example_reading": "ようし の いちばんした に なまえ を かけ."
+  },
+  "ja.near.place.1": {
+    "example": "僕達は農場の近くで遊んだ。",
+    "tatoeba": 81690,
+    "example_reading": "ぼくたち は のうじょう の ちかく で あそんだ."
+  },
+  "ja.never.frequency.1": {
+    "example_reading": "けっしてわすれません"
+  },
+  "ja.new.adj.1": {
+    "example": "違うよ、新しい彼じゃない。",
+    "tatoeba": 4845,
+    "example_reading": "ちがう よ、 あたらしい かれ じゃない."
+  },
+  "ja.next-week.1": {
+    "example": "来週、姉に会いに行きます。",
+    "example_reading": "らいしゅう、 あね に あい に いき ます."
+  },
+  "ja.night.time.1": {
+    "example": "私はなぜか夜の方が元気だ。",
+    "tatoeba": 4757,
+    "example_reading": "わたし はなぜか よる の ほうが げんき だ."
+  },
+  "ja.no.response.1": {
+    "example": "いいえ、書きませんでした。",
+    "tatoeba": 229429,
+    "example_reading": "いいえ、 かき ませんでした."
+  },
+  "ja.now.time.1": {
+    "example": "列車は今着いたばかりです。",
+    "tatoeba": 77494,
+    "example_reading": "れっしゃ は いま つい たばかりです."
+  },
+  "ja.okay.response.1": {
+    "example": "お話の要点は分かりました。",
+    "tatoeba": 226505,
+    "example_reading": "お はなし の ようてん は わか りました."
+  },
+  "ja.old.adj.1": {
+    "example": "彼らは古い制度を廃止した。",
+    "tatoeba": 97225,
+    "example_reading": "かれら は ふるい せいど を はいし した."
+  },
+  "ja.one.1": {
+    "example": "一時に駅で会いましょう。",
+    "example_reading": "いちじ に えき で あい ましょう."
+  },
+  "ja.passport.n.1": {
+    "example": "パスポートを盗まれました。",
+    "tatoeba": 198080,
+    "example_reading": "ぱすぽーと を ぬすま れました."
+  },
+  "ja.person.n.1": {
+    "example": "入口に人がいます。",
+    "example_reading": "いりぐち に にん がいます."
+  },
+  "ja.phone.n.1": {
+    "example": "忘れずに夜お電話ください。",
+    "tatoeba": 82560,
+    "example_reading": "わすれ ずに よる お でんわ ください."
+  },
+  "ja.please.1": {
+    "example": "伝票は別々にお願いします。",
+    "tatoeba": 124920,
+    "example_reading": "でんぴょう は べつべつ にお ねがい します."
+  },
+  "ja.prefer.1": {
+    "example": "バスで旅行するほうが好きです。",
+    "example_reading": "ばす で りょこう するほうが すき です."
+  },
+  "ja.read.v.1": {
+    "example": "これ以上は読む価値がない。",
+    "tatoeba": 74988,
+    "example_reading": "これ いじょう は よむ かち がない."
+  },
+  "ja.reflection.1": {
+    "example": "もっとお金があれば、もっと旅行したいです。",
+    "example_reading": "もっとお きん があれば、 もっと りょこう したいです."
+  },
+  "ja.request.join.1": {
+    "example_reading": "パンとみず"
+  },
+  "ja.request.object.1": {
+    "example_reading": "みずをのみます"
+  },
+  "ja.request.one-object.1": {
+    "example_reading": "パンをひとつください"
+  },
+  "ja.request.want.1": {
+    "example_reading": "みずがほしいです"
+  },
+  "ja.rice.food.1": {
+    "example": "友達と夕ご飯を食べに行く。",
+    "tatoeba": 79315,
+    "example_reading": "ともだち と ゆう ご めし を たべ に いく."
+  },
+  "ja.right.direction.1": {
+    "example": "駅は右にあります。",
+    "example_reading": "えき は みぎ にあります."
+  },
+  "ja.room.n.1": {
+    "example": "隣の部屋がうるさいのです。",
+    "tatoeba": 77761,
+    "example_reading": "となり の へや がうるさいのです."
+  },
+  "ja.school.n.1": {
+    "example": "私は中二で学校を退学した。",
+    "tatoeba": 76084,
+    "example_reading": "わたし は ちゅうに で がっこう を たいがく した."
+  },
+  "ja.see.v.1": {
+    "example": "映画を見るのが好きです。",
+    "example_reading": "えいが を みる のが すき です."
+  },
+  "ja.sequence.1": {
+    "example": "まず食事をして、それから博物館に行きました。",
+    "example_reading": "まず しょくじ をして、 それから はくぶつかん に いき ました."
+  },
+  "ja.seven.number.1": {
+    "example": "七月に旅行します。",
+    "example_reading": "しちがつ に りょこう します."
+  },
+  "ja.she.pronoun.1": {
+    "example": "彼女は駅で待っています。",
+    "example_reading": "かのじょ は えき で まっ ています."
+  },
+  "ja.shop.n.1": {
+    "example": "父はその店を経営している。",
+    "tatoeba": 84711,
+    "example_reading": "ちち はその みせ を けいえいし ている."
+  },
+  "ja.six.number.1": {
+    "example": "六時半に起こしてください。",
+    "tatoeba": 77234,
+    "example_reading": "ろく じはん に おこ してください."
+  },
+  "ja.sleep.v.1": {
+    "example": "悲しいことは寝ると忘れる。",
+    "tatoeba": 85971,
+    "example_reading": "かなしい ことは ねる と わすれ る."
+  },
+  "ja.small.adj.1": {
+    "example": "地球は太陽に比べて小さい。",
+    "tatoeba": 126955,
+    "example_reading": "ちきゅう は たいよう に くらべ て ちーさい."
+  },
+  "ja.sorry.apology.1": {
+    "example": "ごめんなさい、忘れました。",
+    "tatoeba": 1556117,
+    "example_reading": "ごめんなさい、 わすれ ました."
+  },
+  "ja.speak.v.1": {
+    "example": "友人と話すのが楽しかった。",
+    "tatoeba": 79376,
+    "example_reading": "ゆうじん と はなす のが たのしか った."
+  },
+  "ja.station.n.1": {
+    "example": "列車は定刻に駅に到着した。",
+    "tatoeba": 77470,
+    "example_reading": "れっしゃ は ていこく に えき に とうちゃく した."
+  },
+  "ja.street.n.1": {
+    "example": "この道をまっすぐ行ってください。",
+    "example_reading": "この みち をまっすぐ いって ください."
+  },
+  "ja.sun.n.1": {
+    "example": "露は太陽が昇ると蒸発した。",
+    "tatoeba": 77391,
+    "example_reading": "つゆ は たいよう が のぼる と じょうはつ した."
+  },
+  "ja.table.n.1": {
+    "example": "彼はテーブルに箱を置いた。",
+    "tatoeba": 111869,
+    "example_reading": "かれは てーぶる に はこ を おいた."
+  },
+  "ja.take.v.1": {
+    "example": "棚の上の本を取ることができますか？",
+    "example_reading": "たな の うえの ほん を とる ことができますか?"
+  },
+  "ja.tea.drink.1": {
+    "example": "私にお茶を入れてください。",
+    "tatoeba": 164833,
+    "example_reading": "わたし にお ちゃ を いれ てください."
+  },
+  "ja.thanks.1": {
+    "example": "説明してくれてありがとう。",
+    "tatoeba": 4822,
+    "example_reading": "せつめいし てくれてありがとう."
+  },
+  "ja.there.place.1": {
+    "example": "両親は私にそこへ行かせた。",
+    "tatoeba": 78028,
+    "example_reading": "りょうしん は わたし にそこへ いか せた."
+  },
+  "ja.they.pronoun.1": {
+    "example": "彼女は彼らを助けたかった。",
+    "tatoeba": 87230,
+    "example_reading": "かのじょ は かれら を たすけ たかった."
+  },
+  "ja.think.v.1": {
+    "example": "明日は晴れるといいと思う。",
+    "tatoeba": 80420,
+    "example_reading": "あした は はれ るといいと おもう."
+  },
+  "ja.three.number.1": {
+    "example": "三時に駅で会いましょう。",
+    "example_reading": "さんじ に えき で あい ましょう."
+  },
+  "ja.ticket.n.1": {
+    "example": "僕はただで切符をもらった。",
+    "tatoeba": 82056,
+    "example_reading": "ぼくは ただで きっぷ をもらった."
+  },
+  "ja.time.n.1": {
+    "example": "今、少し時間がありますか？",
+    "example_reading": "いま、 すこし じかん がありますか?"
+  },
+  "ja.today.1": {
+    "example": "来週の今日は学校は休みだ。",
+    "tatoeba": 78648,
+    "example_reading": "らいしゅう の こんにちは がっこう は やすみ だ."
+  },
+  "ja.tomorrow.1": {
+    "example": "友達が明日家に遊びに来る。",
+    "tatoeba": 79322,
+    "example_reading": "ともだち が あした いえ に あそび に くる."
+  },
+  "ja.true.adj.1": {
+    "example": "その話は本当ですか？",
+    "example_reading": "その はなし は ほんとう ですか?"
+  },
+  "ja.two.1": {
+    "example": "二時に駅で会いましょう。",
+    "example_reading": "にじ に えき で あい ましょう."
+  },
+  "ja.understand.v.1": {
+    "example": "違いが分かるには遅すぎた。",
+    "tatoeba": 190974,
+    "example_reading": "ちがい が わか るには おそす ぎた."
+  },
+  "ja.wait.request.1": {
+    "example": "ちょっと待ってください。今、鍵を探しています。",
+    "example_reading": "ちょっと まっ てください. いま、 かぎ を さがし ています."
+  },
+  "ja.wait.v.1": {
+    "example": "翌朝まで待つしかなかった。",
+    "tatoeba": 78746,
+    "example_reading": "よくちょう まで まつ しかなかった."
+  },
+  "ja.water.n.1": {
+    "example": "水を一杯ください。",
+    "example_reading": "みず を いっぱい ください."
+  },
+  "ja.we.pronoun.1": {
+    "example": "彼らは時々私たちを訪れる。",
+    "tatoeba": 96943,
+    "example_reading": "かれら は ときどき わたしたち を おとずれ る."
+  },
+  "ja.week.unit.1": {
+    "example": "週に一度、図書館に行きます。",
+    "example_reading": "しゅう に いちど、 としょかん に いき ます."
+  },
+  "ja.wellbeing.1": {
+    "example": "田中さん、お元気ですか。",
+    "example_reading": "たなか さん、 お げんき ですか."
+  },
+  "ja.what.question.1": {
+    "example": "何を飲みますか？",
+    "example_reading": "なにを のみ ますか?"
+  },
+  "ja.when.question.1": {
+    "example": "いつ家に帰りますか？",
+    "example_reading": "いつ いえ に かえり ますか?"
+  },
+  "ja.where.question.1": {
+    "example": "両替所はどこにありますか。",
+    "tatoeba": 77980,
+    "example_reading": "りょうがえじょ はどこにありますか."
+  },
+  "ja.who.question.1": {
+    "example": "誰にでも長所と短所がある。",
+    "tatoeba": 4870,
+    "example_reading": "だれ にでも ちょうしょ と たんしょ がある."
+  },
+  "ja.why.question.1": {
+    "example": "なぜここに来たのですか？",
+    "example_reading": "なぜここに きた のですか?"
+  },
+  "ja.work.v.1": {
+    "example": "彼らは相変わらずよく働く。",
+    "tatoeba": 96653,
+    "example_reading": "かれら は あいかわらず よく はたらく."
+  },
+  "ja.write.v.1": {
+    "example": "父は手紙を書くのに忙しい。",
+    "tatoeba": 84450,
+    "example_reading": "ちち は てがみ を かく のに いそがしい."
+  },
+  "ja.year.unit.1": {
+    "example": "今年は旅行に行きます。",
+    "example_reading": "こんねん は りょこう に いき ます."
+  },
+  "ja.yes.response.1": {
+    "example": "はい、お兄ちゃん、半分こ。",
+    "tatoeba": 76482,
+    "example_reading": "はい、 お にいちゃん、 はんぶん こ."
+  },
+  "ja.yesterday.1": {
+    "example": "昨日、市場に行きました。",
+    "example_reading": "きのう、 しじょう に いき ました."
+  },
+  "ja.yesterday.time.1": {
+    "example": "父は昨日魚を三匹捕まえた。",
+    "tatoeba": 84569,
+    "example_reading": "ちち は きのう さかな を さんびき つかま えた."
+  },
+  "ja.you.pronoun.1": {
+    "example": "私は違います。あなたです。",
+    "tatoeba": 4748,
+    "example_reading": "わたし は ちがい ます. あなたです."
+  },
+  "zh.after.time.1": {
+    "example": "我希望不久以后你又能好起来。",
+    "tatoeba": 336861,
+    "example_reading": "wǒ xī wàng bù jiǔ yǐ hòu nǐ yòu néng hǎo qǐ lái."
+  },
+  "zh.afternoon.time.1": {
+    "example": "明天下午之前我会把它完成。",
+    "tatoeba": 332425,
+    "example_reading": "míng tiān xià wǔ zhī qián wǒ huì bǎ tā wán chéng."
+  },
+  "zh.airport.n.1": {
+    "example": "我父母去机场送我叔叔了。",
+    "tatoeba": 336651,
+    "example_reading": "wǒ fù mǔ qù jī chǎng sòng wǒ shū shū le."
+  },
+  "zh.always.frequency.1": {
+    "example": "然而，反命题也总是正确的。",
+    "tatoeba": 345544,
+    "example_reading": "rán ér, fǎn mìng tí yě zǒng shì zhèng què de."
+  },
+  "zh.aspect.completed.1": {
+    "example_reading": "wǒ chī le miànbāo"
+  },
+  "zh.aspect.experience.1": {
+    "example_reading": "wǒ lái guo zhèlǐ"
+  },
+  "zh.aspect.intention.1": {
+    "example_reading": "wǒ míngtiān yào qù lǚxíng"
+  },
+  "zh.aspect.negation.1": {
+    "example_reading": "wǒ bù zhīdào"
+  },
+  "zh.bad.adj.1": {
+    "example": "他把他的错误归咎于坏运气。",
+    "tatoeba": 343638,
+    "example_reading": "tā bǎ tā de cuò wù guī jiù yú huài yùn qì."
+  },
+  "zh.because.1": {
+    "example": "我喜欢这家咖啡店，因为它很安静。",
+    "example_reading": "wǒ xǐ huān zhè jiā kā fēi diàn, yīn wèi tā hěn ān jìng."
+  },
+  "zh.bed.n.1": {
+    "example": "你该上床了。把收音机关了。",
+    "tatoeba": 336718,
+    "example_reading": "nǐ gāi shàng chuáng le. bǎ shōu yīn jī guān le."
+  },
+  "zh.before.time.1": {
+    "example": "以前这里住着个可怕的怪物。",
+    "tatoeba": 335833,
+    "example_reading": "yǐ qián zhè lǐ zhù zhe gè kě pà de guài wù."
+  },
+  "zh.big.adj.1": {
+    "example": "这张桌子很大。",
+    "example_reading": "zhè zhāng zhuō zi hěn dà."
+  },
+  "zh.book.n.1": {
+    "example": "我在找关于古罗马历史的书。",
+    "tatoeba": 332933,
+    "example_reading": "wǒ zài zhǎo guān yú gǔ luó mǎ lì shǐ de shū."
+  },
+  "zh.bread.n.1": {
+    "example": "她用烤箱烤了些面包和蛋糕。",
+    "tatoeba": 405241,
+    "example_reading": "tā yòng kǎo xiāng kǎo le xiē miàn bāo hé dàn gāo."
+  },
+  "zh.cat.n.1": {
+    "example": "我看见一只猫追着一只狗跑。",
+    "tatoeba": 334802,
+    "example_reading": "wǒ kàn jiàn yī zhī māo zhuī zhe yī zhī gǒu pǎo."
+  },
+  "zh.chair.n.1": {
+    "example": "请坐在这把椅子上。",
+    "example_reading": "qǐng zuò zài zhè bǎ yǐ zi shàng."
+  },
+  "zh.child.family.1": {
+    "example": "好孩子总想让他的父母满意。",
+    "tatoeba": 333910,
+    "example_reading": "hǎo hái zi zǒng xiǎng ràng tā de fù mǔ mǎn yì."
+  },
+  "zh.city.n.1": {
+    "example": "很快，城市就被士兵占领了。",
+    "tatoeba": 334298,
+    "example_reading": "hěn kuài, chéng shì jiù bèi shì bīng zhàn lǐng le."
+  },
+  "zh.coffee.drink.1": {
+    "example": "我在咖啡店里喝了一杯咖啡。",
+    "tatoeba": 345530,
+    "example_reading": "wǒ zài kā fēi diàn lǐ hē le yī bēi kā fēi."
+  },
+  "zh.come.v.1": {
+    "example": "让我们来澄清一下这个问题。",
+    "tatoeba": 332536,
+    "example_reading": "ràng wǒ men lái chéng qīng yī xià zhè ge wèn tí."
+  },
+  "zh.connect.but.1": {
+    "example_reading": "wǒ xiǎng qù, dànshì méiyǒu shíjiān"
+  },
+  "zh.connect.if.1": {
+    "example_reading": "rúguǒ yǒu shíjiān, wǒ jiù qù"
+  },
+  "zh.connect.reason.1": {
+    "example_reading": "yīnwèi yǒu shíjiān, suǒyǐ wǒ qù"
+  },
+  "zh.connect.then.1": {
+    "example_reading": "wǒ xiān dú shū, ránhòu xiě zì"
+  },
+  "zh.contrast.1": {
+    "example": "虽然天气很冷，我们还是出去了。",
+    "example_reading": "suī rán tiān qì hěn lěng, wǒ men hái shì chū qù le."
+  },
+  "zh.country.n.1": {
+    "example": "日本靠阿拉伯国家提供石油。",
+    "tatoeba": 333498,
+    "example_reading": "rì běn kào ā lā bó guó jiā tí gōng shí yóu."
+  },
+  "zh.day.unit.1": {
+    "example": "我在这里住了三天。",
+    "example_reading": "wǒ zài zhè lǐ zhù le sān tiān."
+  },
+  "zh.degree.also.1": {
+    "example_reading": "wǒ yě qù"
+  },
+  "zh.degree.more.1": {
+    "example_reading": "duō hē shuǐ"
+  },
+  "zh.degree.only.1": {
+    "example_reading": "wǒ zhǐ yào shuǐ"
+  },
+  "zh.degree.very.1": {
+    "example_reading": "hěn hǎo"
+  },
+  "zh.disagree.1": {
+    "example": "我理解你的想法，但我不同意。",
+    "example_reading": "wǒ lǐ jiě nǐ de xiǎng fǎ, dàn wǒ bù tóng yì."
+  },
+  "zh.do.v.1": {
+    "example": "如果我是你，我也会这么做。",
+    "tatoeba": 333157,
+    "example_reading": "rú guǒ wǒ shì nǐ, wǒ yě huì zhè me zuò."
+  },
+  "zh.door.n.1": {
+    "example": "请把门关上。",
+    "example_reading": "qǐng bǎ mén guān shàng."
+  },
+  "zh.drink.v.1": {
+    "example": "这些天John喝得太多了。",
+    "tatoeba": 336923,
+    "example_reading": "zhè xiē tiān John hē dé tài duō le."
+  },
+  "zh.eat.v.1": {
+    "example": "我们一起吃早饭吧。",
+    "example_reading": "wǒ men yì qǐ chī zǎo fàn ba."
+  },
+  "zh.eight.number.1": {
+    "example": "我们八点在车站见。",
+    "example_reading": "wǒ men bā diǎn zài chē zhàn jiàn."
+  },
+  "zh.excuse.attention.1": {
+    "example": "不好意思，我走错了房间。",
+    "example_reading": "bù hǎo yì sī, wǒ zǒu cuò le fáng jiān."
+  },
+  "zh.exit.n.1": {
+    "example": "出口在右边。",
+    "example_reading": "chū kǒu zài yòu biān."
+  },
+  "zh.experience.1": {
+    "example": "我以前来过这家博物馆。",
+    "example_reading": "wǒ yǐ qián lái guò zhè jiā bó wù guǎn."
+  },
+  "zh.family.n.1": {
+    "example": "你打算和你的家人去做什么？",
+    "tatoeba": 4845090,
+    "example_reading": "nǐ dǎ suàn hé nǐ de jiā rén qù zuò shén me?"
+  },
+  "zh.far.place.1": {
+    "example": "车站离我们很远。",
+    "example_reading": "chē zhàn lí wǒ men hěn yuǎn."
+  },
+  "zh.father.family.1": {
+    "example": "他为他父亲的贫穷感到羞耻。",
+    "tatoeba": 335414,
+    "example_reading": "tā wèi tā fù qīn de pín qióng gǎn dào xiū chǐ."
+  },
+  "zh.find.v.1": {
+    "example": "你找到你要找的东西了吗 ?",
+    "tatoeba": 405740,
+    "example_reading": "nǐ zhǎo dào nǐ yào zhǎo de dōng xī le ma?"
+  },
+  "zh.first.sequence.1": {
+    "example": "首先，我要听听双方的意见。",
+    "tatoeba": 333844,
+    "example_reading": "shǒu xiān, wǒ yào tīng tīng shuāng fāng de yì jiàn."
+  },
+  "zh.five.number.1": {
+    "example": "被告周五将会出现在法庭上。",
+    "tatoeba": 336636,
+    "example_reading": "bèi gào zhōu wǔ jiāng huì chū xiàn zài fǎ tíng shàng."
+  },
+  "zh.food.n.1": {
+    "example": "狮子为了得到食物相互争斗。",
+    "tatoeba": 335493,
+    "example_reading": "shī zi wèi le dé dào shí wù xiāng hù zhēng dòu."
+  },
+  "zh.four.number.1": {
+    "example": "每隔四年，奥运会举行一次。",
+    "tatoeba": 334993,
+    "example_reading": "měi gé sì nián, ào yùn huì jǔ xíng yī cì."
+  },
+  "zh.friend.person.1": {
+    "example": "她没有任何亲戚朋友照顾她。",
+    "tatoeba": 332712,
+    "example_reading": "tā méi yǒu rèn hé qīn qī péng yǒu zhào gù tā."
+  },
+  "zh.give.v.1": {
+    "example": "老师给我们布置了家庭作业。",
+    "tatoeba": 332544,
+    "example_reading": "lǎo shī gěi wǒ men bù zhì le jiā tíng zuò yè."
+  },
+  "zh.go.v.1": {
+    "example": "我明天要去上海。",
+    "example_reading": "wǒ míng tiān yào qù shàng hǎi."
+  },
+  "zh.good.adj.1": {
+    "example": "今天的天气很好。",
+    "example_reading": "jīn tiān de tiān qì hěn hǎo."
+  },
+  "zh.goodbye.1": {
+    "example": "我很期待下周日能再见到你。",
+    "tatoeba": 375341,
+    "example_reading": "wǒ hěn qī dài xià zhōu rì néng zài jiàn dào nǐ."
+  },
+  "zh.he.pronoun.1": {
+    "example": "他寻找一切可能的逃生途径。",
+    "tatoeba": 332513,
+    "example_reading": "tā xún zhǎo yī qiè kě néng de táo shēng tú jìng."
+  },
+  "zh.hear.v.1": {
+    "example": "您听见我儿子拉小提琴了吗？",
+    "tatoeba": 336078,
+    "example_reading": "nín tīng jiàn wǒ ér zi lā xiǎo tí qín le ma?"
+  },
+  "zh.hello.1": {
+    "example": "你好，我是今天的导游。",
+    "example_reading": "nǐ hǎo, wǒ shì jīn tiān de dǎo yóu."
+  },
+  "zh.help.v.1": {
+    "example": "我对玛丽的帮助表示了感谢。",
+    "tatoeba": 334864,
+    "example_reading": "wǒ duì mǎ lì de bāng zhù biǎo shì le gǎn xiè."
+  },
+  "zh.here.place.1": {
+    "example": "我想要一艘船带我远离这里。",
+    "tatoeba": 333906,
+    "example_reading": "wǒ xiǎng yào yì sōu chuán dài wǒ yuǎn lí zhè lǐ."
+  },
+  "zh.home.n.1": {
+    "example": "住玻璃房子的人不该丢石头。",
+    "tatoeba": 334334,
+    "example_reading": "zhù bō lí fáng zi de rén bù gāi diū shí tou."
+  },
+  "zh.hospital.n.1": {
+    "example": "她在医院工作。",
+    "example_reading": "tā zài yī yuàn gōng zuò."
+  },
+  "zh.hotel.n.1": {
+    "example": "这家酒店离车站很近。",
+    "example_reading": "zhè jiā jiǔ diàn lí chē zhàn hěn jìn."
+  },
+  "zh.hour.unit.1": {
+    "example": "我在车站等了一个小时。",
+    "example_reading": "wǒ zài chē zhàn děng le yí gè xiǎo shí."
+  },
+  "zh.how.question.1": {
+    "example": "你怎么拼“pretty”？",
+    "tatoeba": 332743,
+    "example_reading": "nǐ zěn me pīn “pretty”?"
+  },
+  "zh.i.pronoun.1": {
+    "example": "我今天要去学校。",
+    "example_reading": "wǒ jīn tiān yào qù xué xiào."
+  },
+  "zh.identity.copula.1": {
+    "example_reading": "wǒ shì Ānnà"
+  },
+  "zh.identity.possession.1": {
+    "example_reading": "wǒ de shū"
+  },
+  "zh.identity.question.1": {
+    "example_reading": "nǐ shì Ānnà ma"
+  },
+  "zh.important.adj.1": {
+    "example": "这是一件重要的事。",
+    "example_reading": "zhè shì yī jiàn zhòng yào de shì."
+  },
+  "zh.know.v.1": {
+    "example": "没人知道那机器长什么样子。",
+    "tatoeba": 333140,
+    "example_reading": "méi rén zhī dào nà jī qì zhǎng shén me yàng zi."
+  },
+  "zh.last.sequence.1": {
+    "example": "最后，我们坐上了火车。",
+    "example_reading": "zuì hòu, wǒ men zuò shàng le huǒ chē."
+  },
+  "zh.left.direction.1": {
+    "example": "打开左边的橱，瓶子在那儿。",
+    "tatoeba": 389813,
+    "example_reading": "dǎ kāi zuǒ biān de chú, píng zi zài nà ér."
+  },
+  "zh.like.v.1": {
+    "example": "比起出门，我更喜欢待在家。",
+    "tatoeba": 333435,
+    "example_reading": "bǐ qǐ chū mén, wǒ gèng xǐ huān dài zài jiā."
+  },
+  "zh.location.at.1": {
+    "example_reading": "wǒ zài jiā"
+  },
+  "zh.location.companion.1": {
+    "example_reading": "wǒ gēn péngyou yìqǐ qù"
+  },
+  "zh.location.destination.1": {
+    "example_reading": "wǒ qù xuéxiào"
+  },
+  "zh.location.origin.1": {
+    "example_reading": "wǒ cóng Běijīng lái"
+  },
+  "zh.maybe.stance.1": {
+    "example": "是警察，也许我们应该让道。",
+    "tatoeba": 4760118,
+    "example_reading": "shì jǐng chá, yě xǔ wǒ men yīng gāi ràng dào."
+  },
+  "zh.meeting.1": {
+    "example": "很高兴认识你，李老师。",
+    "example_reading": "hěn gāo xìng rèn shí nǐ, lǐ lǎo shī."
+  },
+  "zh.minute.unit.1": {
+    "example": "你能为我腾出几分钟时间吗?",
+    "tatoeba": 332810,
+    "example_reading": "nǐ néng wèi wǒ téng chū jǐ fēn zhōng shí jiān ma?"
+  },
+  "zh.money.n.1": {
+    "example": "Maria花很多钱买衣服。",
+    "tatoeba": 333648,
+    "example_reading": "Maria huā hěn duō qián mǎi yī fú."
+  },
+  "zh.month.unit.1": {
+    "example": "要完成实验，三个月太短了。",
+    "tatoeba": 332486,
+    "example_reading": "yào wán chéng shí yàn, sān gè yuè tài duǎn le."
+  },
+  "zh.morning.time.1": {
+    "example": "她每天早上喝一杯牛奶。",
+    "example_reading": "tā měi tiān zǎo shàng hē yī bēi niú nǎi."
+  },
+  "zh.mother.family.1": {
+    "example": "我父亲会游泳但我母亲不会。",
+    "tatoeba": 487528,
+    "example_reading": "wǒ fù qīn huì yóu yǒng dàn wǒ mǔ qīn bú huì."
+  },
+  "zh.name.1": {
+    "example": "我叫小林，我住在上海。",
+    "example_reading": "wǒ jiào xiǎo lín, wǒ zhù zài shàng hǎi."
+  },
+  "zh.name.n.1": {
+    "example": "我的名字叫Hopkins。",
+    "tatoeba": 343901,
+    "example_reading": "wǒ de míng zì jiào Hopkins."
+  },
+  "zh.near.place.1": {
+    "example": "这附近有一家咖啡店。",
+    "example_reading": "zhè fù jìn yǒu yī jiā kā fēi diàn."
+  },
+  "zh.never.frequency.1": {
+    "example_reading": "wǒ cóng bù hē kāfēi"
+  },
+  "zh.new.adj.1": {
+    "example": "我买了一本新书。",
+    "example_reading": "wǒ mǎi le yī běn xīn shū."
+  },
+  "zh.next-week.1": {
+    "example": "下周我要去看姐姐。",
+    "example_reading": "xià zhōu wǒ yào qù kàn jiě jiě."
+  },
+  "zh.night.time.1": {
+    "example": "夜晚的街道很安静。",
+    "example_reading": "yè wǎn de jiē dào hěn ān jìng."
+  },
+  "zh.no.response.1": {
+    "example": "那不是我的书。",
+    "example_reading": "nà bú shì wǒ de shū."
+  },
+  "zh.now.time.1": {
+    "example": "这种款式的帽子现在很流行。",
+    "tatoeba": 332554,
+    "example_reading": "zhè zhǒng kuǎn shì de mào zi xiàn zài hěn liú xíng."
+  },
+  "zh.okay.response.1": {
+    "example": "好的，我明天给你打电话。",
+    "example_reading": "hǎo de, wǒ míng tiān gěi nǐ dǎ diàn huà."
+  },
+  "zh.old.adj.1": {
+    "example": "那是我的旧自行车。",
+    "example_reading": "nà shì wǒ de jiù zì xíng chē."
+  },
+  "zh.one.1": {
+    "example": "我买了一张火车票。",
+    "example_reading": "wǒ mǎi le yī zhāng huǒ chē piào."
+  },
+  "zh.passport.n.1": {
+    "example": "我需要你的护照和三张照片。",
+    "tatoeba": 334389,
+    "example_reading": "wǒ xū yào nǐ de hù zhào hé sān zhāng zhào piān."
+  },
+  "zh.person.n.1": {
+    "example": "不要再把我当成“正常”人！",
+    "tatoeba": 61,
+    "example_reading": "bú yào zài bǎ wǒ dàng chéng “ zhèng cháng ” rén!"
+  },
+  "zh.phone.n.1": {
+    "example": "我在洗澡的时候，电话响了。",
+    "tatoeba": 333781,
+    "example_reading": "wǒ zài xǐ zǎo de shí hòu, diàn huà xiǎng le."
+  },
+  "zh.please.1": {
+    "example": "请把门关上。",
+    "example_reading": "qǐng bǎ mén guān shàng."
+  },
+  "zh.prefer.1": {
+    "example": "我更喜欢坐公共汽车旅行。",
+    "example_reading": "wǒ gèng xǐ huān zuò gōng gòng qì chē lǚ xíng."
+  },
+  "zh.read.v.1": {
+    "example": "这本书他们读起来够简单了。",
+    "tatoeba": 336668,
+    "example_reading": "zhè běn shū tā men dú qǐ lái gòu jiǎn dān le."
+  },
+  "zh.reflection.1": {
+    "example": "如果我有更多钱，我会多去旅行。",
+    "example_reading": "rú guǒ wǒ yǒu gèng duō qián, wǒ huì duō qù lǚ xíng."
+  },
+  "zh.request.join.1": {
+    "example_reading": "miànbāo hé shuǐ"
+  },
+  "zh.request.object.1": {
+    "example_reading": "wǒ bǎ shū gěi nǐ"
+  },
+  "zh.request.one-object.1": {
+    "example_reading": "yí ge píngguǒ"
+  },
+  "zh.request.want.1": {
+    "example_reading": "wǒ xiǎng yào shuǐ"
+  },
+  "zh.rice.food.1": {
+    "example": "把米饭和鸡蛋及酱油混一下。",
+    "tatoeba": 839822,
+    "example_reading": "bǎ mǐ fàn hé jī dàn jí jiàng yóu hùn yī xià."
+  },
+  "zh.right.direction.1": {
+    "example": "这建筑物右边是学校。",
+    "tatoeba": 5550015,
+    "example_reading": "zhè jiàn zhù wù yòu biān shì xué xiào."
+  },
+  "zh.room.n.1": {
+    "example": "我不小心进错了别人的房间。",
+    "tatoeba": 335231,
+    "example_reading": "wǒ bù xiǎo xīn jìn cuò le bié rén de fáng jiān."
+  },
+  "zh.school.n.1": {
+    "example": "你不应该在学校大楼里奔跑。",
+    "tatoeba": 332860,
+    "example_reading": "nǐ bù yīng gāi zài xué xiào dà lóu lǐ bēn pǎo."
+  },
+  "zh.see.v.1": {
+    "example": "看见新鲜龙虾，我有了食欲。",
+    "tatoeba": 332603,
+    "example_reading": "kàn jiàn xīn xiān lóng xiā, wǒ yǒu le shí yù."
+  },
+  "zh.sequence.1": {
+    "example": "我们先吃了饭，然后去了博物馆。",
+    "example_reading": "wǒ men xiān chī le fàn, rán hòu qù le bó wù guǎn."
+  },
+  "zh.seven.number.1": {
+    "example": "我每天七点起床。",
+    "example_reading": "wǒ měi tiān qī diǎn qǐ chuáng."
+  },
+  "zh.she.pronoun.1": {
+    "example": "她给我讲了一个有趣的故事。",
+    "tatoeba": 332583,
+    "example_reading": "tā gěi wǒ jiǎng le yí gè yǒu qù de gù shì."
+  },
+  "zh.shop.n.1": {
+    "example": "这家商店几点开门？",
+    "example_reading": "zhè jiā shāng diàn jǐ diǎn kāi mén?"
+  },
+  "zh.six.number.1": {
+    "example": "昨天是星期天，不是星期六。",
+    "tatoeba": 779808,
+    "example_reading": "zuó tiān shì xīng qī tiān, bú shì xīng qī liù."
+  },
+  "zh.sleep.v.1": {
+    "example": "我做完功课后，就去睡觉了。",
+    "tatoeba": 335363,
+    "example_reading": "wǒ zuò wán gōng kè hòu, jiù qù shuì jiào le."
+  },
+  "zh.small.adj.1": {
+    "example": "我的房间很小。",
+    "example_reading": "wǒ de fáng jiān hěn xiǎo."
+  },
+  "zh.sorry.apology.1": {
+    "example": "对不起，我没明白你说的话。",
+    "tatoeba": 396329,
+    "example_reading": "duì bù qǐ, wǒ méi míng bái nǐ shuō de huà."
+  },
+  "zh.speak.v.1": {
+    "example": "嘴里有东西的时候不准说话。",
+    "tatoeba": 335276,
+    "example_reading": "zuǐ lǐ yǒu dōng xī de shí hòu bù zhǔn shuō huà."
+  },
+  "zh.station.n.1": {
+    "example": "我在夜里到达了大阪火车站。",
+    "tatoeba": 346812,
+    "example_reading": "wǒ zài yè lǐ dào dá le dà bǎn huǒ chē zhàn."
+  },
+  "zh.street.n.1": {
+    "example": "这条街道很安静。",
+    "example_reading": "zhè tiáo jiē dào hěn ān jìng."
+  },
+  "zh.sun.n.1": {
+    "example": "太阳慢慢地消失在地平线下。",
+    "tatoeba": 465858,
+    "example_reading": "tài yáng màn màn dì xiāo shī zài dì píng xiàn xià."
+  },
+  "zh.table.n.1": {
+    "example": "书在桌子上。",
+    "example_reading": "shū zài zhuō zi shàng."
+  },
+  "zh.take.v.1": {
+    "example": "我弟弟手里拿着一个摄像机。",
+    "tatoeba": 332791,
+    "example_reading": "wǒ dì di shǒu lǐ ná zhe yí gè shè xiàng jī."
+  },
+  "zh.tea.drink.1": {
+    "example": "水快开了，泡杯茶喝了再走。",
+    "tatoeba": 420140,
+    "example_reading": "shuǐ kuài kāi le, pào bēi chá hē le zài zǒu."
+  },
+  "zh.thanks.1": {
+    "example": "不，谢谢。我不需要塑料袋。",
+    "tatoeba": 1545675,
+    "example_reading": "bù, xiè xiè. wǒ bù xū yào sù liào dài."
+  },
+  "zh.there.place.1": {
+    "example": "汤姆会在几天后后到达那里。",
+    "tatoeba": 4764660,
+    "example_reading": "tāng mǔ huì zài jǐ tiān hòu hòu dào dá nà lǐ."
+  },
+  "zh.they.pronoun.1": {
+    "example": "他们的合同在这个月底到期。",
+    "tatoeba": 332799,
+    "example_reading": "tā men de hé tóng zài zhè ge yuè dǐ dào qī."
+  },
+  "zh.think.v.1": {
+    "example": "她认为计划很好，但不可行。",
+    "tatoeba": 332931,
+    "example_reading": "tā rèn wéi jì huà hěn hǎo, dàn bù kě xíng."
+  },
+  "zh.three.number.1": {
+    "example": "要完成实验，三个月太短了。",
+    "tatoeba": 332486,
+    "example_reading": "yào wán chéng shí yàn, sān gè yuè tài duǎn le."
+  },
+  "zh.ticket.n.1": {
+    "example": "我买了两张去上海的票。",
+    "example_reading": "wǒ mǎi le liǎng zhāng qù shàng hǎi de piào."
+  },
+  "zh.time.n.1": {
+    "example": "你能为我腾出几分钟时间吗?",
+    "tatoeba": 332810,
+    "example_reading": "nǐ néng wèi wǒ téng chū jǐ fēn zhōng shí jiān ma?"
+  },
+  "zh.today.1": {
+    "example": "今天天气很好，和明天一样。",
+    "tatoeba": 334187,
+    "example_reading": "jīn tiān tiān qì hěn hǎo, hé míng tiān yī yàng."
+  },
+  "zh.tomorrow.1": {
+    "example": "明天下午之前我会把它完成。",
+    "tatoeba": 332425,
+    "example_reading": "míng tiān xià wǔ zhī qián wǒ huì bǎ tā wán chéng."
+  },
+  "zh.true.adj.1": {
+    "example": "这是真的，我没有开玩笑。",
+    "example_reading": "zhè shì zhēn de, wǒ méi yǒu kāi wán xiào."
+  },
+  "zh.two.1": {
+    "example": "我们二月去上海。",
+    "example_reading": "wǒ men èr yuè qù shàng hǎi."
+  },
+  "zh.understand.v.1": {
+    "example": "对不起，我没明白你说的话。",
+    "tatoeba": 396329,
+    "example_reading": "duì bù qǐ, wǒ méi míng bái nǐ shuō de huà."
+  },
+  "zh.wait.request.1": {
+    "example": "请等一下，我去拿钥匙。",
+    "example_reading": "qǐng děng yí xià, wǒ qù ná yào shi."
+  },
+  "zh.wait.v.1": {
+    "example": "我在门口等你。",
+    "example_reading": "wǒ zài mén kǒu děng nǐ."
+  },
+  "zh.water.n.1": {
+    "example": "我想喝一杯水。",
+    "example_reading": "wǒ xiǎng hē yī bēi shuǐ."
+  },
+  "zh.we.pronoun.1": {
+    "example": "我们没机会赢那些一流选手。",
+    "tatoeba": 332444,
+    "example_reading": "wǒ men méi jī huì yíng nà xiē yì liú xuǎn shǒu."
+  },
+  "zh.week.unit.1": {
+    "example": "他小时候，星期天会去钓鱼。",
+    "tatoeba": 390455,
+    "example_reading": "tā xiǎo shí hòu, xīng qī tiān huì qù diào yú."
+  },
+  "zh.wellbeing.1": {
+    "example": "你最近好吗？",
+    "example_reading": "nǐ zuì jìn hǎo ma?"
+  },
+  "zh.what.question.1": {
+    "example": "你觉得她最想要什么纪念品？",
+    "tatoeba": 332733,
+    "example_reading": "nǐ jué de tā zuì xiǎng yào shén me jì niàn pǐn?"
+  },
+  "zh.when.question.1": {
+    "example": "问他下一班飞机什么时候开。",
+    "tatoeba": 405192,
+    "example_reading": "wèn tā xià yī bān fēi jī shén me shí hòu kāi."
+  },
+  "zh.where.question.1": {
+    "example": "你在哪里看到Nancy的？",
+    "tatoeba": 336676,
+    "example_reading": "nǐ zài nǎ lǐ kàn dào Nancy de?"
+  },
+  "zh.who.question.1": {
+    "example": "那个穿棕色大衣的女人是谁？",
+    "tatoeba": 333078,
+    "example_reading": "nà ge chuān zōng sè dà yī de nǚ rén shì shuí?"
+  },
+  "zh.why.question.1": {
+    "example": "那解释了为什么门是开着的。",
+    "tatoeba": 333801,
+    "example_reading": "nà jiě shì le wèi shén me mén shì kāi zhe de."
+  },
+  "zh.work.v.1": {
+    "example": "请你们周一前完成这项工作。",
+    "tatoeba": 345931,
+    "example_reading": "qǐng nǐ men zhōu yī qián wán chéng zhè xiàng gōng zuò."
+  },
+  "zh.write.v.1": {
+    "example": "我一直忙于写一部短篇小说。",
+    "tatoeba": 333038,
+    "example_reading": "wǒ yì zhí máng yú xiě yī bù duǎn piān xiǎo shuō."
+  },
+  "zh.year.unit.1": {
+    "example": "我在这里住了两年。",
+    "example_reading": "wǒ zài zhè lǐ zhù le liǎng nián."
+  },
+  "zh.yes.response.1": {
+    "example": "这是我的书。",
+    "example_reading": "zhè shì wǒ de shū."
+  },
+  "zh.yesterday.1": {
+    "example": "昨天我去了市场。",
+    "example_reading": "zuó tiān wǒ qù le shì chǎng."
+  },
+  "zh.yesterday.time.1": {
+    "example": "她昨天看见一个高大的男人。",
+    "tatoeba": 333764,
+    "example_reading": "tā zuó tiān kàn jiàn yí gè gāo dà de nán rén."
+  },
+  "zh.you.pronoun.1": {
+    "example": "你要喝茶还是咖啡？",
+    "example_reading": "nǐ yào hē chá hái shì kā fēi?"
+  }
+}

@@ -1,0 +1,2506 @@
+{
+  "language": "fr",
+  "source_id": "frequencywords-2018-fr",
+  "items": [
+    {
+      "rank": 1,
+      "wordform": "de",
+      "count": 8435682
+    },
+    {
+      "rank": 2,
+      "wordform": "je",
+      "count": 8308698
+    },
+    {
+      "rank": 3,
+      "wordform": "est",
+      "count": 6942248
+    },
+    {
+      "rank": 4,
+      "wordform": "pas",
+      "count": 5833676
+    },
+    {
+      "rank": 5,
+      "wordform": "le",
+      "count": 5305591
+    },
+    {
+      "rank": 6,
+      "wordform": "que",
+      "count": 5083052
+    },
+    {
+      "rank": 7,
+      "wordform": "la",
+      "count": 4825603
+    },
+    {
+      "rank": 8,
+      "wordform": "vous",
+      "count": 4500162
+    },
+    {
+      "rank": 9,
+      "wordform": "tu",
+      "count": 4434920
+    },
+    {
+      "rank": 10,
+      "wordform": "un",
+      "count": 4360896
+    },
+    {
+      "rank": 11,
+      "wordform": "c'",
+      "count": 4184576
+    },
+    {
+      "rank": 12,
+      "wordform": "à",
+      "count": 4119959
+    },
+    {
+      "rank": 13,
+      "wordform": "et",
+      "count": 4110855
+    },
+    {
+      "rank": 14,
+      "wordform": "il",
+      "count": 4025241
+    },
+    {
+      "rank": 15,
+      "wordform": "a",
+      "count": 3679682
+    },
+    {
+      "rank": 16,
+      "wordform": "l'",
+      "count": 3675406
+    },
+    {
+      "rank": 17,
+      "wordform": "ne",
+      "count": 3343288
+    },
+    {
+      "rank": 18,
+      "wordform": "les",
+      "count": 3046663
+    },
+    {
+      "rank": 19,
+      "wordform": "j'",
+      "count": 2981242
+    },
+    {
+      "rank": 20,
+      "wordform": "en",
+      "count": 2925411
+    },
+    {
+      "rank": 21,
+      "wordform": "on",
+      "count": 2756346
+    },
+    {
+      "rank": 22,
+      "wordform": "ça",
+      "count": 2742676
+    },
+    {
+      "rank": 23,
+      "wordform": "une",
+      "count": 2717481
+    },
+    {
+      "rank": 24,
+      "wordform": "d'",
+      "count": 2603041
+    },
+    {
+      "rank": 25,
+      "wordform": "ce",
+      "count": 2533544
+    },
+    {
+      "rank": 26,
+      "wordform": "qu'",
+      "count": 2520219
+    },
+    {
+      "rank": 27,
+      "wordform": "pour",
+      "count": 2475533
+    },
+    {
+      "rank": 28,
+      "wordform": "ai",
+      "count": 2437065
+    },
+    {
+      "rank": 29,
+      "wordform": "n'",
+      "count": 2300252
+    },
+    {
+      "rank": 30,
+      "wordform": "des",
+      "count": 1902327
+    },
+    {
+      "rank": 31,
+      "wordform": "qui",
+      "count": 1665879
+    },
+    {
+      "rank": 32,
+      "wordform": "mais",
+      "count": 1641141
+    },
+    {
+      "rank": 33,
+      "wordform": "dans",
+      "count": 1508883
+    },
+    {
+      "rank": 34,
+      "wordform": "nous",
+      "count": 1504467
+    },
+    {
+      "rank": 35,
+      "wordform": "elle",
+      "count": 1476885
+    },
+    {
+      "rank": 36,
+      "wordform": "me",
+      "count": 1446772
+    },
+    {
+      "rank": 37,
+      "wordform": "bien",
+      "count": 1438129
+    },
+    {
+      "rank": 38,
+      "wordform": "si",
+      "count": 1409401
+    },
+    {
+      "rank": 39,
+      "wordform": "du",
+      "count": 1337227
+    },
+    {
+      "rank": 40,
+      "wordform": "y",
+      "count": 1320695
+    },
+    {
+      "rank": 41,
+      "wordform": "suis",
+      "count": 1303070
+    },
+    {
+      "rank": 42,
+      "wordform": "non",
+      "count": 1290498
+    },
+    {
+      "rank": 43,
+      "wordform": "t'",
+      "count": 1257857
+    },
+    {
+      "rank": 44,
+      "wordform": "avec",
+      "count": 1256800
+    },
+    {
+      "rank": 45,
+      "wordform": "tout",
+      "count": 1243107
+    },
+    {
+      "rank": 46,
+      "wordform": "plus",
+      "count": 1214520
+    },
+    {
+      "rank": 47,
+      "wordform": "mon",
+      "count": 1195613
+    },
+    {
+      "rank": 48,
+      "wordform": "m'",
+      "count": 1141238
+    },
+    {
+      "rank": 49,
+      "wordform": "te",
+      "count": 1127735
+    },
+    {
+      "rank": 50,
+      "wordform": "au",
+      "count": 1109359
+    },
+    {
+      "rank": 51,
+      "wordform": "fait",
+      "count": 1054966
+    },
+    {
+      "rank": 52,
+      "wordform": "moi",
+      "count": 1048758
+    },
+    {
+      "rank": 53,
+      "wordform": "s'",
+      "count": 1037629
+    },
+    {
+      "rank": 54,
+      "wordform": "oui",
+      "count": 1001703
+    },
+    {
+      "rank": 55,
+      "wordform": "va",
+      "count": 989526
+    },
+    {
+      "rank": 56,
+      "wordform": "était",
+      "count": 985841
+    },
+    {
+      "rank": 57,
+      "wordform": "as",
+      "count": 974673
+    },
+    {
+      "rank": 58,
+      "wordform": "faire",
+      "count": 966573
+    },
+    {
+      "rank": 59,
+      "wordform": "ils",
+      "count": 945659
+    },
+    {
+      "rank": 60,
+      "wordform": "sur",
+      "count": 939169
+    },
+    {
+      "rank": 61,
+      "wordform": "quoi",
+      "count": 894291
+    },
+    {
+      "rank": 62,
+      "wordform": "se",
+      "count": 867737
+    },
+    {
+      "rank": 63,
+      "wordform": "comme",
+      "count": 864987
+    },
+    {
+      "rank": 64,
+      "wordform": "sais",
+      "count": 851748
+    },
+    {
+      "rank": 65,
+      "wordform": "être",
+      "count": 743252
+    },
+    {
+      "rank": 66,
+      "wordform": "veux",
+      "count": 738917
+    },
+    {
+      "rank": 67,
+      "wordform": "ici",
+      "count": 725494
+    },
+    {
+      "rank": 68,
+      "wordform": "ma",
+      "count": 716527
+    },
+    {
+      "rank": 69,
+      "wordform": "toi",
+      "count": 707904
+    },
+    {
+      "rank": 70,
+      "wordform": "est-ce",
+      "count": 707256
+    },
+    {
+      "rank": 71,
+      "wordform": "dit",
+      "count": 701414
+    },
+    {
+      "rank": 72,
+      "wordform": "lui",
+      "count": 689708
+    },
+    {
+      "rank": 73,
+      "wordform": "votre",
+      "count": 677006
+    },
+    {
+      "rank": 74,
+      "wordform": "es",
+      "count": 662531
+    },
+    {
+      "rank": 75,
+      "wordform": "pourquoi",
+      "count": 657070
+    },
+    {
+      "rank": 76,
+      "wordform": "où",
+      "count": 643564
+    },
+    {
+      "rank": 77,
+      "wordform": "là",
+      "count": 643024
+    },
+    {
+      "rank": 78,
+      "wordform": "rien",
+      "count": 638070
+    },
+    {
+      "rank": 79,
+      "wordform": "cette",
+      "count": 626319
+    },
+    {
+      "rank": 80,
+      "wordform": "sont",
+      "count": 609102
+    },
+    {
+      "rank": 81,
+      "wordform": "quand",
+      "count": 598113
+    },
+    {
+      "rank": 82,
+      "wordform": "peux",
+      "count": 594578
+    },
+    {
+      "rank": 83,
+      "wordform": "dire",
+      "count": 586553
+    },
+    {
+      "rank": 84,
+      "wordform": "son",
+      "count": 585229
+    },
+    {
+      "rank": 85,
+      "wordform": "avez",
+      "count": 552796
+    },
+    {
+      "rank": 86,
+      "wordform": "vais",
+      "count": 542593
+    },
+    {
+      "rank": 87,
+      "wordform": "alors",
+      "count": 542173
+    },
+    {
+      "rank": 88,
+      "wordform": "ton",
+      "count": 540446
+    },
+    {
+      "rank": 89,
+      "wordform": "comment",
+      "count": 528569
+    },
+    {
+      "rank": 90,
+      "wordform": "par",
+      "count": 519463
+    },
+    {
+      "rank": 91,
+      "wordform": "ou",
+      "count": 497358
+    },
+    {
+      "rank": 92,
+      "wordform": "chose",
+      "count": 490339
+    },
+    {
+      "rank": 93,
+      "wordform": "bon",
+      "count": 483364
+    },
+    {
+      "rank": 94,
+      "wordform": "ont",
+      "count": 471659
+    },
+    {
+      "rank": 95,
+      "wordform": "merci",
+      "count": 471415
+    },
+    {
+      "rank": 96,
+      "wordform": "juste",
+      "count": 465932
+    },
+    {
+      "rank": 97,
+      "wordform": "très",
+      "count": 462324
+    },
+    {
+      "rank": 98,
+      "wordform": "jamais",
+      "count": 436873
+    },
+    {
+      "rank": 99,
+      "wordform": "été",
+      "count": 432574
+    },
+    {
+      "rank": 100,
+      "wordform": "aussi",
+      "count": 427827
+    },
+    {
+      "rank": 101,
+      "wordform": "avoir",
+      "count": 427178
+    },
+    {
+      "rank": 102,
+      "wordform": "vraiment",
+      "count": 423339
+    },
+    {
+      "rank": 103,
+      "wordform": "voir",
+      "count": 419803
+    },
+    {
+      "rank": 104,
+      "wordform": "même",
+      "count": 411247
+    },
+    {
+      "rank": 105,
+      "wordform": "sa",
+      "count": 408233
+    },
+    {
+      "rank": 106,
+      "wordform": "oh",
+      "count": 408070
+    },
+    {
+      "rank": 107,
+      "wordform": "maintenant",
+      "count": 402585
+    },
+    {
+      "rank": 108,
+      "wordform": "tous",
+      "count": 399645
+    },
+    {
+      "rank": 109,
+      "wordform": "peut",
+      "count": 393199
+    },
+    {
+      "rank": 110,
+      "wordform": "deux",
+      "count": 388269
+    },
+    {
+      "rank": 111,
+      "wordform": "ces",
+      "count": 388071
+    },
+    {
+      "rank": 112,
+      "wordform": "êtes",
+      "count": 376665
+    },
+    {
+      "rank": 113,
+      "wordform": "allez",
+      "count": 374660
+    },
+    {
+      "rank": 114,
+      "wordform": "ta",
+      "count": 373455
+    },
+    {
+      "rank": 115,
+      "wordform": "autre",
+      "count": 370961
+    },
+    {
+      "rank": 116,
+      "wordform": "peu",
+      "count": 354756
+    },
+    {
+      "rank": 117,
+      "wordform": "temps",
+      "count": 354330
+    },
+    {
+      "rank": 118,
+      "wordform": "quelque",
+      "count": 353553
+    },
+    {
+      "rank": 119,
+      "wordform": "fais",
+      "count": 353373
+    },
+    {
+      "rank": 120,
+      "wordform": "toujours",
+      "count": 345760
+    },
+    {
+      "rank": 121,
+      "wordform": "encore",
+      "count": 342386
+    },
+    {
+      "rank": 122,
+      "wordform": "notre",
+      "count": 339810
+    },
+    {
+      "rank": 123,
+      "wordform": "mes",
+      "count": 332672
+    },
+    {
+      "rank": 124,
+      "wordform": "besoin",
+      "count": 329446
+    },
+    {
+      "rank": 125,
+      "wordform": "avait",
+      "count": 320073
+    },
+    {
+      "rank": 126,
+      "wordform": "accord",
+      "count": 315183
+    },
+    {
+      "rank": 127,
+      "wordform": "faut",
+      "count": 313023
+    },
+    {
+      "rank": 128,
+      "wordform": "dois",
+      "count": 310780
+    },
+    {
+      "rank": 129,
+      "wordform": "vie",
+      "count": 310140
+    },
+    {
+      "rank": 130,
+      "wordform": "peut-être",
+      "count": 306785
+    },
+    {
+      "rank": 131,
+      "wordform": "aller",
+      "count": 303502
+    },
+    {
+      "rank": 132,
+      "wordform": "fois",
+      "count": 297685
+    },
+    {
+      "rank": 133,
+      "wordform": "vu",
+      "count": 290541
+    },
+    {
+      "rank": 134,
+      "wordform": "donc",
+      "count": 281973
+    },
+    {
+      "rank": 135,
+      "wordform": "sans",
+      "count": 281163
+    },
+    {
+      "rank": 136,
+      "wordform": "monde",
+      "count": 277005
+    },
+    {
+      "rank": 137,
+      "wordform": "étais",
+      "count": 276408
+    },
+    {
+      "rank": 138,
+      "wordform": "parce",
+      "count": 273723
+    },
+    {
+      "rank": 139,
+      "wordform": "avant",
+      "count": 272706
+    },
+    {
+      "rank": 140,
+      "wordform": "sûr",
+      "count": 271047
+    },
+    {
+      "rank": 141,
+      "wordform": "trop",
+      "count": 265575
+    },
+    {
+      "rank": 142,
+      "wordform": "quelqu'",
+      "count": 265286
+    },
+    {
+      "rank": 143,
+      "wordform": "parler",
+      "count": 262709
+    },
+    {
+      "rank": 144,
+      "wordform": "personne",
+      "count": 260005
+    },
+    {
+      "rank": 145,
+      "wordform": "avais",
+      "count": 257602
+    },
+    {
+      "rank": 146,
+      "wordform": "père",
+      "count": 257456
+    },
+    {
+      "rank": 147,
+      "wordform": "crois",
+      "count": 251561
+    },
+    {
+      "rank": 148,
+      "wordform": "après",
+      "count": 250383
+    },
+    {
+      "rank": 149,
+      "wordform": "aux",
+      "count": 244896
+    },
+    {
+      "rank": 150,
+      "wordform": "dieu",
+      "count": 242078
+    },
+    {
+      "rank": 151,
+      "wordform": "ouais",
+      "count": 241407
+    },
+    {
+      "rank": 152,
+      "wordform": "ses",
+      "count": 240780
+    },
+    {
+      "rank": 153,
+      "wordform": "pense",
+      "count": 240390
+    },
+    {
+      "rank": 154,
+      "wordform": "eu",
+      "count": 238206
+    },
+    {
+      "rank": 155,
+      "wordform": "aime",
+      "count": 237696
+    },
+    {
+      "rank": 156,
+      "wordform": "leur",
+      "count": 236536
+    },
+    {
+      "rank": 157,
+      "wordform": "homme",
+      "count": 236357
+    },
+    {
+      "rank": 158,
+      "wordform": "viens",
+      "count": 233234
+    },
+    {
+      "rank": 159,
+      "wordform": "vrai",
+      "count": 233001
+    },
+    {
+      "rank": 160,
+      "wordform": "femme",
+      "count": 232974
+    },
+    {
+      "rank": 161,
+      "wordform": "ok",
+      "count": 228115
+    },
+    {
+      "rank": 162,
+      "wordform": "doit",
+      "count": 227951
+    },
+    {
+      "rank": 163,
+      "wordform": "veut",
+      "count": 227166
+    },
+    {
+      "rank": 164,
+      "wordform": "ans",
+      "count": 225795
+    },
+    {
+      "rank": 165,
+      "wordform": "m.",
+      "count": 223793
+    },
+    {
+      "rank": 166,
+      "wordform": "mal",
+      "count": 219886
+    },
+    {
+      "rank": 167,
+      "wordform": "chez",
+      "count": 218436
+    },
+    {
+      "rank": 168,
+      "wordform": "déjà",
+      "count": 214718
+    },
+    {
+      "rank": 169,
+      "wordform": "depuis",
+      "count": 214022
+    },
+    {
+      "rank": 170,
+      "wordform": "beaucoup",
+      "count": 211787
+    },
+    {
+      "rank": 171,
+      "wordform": "vos",
+      "count": 211081
+    },
+    {
+      "rank": 172,
+      "wordform": "bonne",
+      "count": 209592
+    },
+    {
+      "rank": 173,
+      "wordform": "mort",
+      "count": 208796
+    },
+    {
+      "rank": 174,
+      "wordform": "mieux",
+      "count": 205274
+    },
+    {
+      "rank": 175,
+      "wordform": "vas",
+      "count": 203968
+    },
+    {
+      "rank": 176,
+      "wordform": "mère",
+      "count": 202937
+    },
+    {
+      "rank": 177,
+      "wordform": "sera",
+      "count": 202795
+    },
+    {
+      "rank": 178,
+      "wordform": "dis",
+      "count": 201949
+    },
+    {
+      "rank": 179,
+      "wordform": "fille",
+      "count": 201540
+    },
+    {
+      "rank": 180,
+      "wordform": "tes",
+      "count": 199689
+    },
+    {
+      "rank": 181,
+      "wordform": "gens",
+      "count": 198558
+    },
+    {
+      "rank": 182,
+      "wordform": "quel",
+      "count": 193928
+    },
+    {
+      "rank": 183,
+      "wordform": "vois",
+      "count": 193613
+    },
+    {
+      "rank": 184,
+      "wordform": "désolé",
+      "count": 191841
+    },
+    {
+      "rank": 185,
+      "wordform": "ca",
+      "count": 189898
+    },
+    {
+      "rank": 186,
+      "wordform": "voilà",
+      "count": 189677
+    },
+    {
+      "rank": 187,
+      "wordform": "avons",
+      "count": 186788
+    },
+    {
+      "rank": 188,
+      "wordform": "petit",
+      "count": 186600
+    },
+    {
+      "rank": 189,
+      "wordform": "maison",
+      "count": 185035
+    },
+    {
+      "rank": 190,
+      "wordform": "soit",
+      "count": 179962
+    },
+    {
+      "rank": 191,
+      "wordform": "cela",
+      "count": 177397
+    },
+    {
+      "rank": 192,
+      "wordform": "autres",
+      "count": 175480
+    },
+    {
+      "rank": 193,
+      "wordform": "toute",
+      "count": 174066
+    },
+    {
+      "rank": 194,
+      "wordform": "soir",
+      "count": 172574
+    },
+    {
+      "rank": 195,
+      "wordform": "passé",
+      "count": 172214
+    },
+    {
+      "rank": 196,
+      "wordform": "prendre",
+      "count": 170367
+    },
+    {
+      "rank": 197,
+      "wordform": "jour",
+      "count": 170304
+    },
+    {
+      "rank": 198,
+      "wordform": "monsieur",
+      "count": 164959
+    },
+    {
+      "rank": 199,
+      "wordform": "nos",
+      "count": 164465
+    },
+    {
+      "rank": 200,
+      "wordform": "savoir",
+      "count": 163428
+    },
+    {
+      "rank": 201,
+      "wordform": "choses",
+      "count": 163193
+    },
+    {
+      "rank": 202,
+      "wordform": "salut",
+      "count": 160990
+    },
+    {
+      "rank": 203,
+      "wordform": "cet",
+      "count": 160783
+    },
+    {
+      "rank": 204,
+      "wordform": "nom",
+      "count": 160549
+    },
+    {
+      "rank": 205,
+      "wordform": "argent",
+      "count": 159413
+    },
+    {
+      "rank": 206,
+      "wordform": "bonjour",
+      "count": 156301
+    },
+    {
+      "rank": 207,
+      "wordform": "nuit",
+      "count": 155789
+    },
+    {
+      "rank": 208,
+      "wordform": "raison",
+      "count": 153137
+    },
+    {
+      "rank": 209,
+      "wordform": "moins",
+      "count": 153102
+    },
+    {
+      "rank": 210,
+      "wordform": "arrive",
+      "count": 152291
+    },
+    {
+      "rank": 211,
+      "wordform": "maman",
+      "count": 151089
+    },
+    {
+      "rank": 212,
+      "wordform": "reste",
+      "count": 150311
+    },
+    {
+      "rank": 213,
+      "wordform": "moment",
+      "count": 149622
+    },
+    {
+      "rank": 214,
+      "wordform": "voulais",
+      "count": 149394
+    },
+    {
+      "rank": 215,
+      "wordform": "seul",
+      "count": 149265
+    },
+    {
+      "rank": 216,
+      "wordform": "aider",
+      "count": 148607
+    },
+    {
+      "rank": 217,
+      "wordform": "air",
+      "count": 148370
+    },
+    {
+      "rank": 218,
+      "wordform": "entre",
+      "count": 147420
+    },
+    {
+      "rank": 219,
+      "wordform": "papa",
+      "count": 146818
+    },
+    {
+      "rank": 220,
+      "wordform": "passe",
+      "count": 144680
+    },
+    {
+      "rank": 221,
+      "wordform": "aurais",
+      "count": 143292
+    },
+    {
+      "rank": 222,
+      "wordform": "problème",
+      "count": 141208
+    },
+    {
+      "rank": 223,
+      "wordform": "ah",
+      "count": 140158
+    },
+    {
+      "rank": 224,
+      "wordform": "peur",
+      "count": 139829
+    },
+    {
+      "rank": 225,
+      "wordform": "regarde",
+      "count": 138016
+    },
+    {
+      "rank": 226,
+      "wordform": "voulez",
+      "count": 137416
+    },
+    {
+      "rank": 227,
+      "wordform": "gars",
+      "count": 136154
+    },
+    {
+      "rank": 228,
+      "wordform": "trouvé",
+      "count": 135198
+    },
+    {
+      "rank": 229,
+      "wordform": "fils",
+      "count": 134600
+    },
+    {
+      "rank": 230,
+      "wordform": "attends",
+      "count": 134144
+    },
+    {
+      "rank": 231,
+      "wordform": "savez",
+      "count": 133759
+    },
+    {
+      "rank": 232,
+      "wordform": "jusqu'",
+      "count": 133102
+    },
+    {
+      "rank": 233,
+      "wordform": "trouver",
+      "count": 132646
+    },
+    {
+      "rank": 234,
+      "wordform": "trois",
+      "count": 132625
+    },
+    {
+      "rank": 235,
+      "wordform": "assez",
+      "count": 132619
+    },
+    {
+      "rank": 236,
+      "wordform": "famille",
+      "count": 132352
+    },
+    {
+      "rank": 237,
+      "wordform": "dû",
+      "count": 132063
+    },
+    {
+      "rank": 238,
+      "wordform": "eh",
+      "count": 131788
+    },
+    {
+      "rank": 239,
+      "wordform": "toutes",
+      "count": 131387
+    },
+    {
+      "rank": 240,
+      "wordform": "plaît",
+      "count": 131162
+    },
+    {
+      "rank": 241,
+      "wordform": "pourrait",
+      "count": 130894
+    },
+    {
+      "rank": 242,
+      "wordform": "travail",
+      "count": 130261
+    },
+    {
+      "rank": 243,
+      "wordform": "pris",
+      "count": 129066
+    },
+    {
+      "rank": 244,
+      "wordform": "pu",
+      "count": 128934
+    },
+    {
+      "rank": 245,
+      "wordform": "tête",
+      "count": 128754
+    },
+    {
+      "rank": 246,
+      "wordform": "quelle",
+      "count": 128659
+    },
+    {
+      "rank": 247,
+      "wordform": "sait",
+      "count": 128125
+    },
+    {
+      "rank": 248,
+      "wordform": "sommes",
+      "count": 127717
+    },
+    {
+      "rank": 249,
+      "wordform": "appelle",
+      "count": 127367
+    },
+    {
+      "rank": 250,
+      "wordform": "quelques",
+      "count": 127034
+    },
+    {
+      "rank": 251,
+      "wordform": "faites",
+      "count": 125636
+    },
+    {
+      "rank": 252,
+      "wordform": "partir",
+      "count": 125282
+    },
+    {
+      "rank": 253,
+      "wordform": "vite",
+      "count": 125063
+    },
+    {
+      "rank": 254,
+      "wordform": "arrête",
+      "count": 124854
+    },
+    {
+      "rank": 255,
+      "wordform": "seule",
+      "count": 124521
+    },
+    {
+      "rank": 256,
+      "wordform": "serait",
+      "count": 123944
+    },
+    {
+      "rank": 257,
+      "wordform": "voiture",
+      "count": 123524
+    },
+    {
+      "rank": 258,
+      "wordform": "enfants",
+      "count": 123384
+    },
+    {
+      "rank": 259,
+      "wordform": "tuer",
+      "count": 121829
+    },
+    {
+      "rank": 260,
+      "wordform": "merde",
+      "count": 121318
+    },
+    {
+      "rank": 261,
+      "wordform": "hé",
+      "count": 121065
+    },
+    {
+      "rank": 262,
+      "wordform": "pendant",
+      "count": 121060
+    },
+    {
+      "rank": 263,
+      "wordform": "idée",
+      "count": 120671
+    },
+    {
+      "rank": 264,
+      "wordform": "chance",
+      "count": 120655
+    },
+    {
+      "rank": 265,
+      "wordform": "parle",
+      "count": 120341
+    },
+    {
+      "rank": 266,
+      "wordform": "aurait",
+      "count": 120181
+    },
+    {
+      "rank": 267,
+      "wordform": "part",
+      "count": 119964
+    },
+    {
+      "rank": 268,
+      "wordform": "elles",
+      "count": 118978
+    },
+    {
+      "rank": 269,
+      "wordform": "jours",
+      "count": 118455
+    },
+    {
+      "rank": 270,
+      "wordform": "grand",
+      "count": 117213
+    },
+    {
+      "rank": 271,
+      "wordform": "aujourd'hui",
+      "count": 117159
+    },
+    {
+      "rank": 272,
+      "wordform": "venir",
+      "count": 116762
+    },
+    {
+      "rank": 273,
+      "wordform": "ami",
+      "count": 116639
+    },
+    {
+      "rank": 274,
+      "wordform": "demain",
+      "count": 116541
+    },
+    {
+      "rank": 275,
+      "wordform": "hein",
+      "count": 116301
+    },
+    {
+      "rank": 276,
+      "wordform": "tard",
+      "count": 115148
+    },
+    {
+      "rank": 277,
+      "wordform": "puis",
+      "count": 115038
+    },
+    {
+      "rank": 278,
+      "wordform": "truc",
+      "count": 114959
+    },
+    {
+      "rank": 279,
+      "wordform": "passer",
+      "count": 114718
+    },
+    {
+      "rank": 280,
+      "wordform": "petite",
+      "count": 114295
+    },
+    {
+      "rank": 281,
+      "wordform": "tant",
+      "count": 113917
+    },
+    {
+      "rank": 282,
+      "wordform": "connais",
+      "count": 113815
+    },
+    {
+      "rank": 283,
+      "wordform": "combien",
+      "count": 113220
+    },
+    {
+      "rank": 284,
+      "wordform": "mec",
+      "count": 113219
+    },
+    {
+      "rank": 285,
+      "wordform": "sens",
+      "count": 112925
+    },
+    {
+      "rank": 286,
+      "wordform": "pouvez",
+      "count": 112615
+    },
+    {
+      "rank": 287,
+      "wordform": "porte",
+      "count": 110258
+    },
+    {
+      "rank": 288,
+      "wordform": "sortir",
+      "count": 109313
+    },
+    {
+      "rank": 289,
+      "wordform": "super",
+      "count": 108980
+    },
+    {
+      "rank": 290,
+      "wordform": "heure",
+      "count": 108452
+    },
+    {
+      "rank": 291,
+      "wordform": "contre",
+      "count": 108451
+    },
+    {
+      "rank": 292,
+      "wordform": "coup",
+      "count": 108065
+    },
+    {
+      "rank": 293,
+      "wordform": "comprends",
+      "count": 107885
+    },
+    {
+      "rank": 294,
+      "wordform": "entendu",
+      "count": 107777
+    },
+    {
+      "rank": 295,
+      "wordform": "vient",
+      "count": 107616
+    },
+    {
+      "rank": 296,
+      "wordform": "allons",
+      "count": 106551
+    },
+    {
+      "rank": 297,
+      "wordform": "ensemble",
+      "count": 106057
+    },
+    {
+      "rank": 298,
+      "wordform": "nouveau",
+      "count": 105566
+    },
+    {
+      "rank": 299,
+      "wordform": "amour",
+      "count": 104503
+    },
+    {
+      "rank": 300,
+      "wordform": "importe",
+      "count": 104429
+    },
+    {
+      "rank": 301,
+      "wordform": "sang",
+      "count": 103824
+    },
+    {
+      "rank": 302,
+      "wordform": "désolée",
+      "count": 102105
+    },
+    {
+      "rank": 303,
+      "wordform": "cas",
+      "count": 100615
+    },
+    {
+      "rank": 304,
+      "wordform": "sous",
+      "count": 100518
+    },
+    {
+      "rank": 305,
+      "wordform": "rester",
+      "count": 99983
+    },
+    {
+      "rank": 306,
+      "wordform": "amis",
+      "count": 99948
+    },
+    {
+      "rank": 307,
+      "wordform": "prends",
+      "count": 99491
+    },
+    {
+      "rank": 308,
+      "wordform": "fini",
+      "count": 98823
+    },
+    {
+      "rank": 309,
+      "wordform": "hommes",
+      "count": 98230
+    },
+    {
+      "rank": 310,
+      "wordform": "tué",
+      "count": 98218
+    },
+    {
+      "rank": 311,
+      "wordform": "question",
+      "count": 97869
+    },
+    {
+      "rank": 312,
+      "wordform": "partie",
+      "count": 97788
+    },
+    {
+      "rank": 313,
+      "wordform": "histoire",
+      "count": 97363
+    },
+    {
+      "rank": 314,
+      "wordform": "devrais",
+      "count": 97220
+    },
+    {
+      "rank": 315,
+      "wordform": "aide",
+      "count": 96574
+    },
+    {
+      "rank": 316,
+      "wordform": "dernière",
+      "count": 96425
+    },
+    {
+      "rank": 317,
+      "wordform": "demande",
+      "count": 95954
+    },
+    {
+      "rank": 318,
+      "wordform": "chercher",
+      "count": 95887
+    },
+    {
+      "rank": 319,
+      "wordform": "pensais",
+      "count": 95747
+    },
+    {
+      "rank": 320,
+      "wordform": "genre",
+      "count": 95698
+    },
+    {
+      "rank": 321,
+      "wordform": "seulement",
+      "count": 95569
+    },
+    {
+      "rank": 322,
+      "wordform": "police",
+      "count": 95229
+    },
+    {
+      "rank": 323,
+      "wordform": "car",
+      "count": 94921
+    },
+    {
+      "rank": 324,
+      "wordform": "mois",
+      "count": 94016
+    },
+    {
+      "rank": 325,
+      "wordform": "frère",
+      "count": 94005
+    },
+    {
+      "rank": 326,
+      "wordform": "laisser",
+      "count": 93545
+    },
+    {
+      "rank": 327,
+      "wordform": "aucun",
+      "count": 93134
+    },
+    {
+      "rank": 328,
+      "wordform": "mettre",
+      "count": 92980
+    },
+    {
+      "rank": 329,
+      "wordform": "eux",
+      "count": 92010
+    },
+    {
+      "rank": 330,
+      "wordform": "laisse",
+      "count": 91272
+    },
+    {
+      "rank": 331,
+      "wordform": "chaque",
+      "count": 91035
+    },
+    {
+      "rank": 332,
+      "wordform": "ville",
+      "count": 90067
+    },
+    {
+      "rank": 333,
+      "wordform": "arrivé",
+      "count": 89653
+    },
+    {
+      "rank": 334,
+      "wordform": "devrait",
+      "count": 89639
+    },
+    {
+      "rank": 335,
+      "wordform": "parlé",
+      "count": 89232
+    },
+    {
+      "rank": 336,
+      "wordform": "avez-vous",
+      "count": 88861
+    },
+    {
+      "rank": 337,
+      "wordform": "vont",
+      "count": 88659
+    },
+    {
+      "rank": 338,
+      "wordform": "longtemps",
+      "count": 88619
+    },
+    {
+      "rank": 339,
+      "wordform": "aucune",
+      "count": 87577
+    },
+    {
+      "rank": 340,
+      "wordform": "heures",
+      "count": 87343
+    },
+    {
+      "rank": 341,
+      "wordform": "bébé",
+      "count": 86634
+    },
+    {
+      "rank": 342,
+      "wordform": "place",
+      "count": 86562
+    },
+    {
+      "rank": 343,
+      "wordform": "revoir",
+      "count": 86062
+    },
+    {
+      "rank": 344,
+      "wordform": "putain",
+      "count": 85798
+    },
+    {
+      "rank": 345,
+      "wordform": "compris",
+      "count": 85603
+    },
+    {
+      "rank": 346,
+      "wordform": "ni",
+      "count": 84992
+    },
+    {
+      "rank": 347,
+      "wordform": "savais",
+      "count": 84626
+    },
+    {
+      "rank": 348,
+      "wordform": "leurs",
+      "count": 84050
+    },
+    {
+      "rank": 349,
+      "wordform": "étaient",
+      "count": 83848
+    },
+    {
+      "rank": 350,
+      "wordform": "attention",
+      "count": 83667
+    },
+    {
+      "rank": 351,
+      "wordform": "donner",
+      "count": 83428
+    },
+    {
+      "rank": 352,
+      "wordform": "affaire",
+      "count": 83076
+    },
+    {
+      "rank": 353,
+      "wordform": "endroit",
+      "count": 82941
+    },
+    {
+      "rank": 354,
+      "wordform": "pourrais",
+      "count": 82579
+    },
+    {
+      "rank": 355,
+      "wordform": "corps",
+      "count": 82565
+    },
+    {
+      "rank": 356,
+      "wordform": "façon",
+      "count": 82429
+    },
+    {
+      "rank": 357,
+      "wordform": "donné",
+      "count": 82427
+    },
+    {
+      "rank": 358,
+      "wordform": "est-il",
+      "count": 82359
+    },
+    {
+      "rank": 359,
+      "wordform": "voici",
+      "count": 82156
+    },
+    {
+      "rank": 360,
+      "wordform": "train",
+      "count": 82087
+    },
+    {
+      "rank": 361,
+      "wordform": "dont",
+      "count": 81842
+    },
+    {
+      "rank": 362,
+      "wordform": "écoute",
+      "count": 81813
+    },
+    {
+      "rank": 363,
+      "wordform": "yeux",
+      "count": 81633
+    },
+    {
+      "rank": 364,
+      "wordform": "trouve",
+      "count": 81473
+    },
+    {
+      "rank": 365,
+      "wordform": "pouvoir",
+      "count": 81369
+    },
+    {
+      "rank": 366,
+      "wordform": "type",
+      "count": 81069
+    },
+    {
+      "rank": 367,
+      "wordform": "perdu",
+      "count": 80940
+    },
+    {
+      "rank": 368,
+      "wordform": "premier",
+      "count": 80900
+    },
+    {
+      "rank": 369,
+      "wordform": "première",
+      "count": 80647
+    },
+    {
+      "rank": 370,
+      "wordform": "côté",
+      "count": 80162
+    },
+    {
+      "rank": 371,
+      "wordform": "point",
+      "count": 80138
+    },
+    {
+      "rank": 372,
+      "wordform": "tellement",
+      "count": 80089
+    },
+    {
+      "rank": 373,
+      "wordform": "main",
+      "count": 79961
+    },
+    {
+      "rank": 374,
+      "wordform": "tiens",
+      "count": 79293
+    },
+    {
+      "rank": 375,
+      "wordform": "sois",
+      "count": 79031
+    },
+    {
+      "rank": 376,
+      "wordform": "enfant",
+      "count": 78904
+    },
+    {
+      "rank": 377,
+      "wordform": "vieux",
+      "count": 78652
+    },
+    {
+      "rank": 378,
+      "wordform": "matin",
+      "count": 78600
+    },
+    {
+      "rank": 379,
+      "wordform": "venu",
+      "count": 77238
+    },
+    {
+      "rank": 380,
+      "wordform": "pardon",
+      "count": 77144
+    },
+    {
+      "rank": 381,
+      "wordform": "là-bas",
+      "count": 76653
+    },
+    {
+      "rank": 382,
+      "wordform": "suite",
+      "count": 76545
+    },
+    {
+      "rank": 383,
+      "wordform": "vers",
+      "count": 76542
+    },
+    {
+      "rank": 384,
+      "wordform": "minutes",
+      "count": 76229
+    },
+    {
+      "rank": 385,
+      "wordform": "demandé",
+      "count": 76129
+    },
+    {
+      "rank": 386,
+      "wordform": "venez",
+      "count": 76029
+    },
+    {
+      "rank": 387,
+      "wordform": "devant",
+      "count": 75940
+    },
+    {
+      "rank": 388,
+      "wordform": "dr",
+      "count": 75475
+    },
+    {
+      "rank": 389,
+      "wordform": "enfin",
+      "count": 75391
+    },
+    {
+      "rank": 390,
+      "wordform": "arrêter",
+      "count": 74860
+    },
+    {
+      "rank": 391,
+      "wordform": "cause",
+      "count": 74747
+    },
+    {
+      "rank": 392,
+      "wordform": "nouvelle",
+      "count": 74677
+    },
+    {
+      "rank": 393,
+      "wordform": "attendez",
+      "count": 74608
+    },
+    {
+      "rank": 394,
+      "wordform": "chambre",
+      "count": 74591
+    },
+    {
+      "rank": 395,
+      "wordform": "droit",
+      "count": 74535
+    },
+    {
+      "rank": 396,
+      "wordform": "parti",
+      "count": 74523
+    },
+    {
+      "rank": 397,
+      "wordform": "mis",
+      "count": 74511
+    },
+    {
+      "rank": 398,
+      "wordform": "eau",
+      "count": 74267
+    },
+    {
+      "rank": 399,
+      "wordform": "compte",
+      "count": 74243
+    },
+    {
+      "rank": 400,
+      "wordform": "dirait",
+      "count": 74046
+    },
+    {
+      "rank": 401,
+      "wordform": "terre",
+      "count": 74029
+    },
+    {
+      "rank": 402,
+      "wordform": "belle",
+      "count": 74001
+    },
+    {
+      "rank": 403,
+      "wordform": "espère",
+      "count": 73948
+    },
+    {
+      "rank": 404,
+      "wordform": "aimerais",
+      "count": 73931
+    },
+    {
+      "rank": 405,
+      "wordform": "loin",
+      "count": 73779
+    },
+    {
+      "rank": 406,
+      "wordform": "as-tu",
+      "count": 73213
+    },
+    {
+      "rank": 407,
+      "wordform": "mari",
+      "count": 72921
+    },
+    {
+      "rank": 408,
+      "wordform": "donne",
+      "count": 72911
+    },
+    {
+      "rank": 409,
+      "wordform": "fin",
+      "count": 72794
+    },
+    {
+      "rank": 410,
+      "wordform": "croire",
+      "count": 72465
+    },
+    {
+      "rank": 411,
+      "wordform": "mme",
+      "count": 72376
+    },
+    {
+      "rank": 412,
+      "wordform": "aura",
+      "count": 72059
+    },
+    {
+      "rank": 413,
+      "wordform": "gros",
+      "count": 71871
+    },
+    {
+      "rank": 414,
+      "wordform": "boulot",
+      "count": 71509
+    },
+    {
+      "rank": 415,
+      "wordform": "plutôt",
+      "count": 71199
+    },
+    {
+      "rank": 416,
+      "wordform": "chérie",
+      "count": 71179
+    },
+    {
+      "rank": 417,
+      "wordform": "prêt",
+      "count": 70737
+    },
+    {
+      "rank": 418,
+      "wordform": "filles",
+      "count": 70420
+    },
+    {
+      "rank": 419,
+      "wordform": "bureau",
+      "count": 70339
+    },
+    {
+      "rank": 420,
+      "wordform": "mourir",
+      "count": 70130
+    },
+    {
+      "rank": 421,
+      "wordform": "hier",
+      "count": 69937
+    },
+    {
+      "rank": 422,
+      "wordform": "possible",
+      "count": 69891
+    },
+    {
+      "rank": 423,
+      "wordform": "jouer",
+      "count": 69516
+    },
+    {
+      "rank": 424,
+      "wordform": "demander",
+      "count": 69293
+    },
+    {
+      "rank": 425,
+      "wordform": "celui",
+      "count": 69179
+    },
+    {
+      "rank": 426,
+      "wordform": "voulait",
+      "count": 68950
+    },
+    {
+      "rank": 427,
+      "wordform": "beau",
+      "count": 67782
+    },
+    {
+      "rank": 428,
+      "wordform": "jeune",
+      "count": 67609
+    },
+    {
+      "rank": 429,
+      "wordform": "euh",
+      "count": 67392
+    },
+    {
+      "rank": 430,
+      "wordform": "dehors",
+      "count": 67348
+    },
+    {
+      "rank": 431,
+      "wordform": "docteur",
+      "count": 67286
+    },
+    {
+      "rank": 432,
+      "wordform": "a-t-il",
+      "count": 67118
+    },
+    {
+      "rank": 433,
+      "wordform": "confiance",
+      "count": 67045
+    },
+    {
+      "rank": 434,
+      "wordform": "appeler",
+      "count": 67001
+    },
+    {
+      "rank": 435,
+      "wordform": "années",
+      "count": 66836
+    },
+    {
+      "rank": 436,
+      "wordform": "vérité",
+      "count": 66327
+    },
+    {
+      "rank": 437,
+      "wordform": "école",
+      "count": 66151
+    },
+    {
+      "rank": 438,
+      "wordform": "chef",
+      "count": 66020
+    },
+    {
+      "rank": 439,
+      "wordform": "femmes",
+      "count": 66013
+    },
+    {
+      "rank": 440,
+      "wordform": "propos",
+      "count": 65929
+    },
+    {
+      "rank": 441,
+      "wordform": "semaine",
+      "count": 65429
+    },
+    {
+      "rank": 442,
+      "wordform": "vivre",
+      "count": 64664
+    },
+    {
+      "rank": 443,
+      "wordform": "regardez",
+      "count": 64586
+    },
+    {
+      "rank": 444,
+      "wordform": "feu",
+      "count": 64459
+    },
+    {
+      "rank": 445,
+      "wordform": "journée",
+      "count": 63963
+    },
+    {
+      "rank": 446,
+      "wordform": "madame",
+      "count": 63463
+    },
+    {
+      "rank": 447,
+      "wordform": "hey",
+      "count": 63364
+    },
+    {
+      "rank": 448,
+      "wordform": "téléphone",
+      "count": 62803
+    },
+    {
+      "rank": 449,
+      "wordform": "près",
+      "count": 62659
+    },
+    {
+      "rank": 450,
+      "wordform": "affaires",
+      "count": 62509
+    },
+    {
+      "rank": 451,
+      "wordform": "meilleur",
+      "count": 62322
+    },
+    {
+      "rank": 452,
+      "wordform": "devez",
+      "count": 62051
+    },
+    {
+      "rank": 453,
+      "wordform": "dessus",
+      "count": 62027
+    },
+    {
+      "rank": 454,
+      "wordform": "mains",
+      "count": 61954
+    },
+    {
+      "rank": 455,
+      "wordform": "penses",
+      "count": 61741
+    },
+    {
+      "rank": 456,
+      "wordform": "prie",
+      "count": 61306
+    },
+    {
+      "rank": 457,
+      "wordform": "équipe",
+      "count": 61172
+    },
+    {
+      "rank": 458,
+      "wordform": "vas-y",
+      "count": 61165
+    },
+    {
+      "rank": 459,
+      "wordform": "grande",
+      "count": 61118
+    },
+    {
+      "rank": 460,
+      "wordform": "manger",
+      "count": 60951
+    },
+    {
+      "rank": 461,
+      "wordform": "arriver",
+      "count": 60824
+    },
+    {
+      "rank": 462,
+      "wordform": "dur",
+      "count": 60815
+    },
+    {
+      "rank": 463,
+      "wordform": "guerre",
+      "count": 60533
+    },
+    {
+      "rank": 464,
+      "wordform": "ait",
+      "count": 60333
+    },
+    {
+      "rank": 465,
+      "wordform": "appelé",
+      "count": 60257
+    },
+    {
+      "rank": 466,
+      "wordform": "marche",
+      "count": 60060
+    },
+    {
+      "rank": 467,
+      "wordform": "sécurité",
+      "count": 59750
+    },
+    {
+      "rank": 468,
+      "wordform": "garçon",
+      "count": 59725
+    },
+    {
+      "rank": 469,
+      "wordform": "essaie",
+      "count": 59674
+    },
+    {
+      "rank": 470,
+      "wordform": "important",
+      "count": 59641
+    },
+    {
+      "rank": 471,
+      "wordform": "dites",
+      "count": 59498
+    },
+    {
+      "rank": 472,
+      "wordform": "exactement",
+      "count": 59442
+    },
+    {
+      "rank": 473,
+      "wordform": "font",
+      "count": 59434
+    },
+    {
+      "rank": 474,
+      "wordform": "fort",
+      "count": 59357
+    },
+    {
+      "rank": 475,
+      "wordform": "presque",
+      "count": 59183
+    },
+    {
+      "rank": 476,
+      "wordform": "plein",
+      "count": 59129
+    },
+    {
+      "rank": 477,
+      "wordform": "derrière",
+      "count": 59059
+    },
+    {
+      "rank": 478,
+      "wordform": "ben",
+      "count": 59042
+    },
+    {
+      "rank": 479,
+      "wordform": "mariage",
+      "count": 58910
+    },
+    {
+      "rank": 480,
+      "wordform": "parents",
+      "count": 58708
+    },
+    {
+      "rank": 481,
+      "wordform": "capitaine",
+      "count": 58413
+    },
+    {
+      "rank": 482,
+      "wordform": "dernier",
+      "count": 58399
+    },
+    {
+      "rank": 483,
+      "wordform": "fou",
+      "count": 58314
+    },
+    {
+      "rank": 484,
+      "wordform": "ceux",
+      "count": 58210
+    },
+    {
+      "rank": 485,
+      "wordform": "tomber",
+      "count": 57627
+    },
+    {
+      "rank": 486,
+      "wordform": "attendre",
+      "count": 57610
+    },
+    {
+      "rank": 487,
+      "wordform": "vue",
+      "count": 57392
+    },
+    {
+      "rank": 488,
+      "wordform": "pensé",
+      "count": 57366
+    },
+    {
+      "rank": 489,
+      "wordform": "souviens",
+      "count": 57155
+    },
+    {
+      "rank": 490,
+      "wordform": "envie",
+      "count": 56862
+    },
+    {
+      "rank": 491,
+      "wordform": "fête",
+      "count": 56661
+    },
+    {
+      "rank": 492,
+      "wordform": "jeu",
+      "count": 56566
+    },
+    {
+      "rank": 493,
+      "wordform": "génial",
+      "count": 56189
+    },
+    {
+      "rank": 494,
+      "wordform": "pays",
+      "count": 55567
+    },
+    {
+      "rank": 495,
+      "wordform": "garde",
+      "count": 55293
+    },
+    {
+      "rank": 496,
+      "wordform": "cours",
+      "count": 54886
+    },
+    {
+      "rank": 497,
+      "wordform": "bientôt",
+      "count": 54494
+    },
+    {
+      "rank": 498,
+      "wordform": "ii",
+      "count": 54338
+    },
+    {
+      "rank": 499,
+      "wordform": "numéro",
+      "count": 54135
+    },
+    {
+      "rank": 500,
+      "wordform": "personnes",
+      "count": 54104
+    }
+  ]
+}

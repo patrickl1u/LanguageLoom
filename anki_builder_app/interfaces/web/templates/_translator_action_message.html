@@ -1,0 +1,6 @@
+<article class="translator-turn translator-action-turn" data-translator-turn>
+  <div class="chat-message chat-message-reply chat-message-action chat-message-{{ message_kind|default('info') }}" {% if message_kind == "error" %}role="alert"{% endif %}>
+    <div class="chat-label">{{ label|default("Anki") }}</div>
+    <pre class="chat-text">{{ message }}</pre>
+  </div>
+</article>

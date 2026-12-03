@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Sync Queue · Anki Builder{% endblock %}
+{% block content %}
+<section class="panel stack">
+  <h1>Sync Queue</h1>
+  <p>These are historical job results, not the current connection status. Check the user's account status before retrying or recovering a collection. A full-sync conflict needs recovery; running the queue again cannot resolve it.</p>
+  <form method="post" action="/admin/sync-queue/run">
+    {% include "_csrf_input.html" %}
+    <button type="submit">Run Queue Now</button>
+  </form>
+  <div class="table-scroll" role="region" aria-label="Sync jobs" tabindex="0">
+  <table>
+    <thead>
+      <tr>
+        <th>Status</th>
+        <th>Job</th>
+        <th>Discord User</th>
+        <th>Targets</th>
+        <th>Attempts</th>
+        <th>Error</th>
+        <th>Updated</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for job in jobs %}
+      <tr>
+        <td>{{ job.status }}</td>
+        <td>{{ job.id }}</td>
+        <td>{{ job.discord_user_id }}</td>
+        <td>{{ job.profile_count }}</td>
+        <td>{{ job.attempts }}/{{ job.max_attempts }}</td>
+        <td>{{ job.error_text }}</td>
+        <td>{{ job.updated_at }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</section>
+{% endblock %}

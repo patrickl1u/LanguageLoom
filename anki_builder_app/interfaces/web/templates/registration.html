@@ -1,0 +1,145 @@
+{% extends "base.html" %}
+{% block title %}Anki Setup · Anki Builder{% endblock %}
+{% block head %}
+{% if active_session %}<script type="module" src="/static/anki_registration_vnc.js"></script>{% endif %}
+{% if registration_admission and registration_admission.state in ["waiting", "turn_ready"] %}<script type="module" src="/static/registration_queue.js"></script>{% endif %}
+{% endblock %}
+{% block content %}
+<div class="grid">
+  <section class="panel stack" data-registration-status-root data-registration-status-url="/admin/anki-registration/status" data-registration-status-state="{{ registration_admission.state if registration_admission else '' }}" data-registration-status-poll-seconds="{{ registration_status_poll_seconds }}">
+    <h1>Anki Setup</h1>
+    {% if registration_account and registration_account.registration_status == "syncing" %}
+    <p role="status">Preparing your Anki account. Card operations are unavailable until collection setup succeeds.</p>
+    {% if registration_account.last_sync_error %}
+    <p class="error">{{ registration_account.last_sync_error }}</p>
+    {% endif %}
+    {% endif %}
+    {% if retained_profile_count %}
+    <p class="muted">Previous account data is kept separately to protect any unsynced changes. It is not merged or uploaded into this account.</p>
+    {% endif %}
+    {% if not registration_enabled %}
+    <p>No registration instances are configured.</p>
+    {% elif active_session %}
+    <p>
+      Active registration session on {{ active_instance.id }}.
+      Log into AnkiWeb in the VNC panel, then connect the account for user {{ registration_user_id }}.
+      Once connected with this version, reconnecting the same login keeps its collection. A different login gets a separate collection and media download.
+      Profiles connected with older bot versions also get a separate copy on their first reconnect because their account binding was not verified. Previous local data stays untouched.
+    </p>
+    <div id="registration-vnc-screen" class="vnc-screen" data-vnc-ws="{{ vnc_ws_path }}" data-vnc-timeout-seconds="{{ vnc_session_timeout_seconds }}">
+      <span data-vnc-status>Connecting...</span>
+    </div>
+    <form class="stack" method="post" action="/admin/anki-registration/finish">
+      {% include "_csrf_input.html" %}
+      <label>Target name <input name="display_name" value="{{ web_registration_form_display_name }}"></label>
+      <label>Language
+        <select name="language_pack_id">
+          {% for key, defaults in language_defaults.items() %}
+          <option value="{{ key }}"{% if key == web_profile_form_language_pack_id %} selected{% endif %}>{{ defaults.display_name }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Write deck <input name="deck_name" value="{{ web_profile_form_defaults.deck_name }}"></label>
+      <label>Lookup deck <input name="lookup_deck_name" placeholder="Blank uses write deck"></label>
+      <label>Note type <input name="model_name" value="{{ web_profile_form_defaults.model_name }}"></label>
+      <label>Target ID <input name="profile_id" placeholder="Optional"></label>
+      <div class="actions">
+        <button type="submit">Connect Anki Account</button>
+      </div>
+    </form>
+    <form method="post" action="/admin/anki-registration/reset">
+      {% include "_csrf_input.html" %}
+      <button type="submit" class="secondary">Reset Registration Instance</button>
+    </form>
+    <form method="post" action="/admin/anki-registration/cancel">
+      {% include "_csrf_input.html" %}
+      <button type="submit" class="danger">Cancel Registration</button>
+    </form>
+    {% elif registration_admission and registration_admission.state == "turn_ready" %}
+    <p role="status">A registration desktop is ready. Accept within {{ registration_admission.seconds_remaining }} seconds; the five-minute timer starts on acceptance.</p>
+    <form method="post" action="/admin/anki-registration/accept">
+      {% include "_csrf_input.html" %}
+      <button type="submit">Accept Turn and Start VNC</button>
+    </form>
+    <form method="post" action="/admin/anki-registration/cancel">
+      {% include "_csrf_input.html" %}
+      <button type="submit" class="secondary">Leave Queue</button>
+    </form>
+    {% elif registration_admission and registration_admission.state == "waiting" %}
+    <p role="status">Waiting for a registration desktop. Queue position: {{ registration_admission.position }}.</p>
+    <form method="post" action="/admin/anki-registration/cancel">
+      {% include "_csrf_input.html" %}
+      <button type="submit" class="secondary">Leave Queue</button>
+    </form>
+    {% else %}
+    <p>Start a temporary VNC session to configure a dedicated AnkiConnect endpoint.</p>
+    <form method="post" action="/admin/anki-registration/start">
+      {% include "_csrf_input.html" %}
+      <button type="submit">Start VNC Registration</button>
+    </form>
+    {% endif %}
+  </section>
+  <section class="panel">
+    <h2>Registration Instances</h2>
+    <div class="table-scroll" role="region" aria-label="Registration instances" tabindex="0">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>AnkiConnect</th>
+          <th>VNC</th>
+          <th>State</th>
+          <th>Cleanup</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for instance in instances %}
+        <tr>
+          <td>{{ instance.id }}</td>
+          <td>{{ instance.anki_connect_url }}</td>
+          <td>{{ instance.vnc_host }}:{{ instance.vnc_port }}</td>
+          <td>{{ instance.lifecycle_status }}</td>
+          <td>
+            {% if instance.lifecycle_status in ["cleanup_required", "cleaning"] %}
+            {% if instance.cleanup_error %}<span class="error">{{ instance.cleanup_error }}</span>{% endif %}
+            <form method="post" action="/admin/anki-registration/instances/{{ instance.id }}/recover">
+              {% include "_csrf_input.html" %}
+              <button type="submit" class="secondary">Retry cleanup</button>
+            </form>
+            {% elif instance.lifecycle_status == "available" %}
+            Ready
+            {% else %}
+            In use
+            {% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    </div>
+    <h2>Active Sessions</h2>
+    <div class="table-scroll" role="region" aria-label="Active registration sessions" tabindex="0">
+    <table>
+      <thead>
+        <tr>
+          <th>Session</th>
+          <th>User</th>
+          <th>Instance</th>
+          <th>Started</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for session in active_sessions %}
+        <tr>
+          <td>{{ session.id[:8] }}</td>
+          <td>{{ session.user_id }}</td>
+          <td>{{ session.instance_id }}</td>
+          <td>{{ session.started_at }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    </div>
+  </section>
+</div>
+{% endblock %}

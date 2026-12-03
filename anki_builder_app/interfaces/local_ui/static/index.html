@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- activity-launch -->
+  <title>Anki Builder - Study workspace</title>
+  <link rel="stylesheet" href="/theme.css">
+  <link rel="stylesheet" href="/static/local.css">
+  <script src="/static/app.js" type="module"></script>
+</head>
+<body>
+  <div id="activity-safe-viewport" aria-hidden="true"></div>
+  <aside id="activity-placeholder" aria-label="Minimized study workspace" hidden>
+    <p class="tile-brand">Anki Builder</p>
+    <p id="tile-context">All decks</p>
+    <dl class="tile-stats">
+      <div><dt>Due</dt><dd id="tile-due">--</dd></div>
+      <div><dt>Cards</dt><dd id="tile-cards">--</dd></div>
+      <div><dt>Today</dt><dd id="tile-today" title="Review answers today (UTC)">--</dd></div>
+    </dl>
+  </aside>
+  <header class="topbar">
+    <a class="brand" href="">Anki Builder <span class="local-badge">Local rehearsal</span></a>
+    <nav class="workspace-nav" aria-label="Workspace">
+      <button type="button" data-view="study" aria-pressed="true">Study</button>
+      <button type="button" data-view="lab" aria-pressed="false">Language lab</button>
+      <button type="button" data-view="browse" aria-pressed="false">Browse</button>
+      <button type="button" data-view="progress" aria-pressed="false">Progress</button>
+      <button type="button" data-view="settings" aria-pressed="false">Settings</button>
+    </nav>
+    <div class="header-actions"><button id="add-note" type="button">Add note</button><button id="undo" type="button" disabled>Undo</button></div>
+  </header>
+  <p id="host-status" class="scope-note" role="status">Opening Anki Builder…</p>
+  <main class="local-layout">
+    <aside class="deck-panel" aria-label="Decks">
+      <details id="deck-drawer" open><summary class="deck-drawer-summary"><span>Decks</span><strong id="deck-current">All decks</strong></summary><div class="deck-drawer-content">
+      <p class="eyebrow">YOUR COLLECTION</p>
+      <h1>A little, every day.</h1>
+      <p id="activity-deck-label" class="eyebrow" hidden>Activity decks</p>
+      <button id="all-decks" class="deck-choice" type="button">All decks</button>
+      <div id="decks" class="deck-list" aria-label="Choose a deck"></div>
+      <section id="connected-deck-picker" aria-labelledby="connected-label" hidden>
+        <p id="connected-label" class="eyebrow">Linked Anki decks</p>
+        <div id="connected-decks" class="deck-list"></div>
+        <p id="connected-status" class="muted" role="status"></p>
+        <button id="connected-refresh" type="button" class="secondary">Refresh linked decks</button>
+      </section>
+      <details class="deck-creation"><summary>New deck</summary><form id="create-deck">
+        <label for="deck-name">New deck</label>
+        <input id="deck-name" name="name" maxlength="100" required placeholder="Deck name">
+        <button type="submit">Create deck</button>
+      </form></details>
+      <div class="demo-callout"><strong>Explore a fuller collection</strong><p>Add 18 text cards and synthetic reviews in separate demo decks.</p><button id="demo" type="button" class="secondary">Add demo decks</button></div>
+      <p class="scope-note">Saved on this device. No AnkiWeb connection, corpora or model downloads.</p>
+      </div></details>
+    </aside>
+    <section class="workspace" aria-labelledby="deck-title">
+      <div class="study-heading"><div><p id="section-label" class="eyebrow">CARD REVIEW</p><h2 id="deck-title">Your study workspace</h2></div><p id="counts" class="muted"></p><button id="deck-options" type="button" class="secondary">Deck options</button></div>
+      <p id="status" role="status" aria-live="polite">Opening your collection...</p>
+      <section id="lab-view" aria-label="Language lab" hidden>
+        <section class="pathway-map" aria-label="Guided language paths">
+          <div class="pathway-intro"><div><p class="eyebrow">THE LANGUAGE ATLAS</p><h3>A shared path. <br>Many languages.</h3><span class="path-draft-label">Starter draft / 10 chapters / 30 lessons</span></div><p>Start with hello. Follow each language down through the same milestones.</p><span class="pathway-badge">Starter draft</span></div>
+          <div class="pathway-toolbar"><div><p class="eyebrow">YOUR PATHS</p><div id="path-languages" class="pathway-toggles" role="group" aria-label="Visible language paths"></div></div><label class="path-scope-toggle"><input id="path-cumulative" type="checkbox" checked><span>Include earlier lessons</span></label><button id="path-continue" type="button">Begin with greetings</button></div>
+          <div class="pathway-key"><span><i class="path-key-dot"></i> New</span><span><i class="path-key-dot ready"></i> Ready</span><span><i class="path-key-dot practiced"></i> Practiced</span><small>Practice counts from Anki, not a proficiency score.</small></div>
+          <div id="path-scroll" class="pathway-scroll" tabindex="0" role="region" aria-label="Aligned learning map"><table id="path-graph" class="pathway-graph" aria-label="Language progression by shared lesson depth"></table></div>
+          <p class="pathway-footnote">Starter draft / 10 chapters / 30 lessons. Translations and readings are not independently reviewed.</p><details class="path-provenance"><summary>Coverage &amp; sources</summary><p id="path-coverage"></p><p>Exact wordform coverage, not mastery. This starter does not yet cover most of the top 500.</p><ul id="path-sources"></ul></details>
+        </section>
+        <details id="lab-vocabulary" class="lab-vocabulary"><summary>Vocabulary sets &amp; card previews</summary>
+        <details id="lab-create-panel" class="lab-create"><summary>Create a vocabulary set</summary>
+          <form id="lab-create-form"><div class="form-row"><label>Set name<input id="lab-name" maxlength="64" required value="Everyday essentials"></label><label>Sample vocabulary<select id="lab-sample"></select></label></div>
+            <fieldset class="lab-language-fields"><legend>Languages to include</legend><div id="lab-language-options"></div></fieldset>
+            <p class="muted">Shared notes and a practice deck for each selected language.</p><button type="submit">Create language set</button>
+          </form>
+        </details>
+        <p id="lab-read-only" class="scope-note" hidden>Preview mode. Choose a set and language to explore its cards.</p>
+        <div id="lab-empty" class="empty-state" hidden><p class="empty-mark">Start with a small vocabulary.</p><p>Create an Everyday or Travel set. In Discord, an operator must seed the separate demo collection before launch.</p></div>
+        <div id="lab-content" hidden>
+          <div class="lab-set-heading"><label>Vocabulary set<select id="lab-set" aria-label="Vocabulary set"></select></label><p id="lab-set-summary" class="muted"></p></div>
+          <p class="eyebrow">01 / CHOOSE YOUR COMPREHENSION LANGUAGE</p><div id="lab-directions" class="lab-directions" role="group" aria-label="Comprehension language"></div>
+          <div class="lab-route"><div><strong id="lab-route"></strong></div><button id="lab-upgrade" type="button" hidden>Update card layout</button><button id="lab-add-french" type="button" class="secondary">Add French</button></div>
+          <div class="lab-preview-grid"><section class="lab-preview" aria-label="Multilingual card preview"><div class="preview-heading"><label>Preview meaning<select id="lab-entry" aria-label="Preview meaning"></select></label><button id="lab-flip" class="secondary" type="button">Show back</button></div><iframe id="lab-card" title="Multilingual Anki card preview" sandbox="" referrerpolicy="no-referrer"></iframe><p id="lab-preview-note" class="scope-note">Preview</p></section>
+            <aside class="lab-explainer"><p class="eyebrow">02 / USE THIS PRACTICE DECK</p><h4 id="lab-deck-name"></h4><p id="lab-deck-stats" class="muted"></p><div class="lab-actions"><button id="lab-study" type="button">Study this language</button><button id="lab-browse" type="button" class="secondary">Browse shared notes</button><button id="lab-progress" type="button" class="secondary">View deck progress</button></div></aside></div>
+        </div>
+        </details>
+      </section>
+      <section id="study-view" aria-label="Study">
+        <div id="study-empty" class="empty-state"><p class="empty-mark">One card at a time.</p><p>Choose a deck to study, browse your cards, or explore your progress.</p><button id="explore-progress" class="secondary" type="button">View learning progress</button></div>
+        <div id="review-lesson-scope" hidden><span class="muted"></span><button id="return-to-lesson" class="secondary" type="button">Back to lesson</button></div>
+        <div id="review-recovery" class="dialog-actions" hidden>
+          <button id="refresh-review" type="button">Refresh review</button>
+        </div>
+        <div id="review" hidden>
+          <div id="study-card-stage"><iframe id="card" title="Current Anki card" sandbox="" referrerpolicy="no-referrer"></iframe></div>
+          <div class="review-actions"><button id="reveal" type="button" aria-keyshortcuts="Space">Show answer</button><div id="ratings" class="rating-row" hidden></div></div>
+        </div>
+      </section>
+      <section id="browse-view" aria-label="Card browser" hidden>
+        <div id="activity-browser">
+        <p class="scope-note browse-guide">Decks group cards; lessons follow the learning path. A language deck can span several lessons. Guided lesson temporarily gathers cards for practice and keeps their existing progress.</p>
+        <p id="browse-context" class="browse-context"></p>
+        <button id="browse-return-to-lesson" class="secondary" type="button" hidden>Back to lesson</button>
+        <form id="search-form" class="search-toolbar">
+          <label class="search-field">Search cards<input id="search" placeholder="Text or Anki search, e.g. tag:travel is:review" maxlength="5000"></label>
+          <label>Lesson<select id="browse-lesson"><option value="">All lessons and other cards</option></select></label>
+          <label>State<select id="state"><option value="all">All states</option><option value="new">New</option><option value="learning">Learning</option><option value="review">Review</option><option value="due">Due</option><option value="suspended">Suspended</option><option value="buried">Buried</option></select></label>
+          <label>Sort<select id="sort"><option value="front">Content</option><option value="deck">Deck</option><option value="state">State</option><option value="reviews">Most reviews</option><option value="lapses">Most lapses</option></select></label>
+          <button type="submit">Search</button>
+        </form>
+        <div class="selection-toolbar"><span id="selection-count">0 selected</span><button id="move" class="secondary" type="button">Move cards</button><button id="suspend" class="secondary" type="button">Suspend</button><button id="resume" class="secondary" type="button">Resume</button><button id="delete" class="danger" type="button">Delete notes...</button></div>
+        <div class="table-scroll"><table class="card-table"><thead><tr><th><input id="select-page" type="checkbox" aria-label="Select this page"></th><th>Card</th><th>Deck</th><th>State / Due</th><th>Reviews</th></tr></thead><tbody id="card-rows"></tbody></table></div>
+        <div class="pagination"><button id="previous" class="secondary" type="button">Previous page</button><span id="page-label"></span><button id="next-page" class="secondary" type="button">Next page</button></div>
+        <div id="inspector" class="inspector" hidden>
+          <div class="inspector-heading"><h3 id="inspector-title">Selected card</h3><span id="card-meta" class="muted"></span></div>
+          <div class="inspector-grid">
+            <details id="note-editor" open><summary>Edit note</summary><form id="edit-note"><p id="sibling-warning" class="muted"></p><div id="note-fields" class="note-fields"></div><label>Tags (separate with spaces)<input id="note-tags"></label><p class="scope-note">Fields support Anki HTML. Save updates the note and its cards without resetting their review history.</p><button id="save-note" type="submit">Save changes</button><span id="edit-state" class="muted">Saved</span></form></details>
+            <section class="preview-panel" aria-label="Card preview"><div class="preview-heading"><h4>Preview</h4><button id="draft-preview" class="secondary" type="button">Preview changes</button><button id="flip-preview" class="secondary" type="button">Show back</button></div>
+              <div id="preview-navigation" class="pagination" hidden>
+                <button id="preview-previous" class="secondary" type="button">Previous card</button>
+                <span id="preview-position" aria-live="polite"></span>
+                <button id="preview-next" class="secondary" type="button">Next card</button>
+              </div>
+              <iframe id="preview-card" title="Card browser preview" sandbox="" referrerpolicy="no-referrer"></iframe><p id="preview-caption" class="muted">Saved card preview. This does not record a review.</p></section>
+          </div>
+        </div>
+        </div>
+        <section id="connected-browser" aria-label="Linked Anki cards" hidden>
+          <div class="linked-browser-bar">
+            <p class="muted">Read-only preview from your synced Anki collection.</p>
+            <nav id="connected-pagination" class="linked-pagination" aria-label="Linked deck pages" hidden>
+              <button id="connected-previous" type="button" class="secondary" aria-label="Previous page">Previous</button>
+              <span id="connected-page" class="muted" role="status"></span>
+              <button id="connected-next" type="button" class="secondary" aria-label="Next page">Next</button>
+            </nav>
+          </div>
+          <ul id="connected-cards" class="linked-card-grid" aria-label="Cards in the linked deck"></ul>
+          <p id="connected-empty" class="linked-empty muted" hidden>No cards on this page.</p>
+        </section>
+      </section>
+      <section id="settings-view" aria-label="Settings" hidden>
+        <article class="settings-panel"><h3>Account</h3><p data-account-status></p><p class="muted">Profile settings apply to the selected profile. Deck limits belong to each deck. Device preferences below apply only to this browser.</p></article>
+        <!-- profile-settings-panel -->
+        <form id="browser-preferences" class="settings-panel"><h3>This browser</h3>
+          <label>Audio speed<select name="audioRate"><option value="0.75">Slower · 0.75×</option><option value="1">Normal · 1×</option><option value="1.25">Faster · 1.25×</option></select></label>
+          <p class="muted">Used when you play card audio. Available voices depend on your device.</p>
+          <label>Default progress period<select name="progressDays"><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></label>
+          <div class="dialog-actions"><button type="submit">Save preferences</button><button type="reset" class="secondary">Discard changes</button><span data-settings-state class="muted" aria-live="polite"></span></div>
+        </form>
+      </section>
+      <section id="progress-view" aria-label="Learning progress" hidden>
+        <div class="progress-controls"><p class="muted">From saved Anki review history</p><label>Period<select id="period"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option></select></label><button id="refresh-progress" class="secondary" type="button">Refresh</button></div>
+        <div id="metrics" class="metrics"></div>
+        <div class="analytics-grid">
+          <article class="analytics-card wide"><h3>Review activity</h3><p id="activity-summary" class="muted"></p><div id="activity-chart" class="activity-chart" role="img"></div><p class="chart-caption">Calendar days in UTC. Multiple answers to one card count as multiple reviews.</p></article>
+          <article class="analytics-card"><h3>Answer ratings</h3><div id="rating-chart"></div><p class="chart-caption">All learning, relearning, review and filtered-review answers in this period.</p></article>
+          <article class="analytics-card"><h3>Card intervals</h3><div id="interval-chart"></div><p class="chart-caption">Current scheduling state, including suspended and buried cards. Intervals are not a proficiency score.</p></article>
+          <article class="analytics-card"><h3>Upcoming reviews</h3><div id="forecast-chart"></div><p class="chart-caption">Current review-card due dates only. Today includes overdue cards. Excludes new/learning cards and future repeats.</p></article>
+          <article class="analytics-card"><h3>Needs attention</h3><div id="attention"></div><p class="chart-caption">Ranked by Again answers in this period, then lifetime lapses. Open a card to inspect it.</p></article>
+        </div>
+        <p id="progress-note" class="scope-note"></p>
+      </section>
+    </section>
+  </main>
+  <dialog id="path-cards-dialog" aria-labelledby="path-cards-title">
+    <div class="path-lesson-heading"><h2 id="path-cards-title"></h2><button id="path-preview-close" class="secondary" type="button">Back to lesson</button></div>
+    <button id="path-cards-list-back" class="secondary" type="button" hidden>Back to card list</button>
+    <p id="path-cards-position" class="muted" role="status"></p>
+    <p id="path-cards-error" class="dialog-status" role="status"></p>
+    <button id="path-card-retry" class="secondary" type="button" hidden>Retry loading card</button>
+    <iframe id="path-card" title="Lesson card" sandbox="allow-same-origin"></iframe>
+    <ol id="path-cards-list" class="path-cards-list" hidden></ol>
+    <div id="path-cards-navigation" class="dialog-actions">
+      <button id="path-card-previous" type="button" class="secondary">Previous</button>
+      <button id="path-card-meaning" type="button" class="secondary">Show meaning</button>
+      <button id="path-card-next" type="button">Next</button>
+    </div>
+  </dialog>
+  <dialog id="path-lesson-dialog" aria-labelledby="path-lesson-title"><div class="path-lesson-heading"><p id="path-lesson-language" class="eyebrow"></p><button id="path-lesson-close" type="button" class="secondary" aria-label="Close lesson">Close</button></div><h2 id="path-lesson-title" tabindex="-1"></h2><p id="path-lesson-subtitle" class="muted"></p><label class="path-scope-toggle"><input id="path-lesson-cumulative" type="checkbox" checked><span>Include earlier lessons</span></label><p id="path-lesson-progress" class="muted"></p><p id="path-lesson-note" class="scope-note"></p><details class="path-language-notes"><summary>Language notes</summary><p id="path-language-note"></p><a id="path-language-source" target="_blank" rel="noopener noreferrer" hidden>Shanghainese recording source and license</a></details><details class="path-vocabulary"><summary>Lesson vocabulary</summary><ul id="path-lesson-words" class="path-lesson-words"></ul></details><div class="dialog-actions path-lesson-actions"><button id="path-preview" type="button" class="secondary">Preview cards</button><button id="path-browse" type="button" class="secondary">Browse</button><button id="path-next-lesson" hidden type="button" class="secondary">Next lesson</button><button id="path-start" type="button">Start lesson</button></div></dialog>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-message"></p>
+    <div class="dialog-actions">
+      <button id="confirm-cancel" class="secondary" type="button" autofocus>Cancel</button>
+      <button id="confirm-action" type="button"></button>
+    </div>
+  </dialog>
+  <dialog id="move-dialog"><form id="move-form"><h2>Move selected cards</h2><label>Destination deck<select id="destination" required></select></label><p>Review history and card identities stay intact. Future study uses the destination deck's options.</p><div class="dialog-actions"><button type="button" class="secondary" data-close="move-dialog">Cancel</button><button type="submit">Move cards</button></div></form></dialog>
+  <dialog id="delete-dialog"><h2>Delete notes and their cards?</h2><p id="delete-impact"></p><p>This removes the whole note, including cards not selected in the browser. Media files are retained. Use Undo immediately if you need to restore it.</p><div class="dialog-actions"><button type="button" class="secondary" data-close="delete-dialog">Cancel</button><button id="confirm-delete" type="button" class="danger">Delete notes and cards</button></div></dialog>
+  <dialog id="add-dialog"><form id="add-form"><h2>Add a note</h2><div class="form-row"><label>Deck<select id="add-deck"></select></label><label>Note type<select id="add-type"></select></label></div><div id="add-fields" class="note-fields"></div><label>Tags<input id="add-tags" placeholder="Optional, separated with spaces"></label><p class="muted">A note can generate several cards. Cloze notes use {{c1::hidden text}}.</p><div class="dialog-actions"><button type="button" class="secondary" data-close="add-dialog">Cancel</button><button type="submit">Save note</button></div></form></dialog>
+  <dialog id="options-dialog"><form id="options-form"><h2>Deck study limits</h2><p id="options-context"></p><div class="form-row"><label>New cards per day<input id="new-limit" type="number" min="0" max="9999" required></label><label>Maximum reviews per day<input id="review-limit" type="number" min="0" max="9999" required></label></div><p>Only this deck's preset changes. A shared preset is copied first. Parent-deck limits can still restrict study. Scheduler algorithms and existing card intervals are retained.</p><div class="dialog-actions"><button type="button" class="secondary" data-close="options-dialog">Cancel</button><button type="submit">Save deck options</button></div></form></dialog>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Confirm Anki Setup</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <span class="brand">Anki Setup</span>
+    </header>
+    <main>
+      <section class="panel stack">
+        <h1>Continue Anki setup</h1>
+        <p>Confirm that you want to start this private setup session.</p>
+        <form method="post" action="/claim">
+          <input type="hidden" name="token" value="{{ token }}">
+          <button type="submit">Continue</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

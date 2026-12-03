@@ -1,0 +1,151 @@
+{% extends "base.html" %}
+{% block title %}Browse · Anki Builder{% endblock %}
+{% block content %}
+<section class="panel stack">
+  <h1>Browse</h1>
+  {% if deck_browser.error %}
+  <p class="error">Deck preview unavailable: {{ deck_browser.error }}</p>
+  {% endif %}
+  <form class="actions" method="get" action="/browse">
+    <input type="hidden" name="study_target" value="{{ deck_browser.selected_target_id }}">
+    <label class="grow">Deck
+      <select name="deck">
+        {% if deck_browser.selected_deck %}
+        <option value="{{ deck_browser.selected_deck }}">{{ deck_browser.selected_deck }}</option>
+        {% endif %}
+        {% for deck_name in deck_browser.deck_names %}
+        {% if deck_name != deck_browser.selected_deck %}
+        <option value="{{ deck_name }}">{{ deck_name }}</option>
+        {% endif %}
+        {% endfor %}
+      </select>
+    </label>
+    <label class="grow">Search notes
+      <input name="q" value="{{ deck_browser.query.search }}" maxlength="200" placeholder="Label, definition, example, or note ID">
+    </label>
+    <label>Sort
+      <select name="sort">
+        <option value="newest"{% if deck_browser.query.sort == "newest" %} selected{% endif %}>Newest</option>
+        <option value="oldest"{% if deck_browser.query.sort == "oldest" %} selected{% endif %}>Oldest</option>
+        <option value="label-asc"{% if deck_browser.query.sort == "label-asc" %} selected{% endif %}>Label A-Z</option>
+        <option value="label-desc"{% if deck_browser.query.sort == "label-desc" %} selected{% endif %}>Label Z-A</option>
+      </select>
+    </label>
+    <label>Rows
+      <select name="page_size">
+        {% for option in deck_browser.page_size_options %}
+        <option value="{{ option }}"{% if deck_browser.query.page_size == option %} selected{% endif %}>{{ option }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <button type="submit" class="secondary">Apply</button>
+  </form>
+
+  {% if deck_browser.stats %}
+  <div class="table-scroll" role="region" aria-label="Deck statistics" tabindex="0">
+  <table>
+    <thead>
+      <tr>
+        <th>Deck</th>
+        <th>New</th>
+        <th>Learning</th>
+        <th>Review</th>
+        <th>Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for stat in deck_browser.stats %}
+      <tr>
+        <td>{{ stat.name }}</td>
+        <td>{{ stat.new_count }}</td>
+        <td>{{ stat.learn_count }}</td>
+        <td>{{ stat.review_count }}</td>
+        <td>{{ stat.total_in_deck }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% endif %}
+</section>
+
+<section class="panel stack">
+  <h2>Notes</h2>
+  {% if deck_browser.pagination and deck_browser.pagination.total_items %}
+  <div class="browse-summary">
+    <p class="muted">Showing {{ deck_browser.pagination.first_item }}-{{ deck_browser.pagination.last_item }} of {{ deck_browser.pagination.total_items }} notes in {{ deck_browser.selected_deck }}.</p>
+    <nav class="pagination" aria-label="Note pages">
+      {% if deck_browser.pagination.previous_url %}
+      <a class="button secondary" href="{{ deck_browser.pagination.previous_url }}">&larr; Previous</a>
+      {% else %}
+      <span class="button secondary" aria-disabled="true">&larr; Previous</span>
+      {% endif %}
+      <span>Page {{ deck_browser.pagination.page }} of {{ deck_browser.pagination.total_pages }}</span>
+      {% if deck_browser.pagination.next_url %}
+      <a class="button secondary" href="{{ deck_browser.pagination.next_url }}">Next &rarr;</a>
+      {% else %}
+      <span class="button secondary" aria-disabled="true">Next &rarr;</span>
+      {% endif %}
+    </nav>
+  </div>
+  {% endif %}
+  {% if deck_browser.notes %}
+  <div class="table-scroll" role="region" aria-label="Deck notes" tabindex="0">
+  <table>
+    <thead>
+      <tr>
+        <th>Note</th>
+        <th>Label</th>
+        <th>Definition</th>
+        <th>Example</th>
+        <th>Audio</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for note in deck_browser.notes %}
+      <tr>
+        <td>{{ note.note_id }}</td>
+        <td>{{ note.label }}</td>
+        <td>{{ note.definition|truncate(120) }}</td>
+        <td>{{ note.example|truncate(120) }}</td>
+        <td>
+          {% if note.audio_previews %}
+          <div class="audio-list">
+            {% for audio in note.audio_previews %}
+            <figure class="audio-preview">
+              <figcaption>{{ audio.label }}</figcaption>
+              <audio controls preload="none" src="{{ audio.url }}"></audio>
+            </figure>
+            {% endfor %}
+          </div>
+          {% else %}
+          <span class="muted">No audio</span>
+          {% endif %}
+        </td>
+        <td><a class="button secondary" href="{{ note.edit_url }}">Edit</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% elif not deck_browser.error and deck_browser.query.search %}
+  <p>No notes match this search in the selected deck.</p>
+  {% elif not deck_browser.error %}
+  <p>No notes found for this deck and note type.</p>
+  {% endif %}
+</section>
+
+<section class="panel stack">
+  <h2>Available Decks</h2>
+  {% if deck_browser.deck_names %}
+  <ul class="compact-list">
+    {% for deck_name in deck_browser.deck_names %}
+    <li>{{ deck_name }}</li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="muted">No deck list is available for this target.</p>
+  {% endif %}
+</section>
+{% endblock %}

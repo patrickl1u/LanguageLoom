@@ -1,0 +1,2506 @@
+{
+  "language": "es",
+  "source_id": "frequencywords-2018-es",
+  "items": [
+    {
+      "rank": 1,
+      "wordform": "de",
+      "count": 14459520
+    },
+    {
+      "rank": 2,
+      "wordform": "que",
+      "count": 14421005
+    },
+    {
+      "rank": 3,
+      "wordform": "no",
+      "count": 12379505
+    },
+    {
+      "rank": 4,
+      "wordform": "a",
+      "count": 9549646
+    },
+    {
+      "rank": 5,
+      "wordform": "la",
+      "count": 9125471
+    },
+    {
+      "rank": 6,
+      "wordform": "el",
+      "count": 7531226
+    },
+    {
+      "rank": 7,
+      "wordform": "y",
+      "count": 7128745
+    },
+    {
+      "rank": 8,
+      "wordform": "es",
+      "count": 6993497
+    },
+    {
+      "rank": 9,
+      "wordform": "en",
+      "count": 6817324
+    },
+    {
+      "rank": 10,
+      "wordform": "lo",
+      "count": 6041793
+    },
+    {
+      "rank": 11,
+      "wordform": "un",
+      "count": 5605577
+    },
+    {
+      "rank": 12,
+      "wordform": "por",
+      "count": 4454673
+    },
+    {
+      "rank": 13,
+      "wordform": "qué",
+      "count": 4166708
+    },
+    {
+      "rank": 14,
+      "wordform": "me",
+      "count": 3927712
+    },
+    {
+      "rank": 15,
+      "wordform": "una",
+      "count": 3846322
+    },
+    {
+      "rank": 16,
+      "wordform": "los",
+      "count": 3069193
+    },
+    {
+      "rank": 17,
+      "wordform": "se",
+      "count": 3058120
+    },
+    {
+      "rank": 18,
+      "wordform": "te",
+      "count": 3034375
+    },
+    {
+      "rank": 19,
+      "wordform": "con",
+      "count": 3028045
+    },
+    {
+      "rank": 20,
+      "wordform": "para",
+      "count": 2832100
+    },
+    {
+      "rank": 21,
+      "wordform": "está",
+      "count": 2433246
+    },
+    {
+      "rank": 22,
+      "wordform": "mi",
+      "count": 2403204
+    },
+    {
+      "rank": 23,
+      "wordform": "pero",
+      "count": 2369484
+    },
+    {
+      "rank": 24,
+      "wordform": "sí",
+      "count": 2350514
+    },
+    {
+      "rank": 25,
+      "wordform": "si",
+      "count": 2348665
+    },
+    {
+      "rank": 26,
+      "wordform": "bien",
+      "count": 2045290
+    },
+    {
+      "rank": 27,
+      "wordform": "eso",
+      "count": 2029720
+    },
+    {
+      "rank": 28,
+      "wordform": "su",
+      "count": 2005512
+    },
+    {
+      "rank": 29,
+      "wordform": "las",
+      "count": 2001203
+    },
+    {
+      "rank": 30,
+      "wordform": "yo",
+      "count": 1915934
+    },
+    {
+      "rank": 31,
+      "wordform": "del",
+      "count": 1647872
+    },
+    {
+      "rank": 32,
+      "wordform": "como",
+      "count": 1630651
+    },
+    {
+      "rank": 33,
+      "wordform": "aquí",
+      "count": 1625090
+    },
+    {
+      "rank": 34,
+      "wordform": "tu",
+      "count": 1618746
+    },
+    {
+      "rank": 35,
+      "wordform": "al",
+      "count": 1549489
+    },
+    {
+      "rank": 36,
+      "wordform": "más",
+      "count": 1503527
+    },
+    {
+      "rank": 37,
+      "wordform": "le",
+      "count": 1432173
+    },
+    {
+      "rank": 38,
+      "wordform": "esto",
+      "count": 1297847
+    },
+    {
+      "rank": 39,
+      "wordform": "todo",
+      "count": 1296897
+    },
+    {
+      "rank": 40,
+      "wordform": "ya",
+      "count": 1115265
+    },
+    {
+      "rank": 41,
+      "wordform": "estoy",
+      "count": 1092574
+    },
+    {
+      "rank": 42,
+      "wordform": "ahora",
+      "count": 1088174
+    },
+    {
+      "rank": 43,
+      "wordform": "muy",
+      "count": 1086248
+    },
+    {
+      "rank": 44,
+      "wordform": "ha",
+      "count": 1071928
+    },
+    {
+      "rank": 45,
+      "wordform": "esta",
+      "count": 1051900
+    },
+    {
+      "rank": 46,
+      "wordform": "así",
+      "count": 1050332
+    },
+    {
+      "rank": 47,
+      "wordform": "vamos",
+      "count": 1049315
+    },
+    {
+      "rank": 48,
+      "wordform": "algo",
+      "count": 1039192
+    },
+    {
+      "rank": 49,
+      "wordform": "hay",
+      "count": 1014288
+    },
+    {
+      "rank": 50,
+      "wordform": "bueno",
+      "count": 1012700
+    },
+    {
+      "rank": 51,
+      "wordform": "tengo",
+      "count": 954371
+    },
+    {
+      "rank": 52,
+      "wordform": "él",
+      "count": 931487
+    },
+    {
+      "rank": 53,
+      "wordform": "cuando",
+      "count": 931329
+    },
+    {
+      "rank": 54,
+      "wordform": "estás",
+      "count": 917354
+    },
+    {
+      "rank": 55,
+      "wordform": "sé",
+      "count": 911639
+    },
+    {
+      "rank": 56,
+      "wordform": "tú",
+      "count": 906053
+    },
+    {
+      "rank": 57,
+      "wordform": "nos",
+      "count": 866968
+    },
+    {
+      "rank": 58,
+      "wordform": "nada",
+      "count": 863844
+    },
+    {
+      "rank": 59,
+      "wordform": "cómo",
+      "count": 862349
+    },
+    {
+      "rank": 60,
+      "wordform": "este",
+      "count": 858931
+    },
+    {
+      "rank": 61,
+      "wordform": "o",
+      "count": 843972
+    },
+    {
+      "rank": 62,
+      "wordform": "he",
+      "count": 820376
+    },
+    {
+      "rank": 63,
+      "wordform": "ser",
+      "count": 819688
+    },
+    {
+      "rank": 64,
+      "wordform": "tiene",
+      "count": 807065
+    },
+    {
+      "rank": 65,
+      "wordform": "puedo",
+      "count": 806048
+    },
+    {
+      "rank": 66,
+      "wordform": "ella",
+      "count": 800671
+    },
+    {
+      "rank": 67,
+      "wordform": "quiero",
+      "count": 798831
+    },
+    {
+      "rank": 68,
+      "wordform": "hacer",
+      "count": 794408
+    },
+    {
+      "rank": 69,
+      "wordform": "fue",
+      "count": 781449
+    },
+    {
+      "rank": 70,
+      "wordform": "gracias",
+      "count": 779503
+    },
+    {
+      "rank": 71,
+      "wordform": "vez",
+      "count": 767227
+    },
+    {
+      "rank": 72,
+      "wordform": "era",
+      "count": 765725
+    },
+    {
+      "rank": 73,
+      "wordform": "soy",
+      "count": 745166
+    },
+    {
+      "rank": 74,
+      "wordform": "sólo",
+      "count": 741588
+    },
+    {
+      "rank": 75,
+      "wordform": "todos",
+      "count": 686692
+    },
+    {
+      "rank": 76,
+      "wordform": "porque",
+      "count": 685059
+    },
+    {
+      "rank": 77,
+      "wordform": "son",
+      "count": 671394
+    },
+    {
+      "rank": 78,
+      "wordform": "tienes",
+      "count": 670767
+    },
+    {
+      "rank": 79,
+      "wordform": "creo",
+      "count": 651433
+    },
+    {
+      "rank": 80,
+      "wordform": "voy",
+      "count": 639418
+    },
+    {
+      "rank": 81,
+      "wordform": "sabes",
+      "count": 636739
+    },
+    {
+      "rank": 82,
+      "wordform": "estaba",
+      "count": 636659
+    },
+    {
+      "rank": 83,
+      "wordform": "puede",
+      "count": 631326
+    },
+    {
+      "rank": 84,
+      "wordform": "eres",
+      "count": 630024
+    },
+    {
+      "rank": 85,
+      "wordform": "ese",
+      "count": 624205
+    },
+    {
+      "rank": 86,
+      "wordform": "usted",
+      "count": 618844
+    },
+    {
+      "rank": 87,
+      "wordform": "entonces",
+      "count": 609938
+    },
+    {
+      "rank": 88,
+      "wordform": "hola",
+      "count": 601523
+    },
+    {
+      "rank": 89,
+      "wordform": "solo",
+      "count": 590343
+    },
+    {
+      "rank": 90,
+      "wordform": "verdad",
+      "count": 589565
+    },
+    {
+      "rank": 91,
+      "wordform": "casa",
+      "count": 587832
+    },
+    {
+      "rank": 92,
+      "wordform": "tan",
+      "count": 573916
+    },
+    {
+      "rank": 93,
+      "wordform": "quién",
+      "count": 566465
+    },
+    {
+      "rank": 94,
+      "wordform": "sus",
+      "count": 562087
+    },
+    {
+      "rank": 95,
+      "wordform": "tiempo",
+      "count": 556996
+    },
+    {
+      "rank": 96,
+      "wordform": "dos",
+      "count": 556427
+    },
+    {
+      "rank": 97,
+      "wordform": "esa",
+      "count": 553442
+    },
+    {
+      "rank": 98,
+      "wordform": "nunca",
+      "count": 549997
+    },
+    {
+      "rank": 99,
+      "wordform": "dónde",
+      "count": 539643
+    },
+    {
+      "rank": 100,
+      "wordform": "va",
+      "count": 535397
+    },
+    {
+      "rank": 101,
+      "wordform": "oh",
+      "count": 532776
+    },
+    {
+      "rank": 102,
+      "wordform": "favor",
+      "count": 527629
+    },
+    {
+      "rank": 103,
+      "wordform": "mucho",
+      "count": 516361
+    },
+    {
+      "rank": 104,
+      "wordform": "mí",
+      "count": 515655
+    },
+    {
+      "rank": 105,
+      "wordform": "quieres",
+      "count": 515465
+    },
+    {
+      "rank": 106,
+      "wordform": "siento",
+      "count": 512907
+    },
+    {
+      "rank": 107,
+      "wordform": "señor",
+      "count": 507728
+    },
+    {
+      "rank": 108,
+      "wordform": "mejor",
+      "count": 500478
+    },
+    {
+      "rank": 109,
+      "wordform": "hace",
+      "count": 495352
+    },
+    {
+      "rank": 110,
+      "wordform": "has",
+      "count": 492533
+    },
+    {
+      "rank": 111,
+      "wordform": "decir",
+      "count": 492098
+    },
+    {
+      "rank": 112,
+      "wordform": "también",
+      "count": 488057
+    },
+    {
+      "rank": 113,
+      "wordform": "sobre",
+      "count": 478020
+    },
+    {
+      "rank": 114,
+      "wordform": "dios",
+      "count": 476939
+    },
+    {
+      "rank": 115,
+      "wordform": "sin",
+      "count": 474770
+    },
+    {
+      "rank": 116,
+      "wordform": "tenemos",
+      "count": 473895
+    },
+    {
+      "rank": 117,
+      "wordform": "están",
+      "count": 471887
+    },
+    {
+      "rank": 118,
+      "wordform": "ti",
+      "count": 470358
+    },
+    {
+      "rank": 119,
+      "wordform": "puedes",
+      "count": 463318
+    },
+    {
+      "rank": 120,
+      "wordform": "ver",
+      "count": 462775
+    },
+    {
+      "rank": 121,
+      "wordform": "hombre",
+      "count": 460084
+    },
+    {
+      "rank": 122,
+      "wordform": "vida",
+      "count": 453649
+    },
+    {
+      "rank": 123,
+      "wordform": "alguien",
+      "count": 447141
+    },
+    {
+      "rank": 124,
+      "wordform": "cosas",
+      "count": 424801
+    },
+    {
+      "rank": 125,
+      "wordform": "siempre",
+      "count": 424363
+    },
+    {
+      "rank": 126,
+      "wordform": "hasta",
+      "count": 423321
+    },
+    {
+      "rank": 127,
+      "wordform": "ahí",
+      "count": 422871
+    },
+    {
+      "rank": 128,
+      "wordform": "ir",
+      "count": 411198
+    },
+    {
+      "rank": 129,
+      "wordform": "años",
+      "count": 408547
+    },
+    {
+      "rank": 130,
+      "wordform": "antes",
+      "count": 405555
+    },
+    {
+      "rank": 131,
+      "wordform": "estar",
+      "count": 402369
+    },
+    {
+      "rank": 132,
+      "wordform": "ni",
+      "count": 401980
+    },
+    {
+      "rank": 133,
+      "wordform": "poco",
+      "count": 397739
+    },
+    {
+      "rank": 134,
+      "wordform": "día",
+      "count": 395131
+    },
+    {
+      "rank": 135,
+      "wordform": "uno",
+      "count": 393047
+    },
+    {
+      "rank": 136,
+      "wordform": "noche",
+      "count": 391078
+    },
+    {
+      "rank": 137,
+      "wordform": "hecho",
+      "count": 391011
+    },
+    {
+      "rank": 138,
+      "wordform": "mis",
+      "count": 385798
+    },
+    {
+      "rank": 139,
+      "wordform": "estamos",
+      "count": 376563
+    },
+    {
+      "rank": 140,
+      "wordform": "otra",
+      "count": 368984
+    },
+    {
+      "rank": 141,
+      "wordform": "acuerdo",
+      "count": 367329
+    },
+    {
+      "rank": 142,
+      "wordform": "trabajo",
+      "count": 363747
+    },
+    {
+      "rank": 143,
+      "wordform": "nosotros",
+      "count": 357836
+    },
+    {
+      "rank": 144,
+      "wordform": "parece",
+      "count": 355615
+    },
+    {
+      "rank": 145,
+      "wordform": "gente",
+      "count": 354586
+    },
+    {
+      "rank": 146,
+      "wordform": "sea",
+      "count": 352790
+    },
+    {
+      "rank": 147,
+      "wordform": "padre",
+      "count": 351051
+    },
+    {
+      "rank": 148,
+      "wordform": "mira",
+      "count": 349779
+    },
+    {
+      "rank": 149,
+      "wordform": "mismo",
+      "count": 347834
+    },
+    {
+      "rank": 150,
+      "wordform": "dijo",
+      "count": 342900
+    },
+    {
+      "rank": 151,
+      "wordform": "nadie",
+      "count": 339772
+    },
+    {
+      "rank": 152,
+      "wordform": "quiere",
+      "count": 332148
+    },
+    {
+      "rank": 153,
+      "wordform": "podría",
+      "count": 329332
+    },
+    {
+      "rank": 154,
+      "wordform": "hablar",
+      "count": 327201
+    },
+    {
+      "rank": 155,
+      "wordform": "vas",
+      "count": 327127
+    },
+    {
+      "rank": 156,
+      "wordform": "ellos",
+      "count": 323892
+    },
+    {
+      "rank": 157,
+      "wordform": "sr.",
+      "count": 321637
+    },
+    {
+      "rank": 158,
+      "wordform": "tal",
+      "count": 317926
+    },
+    {
+      "rank": 159,
+      "wordform": "pasa",
+      "count": 315529
+    },
+    {
+      "rank": 160,
+      "wordform": "fuera",
+      "count": 311571
+    },
+    {
+      "rank": 161,
+      "wordform": "después",
+      "count": 311500
+    },
+    {
+      "rank": 162,
+      "wordform": "han",
+      "count": 308501
+    },
+    {
+      "rank": 163,
+      "wordform": "desde",
+      "count": 303620
+    },
+    {
+      "rank": 164,
+      "wordform": "dinero",
+      "count": 300518
+    },
+    {
+      "rank": 165,
+      "wordform": "mundo",
+      "count": 298208
+    },
+    {
+      "rank": 166,
+      "wordform": "claro",
+      "count": 296584
+    },
+    {
+      "rank": 167,
+      "wordform": "momento",
+      "count": 294559
+    },
+    {
+      "rank": 168,
+      "wordform": "les",
+      "count": 294439
+    },
+    {
+      "rank": 169,
+      "wordform": "tener",
+      "count": 292932
+    },
+    {
+      "rank": 170,
+      "wordform": "estado",
+      "count": 292015
+    },
+    {
+      "rank": 171,
+      "wordform": "otro",
+      "count": 290565
+    },
+    {
+      "rank": 172,
+      "wordform": "había",
+      "count": 289157
+    },
+    {
+      "rank": 173,
+      "wordform": "mañana",
+      "count": 283391
+    },
+    {
+      "rank": 174,
+      "wordform": "tenía",
+      "count": 282966
+    },
+    {
+      "rank": 175,
+      "wordform": "madre",
+      "count": 281646
+    },
+    {
+      "rank": 176,
+      "wordform": "vale",
+      "count": 280447
+    },
+    {
+      "rank": 177,
+      "wordform": "lugar",
+      "count": 280315
+    },
+    {
+      "rank": 178,
+      "wordform": "haciendo",
+      "count": 278317
+    },
+    {
+      "rank": 179,
+      "wordform": "donde",
+      "count": 277524
+    },
+    {
+      "rank": 180,
+      "wordform": "seguro",
+      "count": 277231
+    },
+    {
+      "rank": 181,
+      "wordform": "sabe",
+      "count": 273895
+    },
+    {
+      "rank": 182,
+      "wordform": "podemos",
+      "count": 272425
+    },
+    {
+      "rank": 183,
+      "wordform": "tus",
+      "count": 271677
+    },
+    {
+      "rank": 184,
+      "wordform": "espera",
+      "count": 270741
+    },
+    {
+      "rank": 185,
+      "wordform": "nuevo",
+      "count": 269895
+    },
+    {
+      "rank": 186,
+      "wordform": "sido",
+      "count": 269505
+    },
+    {
+      "rank": 187,
+      "wordform": "cosa",
+      "count": 269054
+    },
+    {
+      "rank": 188,
+      "wordform": "hijo",
+      "count": 267856
+    },
+    {
+      "rank": 189,
+      "wordform": "allí",
+      "count": 267215
+    },
+    {
+      "rank": 190,
+      "wordform": "menos",
+      "count": 263837
+    },
+    {
+      "rank": 191,
+      "wordform": "tipo",
+      "count": 262340
+    },
+    {
+      "rank": 192,
+      "wordform": "amigo",
+      "count": 258356
+    },
+    {
+      "rank": 193,
+      "wordform": "gran",
+      "count": 257648
+    },
+    {
+      "rank": 194,
+      "wordform": "nuestro",
+      "count": 254046
+    },
+    {
+      "rank": 195,
+      "wordform": "mujer",
+      "count": 249627
+    },
+    {
+      "rank": 196,
+      "wordform": "mamá",
+      "count": 247700
+    },
+    {
+      "rank": 197,
+      "wordform": "luego",
+      "count": 245811
+    },
+    {
+      "rank": 198,
+      "wordform": "papá",
+      "count": 243251
+    },
+    {
+      "rank": 199,
+      "wordform": "días",
+      "count": 243003
+    },
+    {
+      "rank": 200,
+      "wordform": "dice",
+      "count": 240795
+    },
+    {
+      "rank": 201,
+      "wordform": "hoy",
+      "count": 240395
+    },
+    {
+      "rank": 202,
+      "wordform": "tres",
+      "count": 239782
+    },
+    {
+      "rank": 203,
+      "wordform": "buena",
+      "count": 238330
+    },
+    {
+      "rank": 204,
+      "wordform": "necesito",
+      "count": 237654
+    },
+    {
+      "rank": 205,
+      "wordform": "dije",
+      "count": 235936
+    },
+    {
+      "rank": 206,
+      "wordform": "oye",
+      "count": 234324
+    },
+    {
+      "rank": 207,
+      "wordform": "gusta",
+      "count": 233367
+    },
+    {
+      "rank": 208,
+      "wordform": "quería",
+      "count": 230602
+    },
+    {
+      "rank": 209,
+      "wordform": "será",
+      "count": 230159
+    },
+    {
+      "rank": 210,
+      "wordform": "haber",
+      "count": 229602
+    },
+    {
+      "rank": 211,
+      "wordform": "parte",
+      "count": 229038
+    },
+    {
+      "rank": 212,
+      "wordform": "todas",
+      "count": 227146
+    },
+    {
+      "rank": 213,
+      "wordform": "crees",
+      "count": 225748
+    },
+    {
+      "rank": 214,
+      "wordform": "buen",
+      "count": 224802
+    },
+    {
+      "rank": 215,
+      "wordform": "conmigo",
+      "count": 224527
+    },
+    {
+      "rank": 216,
+      "wordform": "nombre",
+      "count": 222406
+    },
+    {
+      "rank": 217,
+      "wordform": "mierda",
+      "count": 221567
+    },
+    {
+      "rank": 218,
+      "wordform": "nuestra",
+      "count": 221503
+    },
+    {
+      "rank": 219,
+      "wordform": "mal",
+      "count": 220024
+    },
+    {
+      "rank": 220,
+      "wordform": "debe",
+      "count": 218223
+    },
+    {
+      "rank": 221,
+      "wordform": "realmente",
+      "count": 217847
+    },
+    {
+      "rank": 222,
+      "wordform": "estas",
+      "count": 216844
+    },
+    {
+      "rank": 223,
+      "wordform": "aún",
+      "count": 215129
+    },
+    {
+      "rank": 224,
+      "wordform": "mío",
+      "count": 212096
+    },
+    {
+      "rank": 225,
+      "wordform": "toda",
+      "count": 211746
+    },
+    {
+      "rank": 226,
+      "wordform": "hacerlo",
+      "count": 209901
+    },
+    {
+      "rank": 227,
+      "wordform": "cada",
+      "count": 209674
+    },
+    {
+      "rank": 228,
+      "wordform": "visto",
+      "count": 206949
+    },
+    {
+      "rank": 229,
+      "wordform": "importa",
+      "count": 203118
+    },
+    {
+      "rank": 230,
+      "wordform": "contigo",
+      "count": 202208
+    },
+    {
+      "rank": 231,
+      "wordform": "tienen",
+      "count": 200708
+    },
+    {
+      "rank": 232,
+      "wordform": "hemos",
+      "count": 200028
+    },
+    {
+      "rank": 233,
+      "wordform": "razón",
+      "count": 198832
+    },
+    {
+      "rank": 234,
+      "wordform": "alguna",
+      "count": 198263
+    },
+    {
+      "rank": 235,
+      "wordform": "tanto",
+      "count": 197519
+    },
+    {
+      "rank": 236,
+      "wordform": "saber",
+      "count": 196610
+    },
+    {
+      "rank": 237,
+      "wordform": "hizo",
+      "count": 196192
+    },
+    {
+      "rank": 238,
+      "wordform": "veces",
+      "count": 195756
+    },
+    {
+      "rank": 239,
+      "wordform": "serio",
+      "count": 194846
+    },
+    {
+      "rank": 240,
+      "wordform": "ven",
+      "count": 193452
+    },
+    {
+      "rank": 241,
+      "wordform": "idea",
+      "count": 193369
+    },
+    {
+      "rank": 242,
+      "wordform": "eh",
+      "count": 193299
+    },
+    {
+      "rank": 243,
+      "wordform": "tarde",
+      "count": 191883
+    },
+    {
+      "rank": 244,
+      "wordform": "problema",
+      "count": 189963
+    },
+    {
+      "rank": 245,
+      "wordform": "hora",
+      "count": 189851
+    },
+    {
+      "rank": 246,
+      "wordform": "cierto",
+      "count": 189653
+    },
+    {
+      "rank": 247,
+      "wordform": "dicho",
+      "count": 187895
+    },
+    {
+      "rank": 248,
+      "wordform": "quien",
+      "count": 187133
+    },
+    {
+      "rank": 249,
+      "wordform": "demasiado",
+      "count": 182668
+    },
+    {
+      "rank": 250,
+      "wordform": "amor",
+      "count": 182326
+    },
+    {
+      "rank": 251,
+      "wordform": "entre",
+      "count": 181114
+    },
+    {
+      "rank": 252,
+      "wordform": "ve",
+      "count": 179427
+    },
+    {
+      "rank": 253,
+      "wordform": "pasado",
+      "count": 178763
+    },
+    {
+      "rank": 254,
+      "wordform": "familia",
+      "count": 177748
+    },
+    {
+      "rank": 255,
+      "wordform": "estos",
+      "count": 176532
+    },
+    {
+      "rank": 256,
+      "wordform": "policía",
+      "count": 175471
+    },
+    {
+      "rank": 257,
+      "wordform": "debería",
+      "count": 175394
+    },
+    {
+      "rank": 258,
+      "wordform": "ustedes",
+      "count": 174241
+    },
+    {
+      "rank": 259,
+      "wordform": "chica",
+      "count": 173210
+    },
+    {
+      "rank": 260,
+      "wordform": "esos",
+      "count": 171237
+    },
+    {
+      "rank": 261,
+      "wordform": "chicos",
+      "count": 170008
+    },
+    {
+      "rank": 262,
+      "wordform": "cuenta",
+      "count": 169714
+    },
+    {
+      "rank": 263,
+      "wordform": "haces",
+      "count": 166985
+    },
+    {
+      "rank": 264,
+      "wordform": "todavía",
+      "count": 166624
+    },
+    {
+      "rank": 265,
+      "wordform": "salir",
+      "count": 165591
+    },
+    {
+      "rank": 266,
+      "wordform": "algún",
+      "count": 163790
+    },
+    {
+      "rank": 267,
+      "wordform": "vaya",
+      "count": 162833
+    },
+    {
+      "rank": 268,
+      "wordform": "unos",
+      "count": 162525
+    },
+    {
+      "rank": 269,
+      "wordform": "veo",
+      "count": 162326
+    },
+    {
+      "rank": 270,
+      "wordform": "amigos",
+      "count": 160684
+    },
+    {
+      "rank": 271,
+      "wordform": "hermano",
+      "count": 159678
+    },
+    {
+      "rank": 272,
+      "wordform": "pensé",
+      "count": 159438
+    },
+    {
+      "rank": 273,
+      "wordform": "sabía",
+      "count": 156439
+    },
+    {
+      "rank": 274,
+      "wordform": "cabeza",
+      "count": 156069
+    },
+    {
+      "rank": 275,
+      "wordform": "ah",
+      "count": 156002
+    },
+    {
+      "rank": 276,
+      "wordform": "cariño",
+      "count": 153353
+    },
+    {
+      "rank": 277,
+      "wordform": "digo",
+      "count": 153149
+    },
+    {
+      "rank": 278,
+      "wordform": "van",
+      "count": 153024
+    },
+    {
+      "rank": 279,
+      "wordform": "hombres",
+      "count": 151647
+    },
+    {
+      "rank": 280,
+      "wordform": "buenas",
+      "count": 151571
+    },
+    {
+      "rank": 281,
+      "wordform": "somos",
+      "count": 151256
+    },
+    {
+      "rank": 282,
+      "wordform": "cualquier",
+      "count": 150946
+    },
+    {
+      "rank": 283,
+      "wordform": "forma",
+      "count": 150750
+    },
+    {
+      "rank": 284,
+      "wordform": "mientras",
+      "count": 150383
+    },
+    {
+      "rank": 285,
+      "wordform": "lado",
+      "count": 149162
+    },
+    {
+      "rank": 286,
+      "wordform": "debo",
+      "count": 148975
+    },
+    {
+      "rank": 287,
+      "wordform": "sería",
+      "count": 148309
+    },
+    {
+      "rank": 288,
+      "wordform": "caso",
+      "count": 148273
+    },
+    {
+      "rank": 289,
+      "wordform": "pueden",
+      "count": 148183
+    },
+    {
+      "rank": 290,
+      "wordform": "pasó",
+      "count": 145810
+    },
+    {
+      "rank": 291,
+      "wordform": "primera",
+      "count": 145110
+    },
+    {
+      "rank": 292,
+      "wordform": "genial",
+      "count": 145028
+    },
+    {
+      "rank": 293,
+      "wordform": "chico",
+      "count": 145009
+    },
+    {
+      "rank": 294,
+      "wordform": "supuesto",
+      "count": 144428
+    },
+    {
+      "rank": 295,
+      "wordform": "hice",
+      "count": 144174
+    },
+    {
+      "rank": 296,
+      "wordform": "pues",
+      "count": 143870
+    },
+    {
+      "rank": 297,
+      "wordform": "adiós",
+      "count": 143677
+    },
+    {
+      "rank": 298,
+      "wordform": "muchas",
+      "count": 143007
+    },
+    {
+      "rank": 299,
+      "wordform": "personas",
+      "count": 141945
+    },
+    {
+      "rank": 300,
+      "wordform": "señora",
+      "count": 141893
+    },
+    {
+      "rank": 301,
+      "wordform": "volver",
+      "count": 141009
+    },
+    {
+      "rank": 302,
+      "wordform": "esas",
+      "count": 140885
+    },
+    {
+      "rank": 303,
+      "wordform": "quizá",
+      "count": 140794
+    },
+    {
+      "rank": 304,
+      "wordform": "contra",
+      "count": 140485
+    },
+    {
+      "rank": 305,
+      "wordform": "camino",
+      "count": 140092
+    },
+    {
+      "rank": 306,
+      "wordform": "durante",
+      "count": 139987
+    },
+    {
+      "rank": 307,
+      "wordform": "hablando",
+      "count": 139007
+    },
+    {
+      "rank": 308,
+      "wordform": "manera",
+      "count": 137722
+    },
+    {
+      "rank": 309,
+      "wordform": "muerto",
+      "count": 137301
+    },
+    {
+      "rank": 310,
+      "wordform": "persona",
+      "count": 136985
+    },
+    {
+      "rank": 311,
+      "wordform": "rápido",
+      "count": 136953
+    },
+    {
+      "rank": 312,
+      "wordform": "cuál",
+      "count": 136406
+    },
+    {
+      "rank": 313,
+      "wordform": "ayuda",
+      "count": 136155
+    },
+    {
+      "rank": 314,
+      "wordform": "historia",
+      "count": 135924
+    },
+    {
+      "rank": 315,
+      "wordform": "iba",
+      "count": 135256
+    },
+    {
+      "rank": 316,
+      "wordform": "supongo",
+      "count": 134885
+    },
+    {
+      "rank": 317,
+      "wordform": "nueva",
+      "count": 134490
+    },
+    {
+      "rank": 318,
+      "wordform": "entiendo",
+      "count": 134138
+    },
+    {
+      "rank": 319,
+      "wordform": "dentro",
+      "count": 133954
+    },
+    {
+      "rank": 320,
+      "wordform": "casi",
+      "count": 133614
+    },
+    {
+      "rank": 321,
+      "wordform": "puerta",
+      "count": 133533
+    },
+    {
+      "rank": 322,
+      "wordform": "ves",
+      "count": 133094
+    },
+    {
+      "rank": 323,
+      "wordform": "pasar",
+      "count": 131693
+    },
+    {
+      "rank": 324,
+      "wordform": "primero",
+      "count": 131298
+    },
+    {
+      "rank": 325,
+      "wordform": "significa",
+      "count": 130774
+    },
+    {
+      "rank": 326,
+      "wordform": "semana",
+      "count": 130555
+    },
+    {
+      "rank": 327,
+      "wordform": "hacia",
+      "count": 130000
+    },
+    {
+      "rank": 328,
+      "wordform": "quizás",
+      "count": 129544
+    },
+    {
+      "rank": 329,
+      "wordform": "espero",
+      "count": 129454
+    },
+    {
+      "rank": 330,
+      "wordform": "juntos",
+      "count": 129353
+    },
+    {
+      "rank": 331,
+      "wordform": "año",
+      "count": 128910
+    },
+    {
+      "rank": 332,
+      "wordform": "niños",
+      "count": 128856
+    },
+    {
+      "rank": 333,
+      "wordform": "pronto",
+      "count": 128135
+    },
+    {
+      "rank": 334,
+      "wordform": "tío",
+      "count": 127895
+    },
+    {
+      "rank": 335,
+      "wordform": "suerte",
+      "count": 127246
+    },
+    {
+      "rank": 336,
+      "wordform": "ciudad",
+      "count": 126710
+    },
+    {
+      "rank": 337,
+      "wordform": "siquiera",
+      "count": 126506
+    },
+    {
+      "rank": 338,
+      "wordform": "feliz",
+      "count": 125692
+    },
+    {
+      "rank": 339,
+      "wordform": "venir",
+      "count": 124376
+    },
+    {
+      "rank": 340,
+      "wordform": "hija",
+      "count": 124289
+    },
+    {
+      "rank": 341,
+      "wordform": "gustaría",
+      "count": 124196
+    },
+    {
+      "rank": 342,
+      "wordform": "minutos",
+      "count": 123912
+    },
+    {
+      "rank": 343,
+      "wordform": "cuánto",
+      "count": 123138
+    },
+    {
+      "rank": 344,
+      "wordform": "os",
+      "count": 122754
+    },
+    {
+      "rank": 345,
+      "wordform": "hey",
+      "count": 122432
+    },
+    {
+      "rank": 346,
+      "wordform": "muerte",
+      "count": 122057
+    },
+    {
+      "rank": 347,
+      "wordform": "dejar",
+      "count": 121779
+    },
+    {
+      "rank": 348,
+      "wordform": "realidad",
+      "count": 121027
+    },
+    {
+      "rank": 349,
+      "wordform": "deja",
+      "count": 120259
+    },
+    {
+      "rank": 350,
+      "wordform": "problemas",
+      "count": 120138
+    },
+    {
+      "rank": 351,
+      "wordform": "vi",
+      "count": 119856
+    },
+    {
+      "rank": 352,
+      "wordform": "da",
+      "count": 119199
+    },
+    {
+      "rank": 353,
+      "wordform": "importante",
+      "count": 119177
+    },
+    {
+      "rank": 354,
+      "wordform": "dijiste",
+      "count": 119038
+    },
+    {
+      "rank": 355,
+      "wordform": "corazón",
+      "count": 118685
+    },
+    {
+      "rank": 356,
+      "wordform": "miedo",
+      "count": 118624
+    },
+    {
+      "rank": 357,
+      "wordform": "jefe",
+      "count": 118458
+    },
+    {
+      "rank": 358,
+      "wordform": "agua",
+      "count": 117654
+    },
+    {
+      "rank": 359,
+      "wordform": "haré",
+      "count": 117579
+    },
+    {
+      "rank": 360,
+      "wordform": "justo",
+      "count": 117044
+    },
+    {
+      "rank": 361,
+      "wordform": "horas",
+      "count": 116873
+    },
+    {
+      "rank": 362,
+      "wordform": "poder",
+      "count": 115246
+    },
+    {
+      "rank": 363,
+      "wordform": "buenos",
+      "count": 115064
+    },
+    {
+      "rank": 364,
+      "wordform": "esposa",
+      "count": 114925
+    },
+    {
+      "rank": 365,
+      "wordform": "manos",
+      "count": 114921
+    },
+    {
+      "rank": 366,
+      "wordform": "debes",
+      "count": 114812
+    },
+    {
+      "rank": 367,
+      "wordform": "viene",
+      "count": 114395
+    },
+    {
+      "rank": 368,
+      "wordform": "venga",
+      "count": 114109
+    },
+    {
+      "rank": 369,
+      "wordform": "nuestros",
+      "count": 114018
+    },
+    {
+      "rank": 370,
+      "wordform": "ojos",
+      "count": 113772
+    },
+    {
+      "rank": 371,
+      "wordform": "adelante",
+      "count": 113192
+    },
+    {
+      "rank": 372,
+      "wordform": "encontrar",
+      "count": 113028
+    },
+    {
+      "rank": 373,
+      "wordform": "mano",
+      "count": 112665
+    },
+    {
+      "rank": 374,
+      "wordform": "cinco",
+      "count": 112532
+    },
+    {
+      "rank": 375,
+      "wordform": "niño",
+      "count": 112512
+    },
+    {
+      "rank": 376,
+      "wordform": "ninguna",
+      "count": 112227
+    },
+    {
+      "rank": 377,
+      "wordform": "otros",
+      "count": 112169
+    },
+    {
+      "rank": 378,
+      "wordform": "cara",
+      "count": 111953
+    },
+    {
+      "rank": 379,
+      "wordform": "cuidado",
+      "count": 111524
+    },
+    {
+      "rank": 380,
+      "wordform": "bajo",
+      "count": 111241
+    },
+    {
+      "rank": 381,
+      "wordform": "cerca",
+      "count": 110690
+    },
+    {
+      "rank": 382,
+      "wordform": "viejo",
+      "count": 110403
+    },
+    {
+      "rank": 383,
+      "wordform": "déjame",
+      "count": 109679
+    },
+    {
+      "rank": 384,
+      "wordform": "noches",
+      "count": 109592
+    },
+    {
+      "rank": 385,
+      "wordform": "bastante",
+      "count": 109431
+    },
+    {
+      "rank": 386,
+      "wordform": "fin",
+      "count": 109402
+    },
+    {
+      "rank": 387,
+      "wordform": "tomar",
+      "count": 109183
+    },
+    {
+      "rank": 388,
+      "wordform": "único",
+      "count": 108435
+    },
+    {
+      "rank": 389,
+      "wordform": "misma",
+      "count": 108033
+    },
+    {
+      "rank": 390,
+      "wordform": "escucha",
+      "count": 107286
+    },
+    {
+      "rank": 391,
+      "wordform": "ningún",
+      "count": 107193
+    },
+    {
+      "rank": 392,
+      "wordform": "suficiente",
+      "count": 107106
+    },
+    {
+      "rank": 393,
+      "wordform": "punto",
+      "count": 106940
+    },
+    {
+      "rank": 394,
+      "wordform": "cuándo",
+      "count": 106920
+    },
+    {
+      "rank": 395,
+      "wordform": "sigue",
+      "count": 106764
+    },
+    {
+      "rank": 396,
+      "wordform": "haya",
+      "count": 106729
+    },
+    {
+      "rank": 397,
+      "wordform": "equipo",
+      "count": 106584
+    },
+    {
+      "rank": 398,
+      "wordform": "grande",
+      "count": 106057
+    },
+    {
+      "rank": 399,
+      "wordform": "necesita",
+      "count": 105889
+    },
+    {
+      "rank": 400,
+      "wordform": "llegar",
+      "count": 105719
+    },
+    {
+      "rank": 401,
+      "wordform": "incluso",
+      "count": 105304
+    },
+    {
+      "rank": 402,
+      "wordform": "algunos",
+      "count": 105052
+    },
+    {
+      "rank": 403,
+      "wordform": "doctor",
+      "count": 104991
+    },
+    {
+      "rank": 404,
+      "wordform": "difícil",
+      "count": 104985
+    },
+    {
+      "rank": 405,
+      "wordform": "aunque",
+      "count": 104655
+    },
+    {
+      "rank": 406,
+      "wordform": "hubiera",
+      "count": 104473
+    },
+    {
+      "rank": 407,
+      "wordform": "primer",
+      "count": 104138
+    },
+    {
+      "rank": 408,
+      "wordform": "coche",
+      "count": 103946
+    },
+    {
+      "rank": 409,
+      "wordform": "hago",
+      "count": 103901
+    },
+    {
+      "rank": 410,
+      "wordform": "clase",
+      "count": 103827
+    },
+    {
+      "rank": 411,
+      "wordform": "cuatro",
+      "count": 103805
+    },
+    {
+      "rank": 412,
+      "wordform": "mas",
+      "count": 103445
+    },
+    {
+      "rank": 413,
+      "wordform": "dices",
+      "count": 103279
+    },
+    {
+      "rank": 414,
+      "wordform": "pequeño",
+      "count": 103016
+    },
+    {
+      "rank": 415,
+      "wordform": "llama",
+      "count": 102848
+    },
+    {
+      "rank": 416,
+      "wordform": "toma",
+      "count": 102733
+    },
+    {
+      "rank": 417,
+      "wordform": "hiciste",
+      "count": 102722
+    },
+    {
+      "rank": 418,
+      "wordform": "allá",
+      "count": 102642
+    },
+    {
+      "rank": 419,
+      "wordform": "última",
+      "count": 102333
+    },
+    {
+      "rank": 420,
+      "wordform": "arriba",
+      "count": 102254
+    },
+    {
+      "rank": 421,
+      "wordform": "tierra",
+      "count": 102197
+    },
+    {
+      "rank": 422,
+      "wordform": "guerra",
+      "count": 101887
+    },
+    {
+      "rank": 423,
+      "wordform": "pensar",
+      "count": 101695
+    },
+    {
+      "rank": 424,
+      "wordform": "pueda",
+      "count": 101487
+    },
+    {
+      "rank": 425,
+      "wordform": "igual",
+      "count": 101272
+    },
+    {
+      "rank": 426,
+      "wordform": "loco",
+      "count": 100021
+    },
+    {
+      "rank": 427,
+      "wordform": "sangre",
+      "count": 99844
+    },
+    {
+      "rank": 428,
+      "wordform": "mujeres",
+      "count": 99536
+    },
+    {
+      "rank": 429,
+      "wordform": "vuelta",
+      "count": 99529
+    },
+    {
+      "rank": 430,
+      "wordform": "fui",
+      "count": 99366
+    },
+    {
+      "rank": 431,
+      "wordform": "trabajar",
+      "count": 99262
+    },
+    {
+      "rank": 432,
+      "wordform": "tenido",
+      "count": 99237
+    },
+    {
+      "rank": 433,
+      "wordform": "juego",
+      "count": 99041
+    },
+    {
+      "rank": 434,
+      "wordform": "deberías",
+      "count": 98960
+    },
+    {
+      "rank": 435,
+      "wordform": "cuerpo",
+      "count": 98410
+    },
+    {
+      "rank": 436,
+      "wordform": "e",
+      "count": 96622
+    },
+    {
+      "rank": 437,
+      "wordform": "algunas",
+      "count": 96075
+    },
+    {
+      "rank": 438,
+      "wordform": "entrar",
+      "count": 95899
+    },
+    {
+      "rank": 439,
+      "wordform": "cree",
+      "count": 95859
+    },
+    {
+      "rank": 440,
+      "wordform": "podía",
+      "count": 95527
+    },
+    {
+      "rank": 441,
+      "wordform": "debemos",
+      "count": 95445
+    },
+    {
+      "rank": 442,
+      "wordform": "oportunidad",
+      "count": 95375
+    },
+    {
+      "rank": 443,
+      "wordform": "teléfono",
+      "count": 95015
+    },
+    {
+      "rank": 444,
+      "wordform": "necesitamos",
+      "count": 94964
+    },
+    {
+      "rank": 445,
+      "wordform": "final",
+      "count": 94883
+    },
+    {
+      "rank": 446,
+      "wordform": "listo",
+      "count": 94769
+    },
+    {
+      "rank": 447,
+      "wordform": "fiesta",
+      "count": 94739
+    },
+    {
+      "rank": 448,
+      "wordform": "muchos",
+      "count": 94250
+    },
+    {
+      "rank": 449,
+      "wordform": "estabas",
+      "count": 94097
+    },
+    {
+      "rank": 450,
+      "wordform": "quieren",
+      "count": 94018
+    },
+    {
+      "rank": 451,
+      "wordform": "vete",
+      "count": 93782
+    },
+    {
+      "rank": 452,
+      "wordform": "auto",
+      "count": 93654
+    },
+    {
+      "rank": 453,
+      "wordform": "dar",
+      "count": 92706
+    },
+    {
+      "rank": 454,
+      "wordform": "vivir",
+      "count": 92629
+    },
+    {
+      "rank": 455,
+      "wordform": "posible",
+      "count": 92449
+    },
+    {
+      "rank": 456,
+      "wordform": "ok",
+      "count": 92398
+    },
+    {
+      "rank": 457,
+      "wordform": "hermana",
+      "count": 92291
+    },
+    {
+      "rank": 458,
+      "wordform": "número",
+      "count": 92183
+    },
+    {
+      "rank": 459,
+      "wordform": "meses",
+      "count": 92062
+    },
+    {
+      "rank": 460,
+      "wordform": "exactamente",
+      "count": 91598
+    },
+    {
+      "rank": 461,
+      "wordform": "culpa",
+      "count": 91506
+    },
+    {
+      "rank": 462,
+      "wordform": "abajo",
+      "count": 91298
+    },
+    {
+      "rank": 463,
+      "wordform": "escuela",
+      "count": 90725
+    },
+    {
+      "rank": 464,
+      "wordform": "ido",
+      "count": 90670
+    },
+    {
+      "rank": 465,
+      "wordform": "fuerte",
+      "count": 90226
+    },
+    {
+      "rank": 466,
+      "wordform": "diciendo",
+      "count": 90048
+    },
+    {
+      "rank": 467,
+      "wordform": "habla",
+      "count": 90023
+    },
+    {
+      "rank": 468,
+      "wordform": "esté",
+      "count": 89826
+    },
+    {
+      "rank": 469,
+      "wordform": "ello",
+      "count": 89741
+    },
+    {
+      "rank": 470,
+      "wordform": "pregunta",
+      "count": 89617
+    },
+    {
+      "rank": 471,
+      "wordform": "chicas",
+      "count": 89467
+    },
+    {
+      "rank": 472,
+      "wordform": "eran",
+      "count": 89418
+    },
+    {
+      "rank": 473,
+      "wordform": "unas",
+      "count": 89043
+    },
+    {
+      "rank": 474,
+      "wordform": "pasando",
+      "count": 88887
+    },
+    {
+      "rank": 475,
+      "wordform": "atrás",
+      "count": 88877
+    },
+    {
+      "rank": 476,
+      "wordform": "malo",
+      "count": 88555
+    },
+    {
+      "rank": 477,
+      "wordform": "capitán",
+      "count": 88550
+    },
+    {
+      "rank": 478,
+      "wordform": "sra.",
+      "count": 88400
+    },
+    {
+      "rank": 479,
+      "wordform": "bebé",
+      "count": 88307
+    },
+    {
+      "rank": 480,
+      "wordform": "segundo",
+      "count": 88232
+    },
+    {
+      "rank": 481,
+      "wordform": "sabemos",
+      "count": 87714
+    },
+    {
+      "rank": 482,
+      "wordform": "mayor",
+      "count": 87707
+    },
+    {
+      "rank": 483,
+      "wordform": "comida",
+      "count": 87661
+    },
+    {
+      "rank": 484,
+      "wordform": "morir",
+      "count": 87614
+    },
+    {
+      "rank": 485,
+      "wordform": "conozco",
+      "count": 87429
+    },
+    {
+      "rank": 486,
+      "wordform": "dame",
+      "count": 87200
+    },
+    {
+      "rank": 487,
+      "wordform": "fácil",
+      "count": 87099
+    },
+    {
+      "rank": 488,
+      "wordform": "comer",
+      "count": 86671
+    },
+    {
+      "rank": 489,
+      "wordform": "vino",
+      "count": 86406
+    },
+    {
+      "rank": 490,
+      "wordform": "lista",
+      "count": 86033
+    },
+    {
+      "rank": 491,
+      "wordform": "haga",
+      "count": 85884
+    },
+    {
+      "rank": 492,
+      "wordform": "necesitas",
+      "count": 85706
+    },
+    {
+      "rank": 493,
+      "wordform": "hijos",
+      "count": 85020
+    },
+    {
+      "rank": 494,
+      "wordform": "probablemente",
+      "count": 84911
+    },
+    {
+      "rank": 495,
+      "wordform": "padres",
+      "count": 84855
+    },
+    {
+      "rank": 496,
+      "wordform": "habitación",
+      "count": 84704
+    },
+    {
+      "rank": 497,
+      "wordform": "creer",
+      "count": 84624
+    },
+    {
+      "rank": 498,
+      "wordform": "pensando",
+      "count": 84438
+    },
+    {
+      "rank": 499,
+      "wordform": "fueron",
+      "count": 84181
+    },
+    {
+      "rank": 500,
+      "wordform": "dime",
+      "count": 84079
+    }
+  ]
+}

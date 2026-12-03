@@ -1,0 +1,2506 @@
+{
+  "language": "ja",
+  "source_id": "frequencywords-2016-ja",
+  "items": [
+    {
+      "rank": 1,
+      "wordform": "い",
+      "count": 562128
+    },
+    {
+      "rank": 2,
+      "wordform": "の",
+      "count": 528682
+    },
+    {
+      "rank": 3,
+      "wordform": "は",
+      "count": 454150
+    },
+    {
+      "rank": 4,
+      "wordform": "て",
+      "count": 435936
+    },
+    {
+      "rank": 5,
+      "wordform": "た",
+      "count": 412308
+    },
+    {
+      "rank": 6,
+      "wordform": "に",
+      "count": 400494
+    },
+    {
+      "rank": 7,
+      "wordform": "な",
+      "count": 387456
+    },
+    {
+      "rank": 8,
+      "wordform": "を",
+      "count": 354736
+    },
+    {
+      "rank": 9,
+      "wordform": "る",
+      "count": 339479
+    },
+    {
+      "rank": 10,
+      "wordform": "だ",
+      "count": 329627
+    },
+    {
+      "rank": 11,
+      "wordform": "が",
+      "count": 304201
+    },
+    {
+      "rank": 12,
+      "wordform": "で",
+      "count": 271809
+    },
+    {
+      "rank": 13,
+      "wordform": "し",
+      "count": 252746
+    },
+    {
+      "rank": 14,
+      "wordform": "っ",
+      "count": 250279
+    },
+    {
+      "rank": 15,
+      "wordform": "か",
+      "count": 177003
+    },
+    {
+      "rank": 16,
+      "wordform": "と",
+      "count": 168462
+    },
+    {
+      "rank": 17,
+      "wordform": "も",
+      "count": 143094
+    },
+    {
+      "rank": 18,
+      "wordform": "ん",
+      "count": 135029
+    },
+    {
+      "rank": 19,
+      "wordform": "す",
+      "count": 132461
+    },
+    {
+      "rank": 20,
+      "wordform": "よ",
+      "count": 130575
+    },
+    {
+      "rank": 21,
+      "wordform": "う",
+      "count": 100377
+    },
+    {
+      "rank": 22,
+      "wordform": "ま",
+      "count": 92194
+    },
+    {
+      "rank": 23,
+      "wordform": "私",
+      "count": 82967
+    },
+    {
+      "rank": 24,
+      "wordform": "ら",
+      "count": 82820
+    },
+    {
+      "rank": 25,
+      "wordform": "く",
+      "count": 80816
+    },
+    {
+      "rank": 26,
+      "wordform": "何",
+      "count": 76935
+    },
+    {
+      "rank": 27,
+      "wordform": "わ",
+      "count": 68888
+    },
+    {
+      "rank": 28,
+      "wordform": "から",
+      "count": 68312
+    },
+    {
+      "rank": 29,
+      "wordform": "あ",
+      "count": 60859
+    },
+    {
+      "rank": 30,
+      "wordform": "れ",
+      "count": 59474
+    },
+    {
+      "rank": 31,
+      "wordform": "ね",
+      "count": 56704
+    },
+    {
+      "rank": 32,
+      "wordform": "する",
+      "count": 54126
+    },
+    {
+      "rank": 33,
+      "wordform": "それ",
+      "count": 53763
+    },
+    {
+      "rank": 34,
+      "wordform": "彼",
+      "count": 53454
+    },
+    {
+      "rank": 35,
+      "wordform": "さ",
+      "count": 52641
+    },
+    {
+      "rank": 36,
+      "wordform": "ろ",
+      "count": 50908
+    },
+    {
+      "rank": 37,
+      "wordform": "こと",
+      "count": 50409
+    },
+    {
+      "rank": 38,
+      "wordform": "そう",
+      "count": 46126
+    },
+    {
+      "rank": 39,
+      "wordform": "あなた",
+      "count": 45798
+    },
+    {
+      "rank": 40,
+      "wordform": "お",
+      "count": 42361
+    },
+    {
+      "rank": 41,
+      "wordform": "どう",
+      "count": 42338
+    },
+    {
+      "rank": 42,
+      "wordform": "君",
+      "count": 41605
+    },
+    {
+      "rank": 43,
+      "wordform": "せ",
+      "count": 40335
+    },
+    {
+      "rank": 44,
+      "wordform": "言",
+      "count": 39937
+    },
+    {
+      "rank": 45,
+      "wordform": "俺",
+      "count": 38583
+    },
+    {
+      "rank": 46,
+      "wordform": "や",
+      "count": 38289
+    },
+    {
+      "rank": 47,
+      "wordform": "じゃ",
+      "count": 35043
+    },
+    {
+      "rank": 48,
+      "wordform": "り",
+      "count": 34389
+    },
+    {
+      "rank": 49,
+      "wordform": "かっ",
+      "count": 34205
+    },
+    {
+      "rank": 50,
+      "wordform": "行",
+      "count": 33434
+    },
+    {
+      "rank": 51,
+      "wordform": "よう",
+      "count": 32440
+    },
+    {
+      "rank": 52,
+      "wordform": "くれ",
+      "count": 30263
+    },
+    {
+      "rank": 53,
+      "wordform": "これ",
+      "count": 30212
+    },
+    {
+      "rank": 54,
+      "wordform": "この",
+      "count": 29245
+    },
+    {
+      "rank": 55,
+      "wordform": "事",
+      "count": 28067
+    },
+    {
+      "rank": 56,
+      "wordform": "ここ",
+      "count": 27715
+    },
+    {
+      "rank": 57,
+      "wordform": "人",
+      "count": 26994
+    },
+    {
+      "rank": 58,
+      "wordform": "知",
+      "count": 26928
+    },
+    {
+      "rank": 59,
+      "wordform": "き",
+      "count": 26748
+    },
+    {
+      "rank": 60,
+      "wordform": "ば",
+      "count": 26411
+    },
+    {
+      "rank": 61,
+      "wordform": "その",
+      "count": 26334
+    },
+    {
+      "rank": 62,
+      "wordform": "誰",
+      "count": 26180
+    },
+    {
+      "rank": 63,
+      "wordform": "彼女",
+      "count": 26034
+    },
+    {
+      "rank": 64,
+      "wordform": "思",
+      "count": 25686
+    },
+    {
+      "rank": 65,
+      "wordform": "見",
+      "count": 25395
+    },
+    {
+      "rank": 66,
+      "wordform": "って",
+      "count": 25300
+    },
+    {
+      "rank": 67,
+      "wordform": "お前",
+      "count": 24854
+    },
+    {
+      "rank": 68,
+      "wordform": "話",
+      "count": 24173
+    },
+    {
+      "rank": 69,
+      "wordform": "だっ",
+      "count": 23764
+    },
+    {
+      "rank": 70,
+      "wordform": "つ",
+      "count": 23687
+    },
+    {
+      "rank": 71,
+      "wordform": "ぞ",
+      "count": 23066
+    },
+    {
+      "rank": 72,
+      "wordform": "さん",
+      "count": 22435
+    },
+    {
+      "rank": 73,
+      "wordform": "もう",
+      "count": 21135
+    },
+    {
+      "rank": 74,
+      "wordform": "来",
+      "count": 19688
+    },
+    {
+      "rank": 75,
+      "wordform": "僕",
+      "count": 19452
+    },
+    {
+      "rank": 76,
+      "wordform": "しょ",
+      "count": 19242
+    },
+    {
+      "rank": 77,
+      "wordform": "でき",
+      "count": 19106
+    },
+    {
+      "rank": 78,
+      "wordform": "だけ",
+      "count": 19103
+    },
+    {
+      "rank": 79,
+      "wordform": "なら",
+      "count": 19035
+    },
+    {
+      "rank": 80,
+      "wordform": "者",
+      "count": 18932
+    },
+    {
+      "rank": 81,
+      "wordform": "わか",
+      "count": 18316
+    },
+    {
+      "rank": 82,
+      "wordform": "今",
+      "count": 18255
+    },
+    {
+      "rank": 83,
+      "wordform": "分か",
+      "count": 18185
+    },
+    {
+      "rank": 84,
+      "wordform": "たち",
+      "count": 16613
+    },
+    {
+      "rank": 85,
+      "wordform": "聞",
+      "count": 15699
+    },
+    {
+      "rank": 86,
+      "wordform": "出",
+      "count": 15627
+    },
+    {
+      "rank": 87,
+      "wordform": "まで",
+      "count": 15275
+    },
+    {
+      "rank": 88,
+      "wordform": "けど",
+      "count": 15216
+    },
+    {
+      "rank": 89,
+      "wordform": "どこ",
+      "count": 15194
+    },
+    {
+      "rank": 90,
+      "wordform": "られ",
+      "count": 15111
+    },
+    {
+      "rank": 91,
+      "wordform": "死",
+      "count": 14939
+    },
+    {
+      "rank": 92,
+      "wordform": "へ",
+      "count": 14786
+    },
+    {
+      "rank": 93,
+      "wordform": "時",
+      "count": 14578
+    },
+    {
+      "rank": 94,
+      "wordform": "殺",
+      "count": 14426
+    },
+    {
+      "rank": 95,
+      "wordform": "達",
+      "count": 14339
+    },
+    {
+      "rank": 96,
+      "wordform": "ああ",
+      "count": 13932
+    },
+    {
+      "rank": 97,
+      "wordform": "前",
+      "count": 13797
+    },
+    {
+      "rank": 98,
+      "wordform": "中",
+      "count": 13659
+    },
+    {
+      "rank": 99,
+      "wordform": "必要",
+      "count": 12693
+    },
+    {
+      "rank": 100,
+      "wordform": "み",
+      "count": 12684
+    },
+    {
+      "rank": 101,
+      "wordform": "ため",
+      "count": 12595
+    },
+    {
+      "rank": 102,
+      "wordform": "もの",
+      "count": 12497
+    },
+    {
+      "rank": 103,
+      "wordform": "あの",
+      "count": 12166
+    },
+    {
+      "rank": 104,
+      "wordform": "待",
+      "count": 11991
+    },
+    {
+      "rank": 105,
+      "wordform": "奴",
+      "count": 11988
+    },
+    {
+      "rank": 106,
+      "wordform": "気",
+      "count": 11831
+    },
+    {
+      "rank": 107,
+      "wordform": "無",
+      "count": 11783
+    },
+    {
+      "rank": 108,
+      "wordform": "良",
+      "count": 11508
+    },
+    {
+      "rank": 109,
+      "wordform": "大丈夫",
+      "count": 11401
+    },
+    {
+      "rank": 110,
+      "wordform": "我々",
+      "count": 11352
+    },
+    {
+      "rank": 111,
+      "wordform": "自分",
+      "count": 11296
+    },
+    {
+      "rank": 112,
+      "wordform": "持",
+      "count": 10946
+    },
+    {
+      "rank": 113,
+      "wordform": "時間",
+      "count": 10888
+    },
+    {
+      "rank": 114,
+      "wordform": "一",
+      "count": 10740
+    },
+    {
+      "rank": 115,
+      "wordform": "なぜ",
+      "count": 10657
+    },
+    {
+      "rank": 116,
+      "wordform": "家",
+      "count": 10561
+    },
+    {
+      "rank": 117,
+      "wordform": "本当",
+      "count": 10474
+    },
+    {
+      "rank": 118,
+      "wordform": "まだ",
+      "count": 10444
+    },
+    {
+      "rank": 119,
+      "wordform": "そんな",
+      "count": 10423
+    },
+    {
+      "rank": 120,
+      "wordform": "的",
+      "count": 10057
+    },
+    {
+      "rank": 121,
+      "wordform": "む",
+      "count": 9825
+    },
+    {
+      "rank": 122,
+      "wordform": "戻",
+      "count": 9770
+    },
+    {
+      "rank": 123,
+      "wordform": "ありがとう",
+      "count": 9705
+    },
+    {
+      "rank": 124,
+      "wordform": "いや",
+      "count": 9671
+    },
+    {
+      "rank": 125,
+      "wordform": "男",
+      "count": 9654
+    },
+    {
+      "rank": 126,
+      "wordform": "考え",
+      "count": 9648
+    },
+    {
+      "rank": 127,
+      "wordform": "会",
+      "count": 9621
+    },
+    {
+      "rank": 128,
+      "wordform": "年",
+      "count": 9446
+    },
+    {
+      "rank": 129,
+      "wordform": "日",
+      "count": 9285
+    },
+    {
+      "rank": 130,
+      "wordform": "方",
+      "count": 9115
+    },
+    {
+      "rank": 131,
+      "wordform": "そして",
+      "count": 8980
+    },
+    {
+      "rank": 132,
+      "wordform": "仕事",
+      "count": 8928
+    },
+    {
+      "rank": 133,
+      "wordform": "手",
+      "count": 8878
+    },
+    {
+      "rank": 134,
+      "wordform": "見つけ",
+      "count": 8859
+    },
+    {
+      "rank": 135,
+      "wordform": "ちょっと",
+      "count": 8806
+    },
+    {
+      "rank": 136,
+      "wordform": "じ",
+      "count": 8802
+    },
+    {
+      "rank": 137,
+      "wordform": "いつ",
+      "count": 8800
+    },
+    {
+      "rank": 138,
+      "wordform": "出来",
+      "count": 8744
+    },
+    {
+      "rank": 139,
+      "wordform": "違",
+      "count": 8579
+    },
+    {
+      "rank": 140,
+      "wordform": "後",
+      "count": 8340
+    },
+    {
+      "rank": 141,
+      "wordform": "他",
+      "count": 8258
+    },
+    {
+      "rank": 142,
+      "wordform": "そこ",
+      "count": 8208
+    },
+    {
+      "rank": 143,
+      "wordform": "一緒",
+      "count": 8202
+    },
+    {
+      "rank": 144,
+      "wordform": "電話",
+      "count": 8164
+    },
+    {
+      "rank": 145,
+      "wordform": "すぐ",
+      "count": 7892
+    },
+    {
+      "rank": 146,
+      "wordform": "悪",
+      "count": 7746
+    },
+    {
+      "rank": 147,
+      "wordform": "なさ",
+      "count": 7733
+    },
+    {
+      "rank": 148,
+      "wordform": "入",
+      "count": 7720
+    },
+    {
+      "rank": 149,
+      "wordform": "助け",
+      "count": 7672
+    },
+    {
+      "rank": 150,
+      "wordform": "ええ",
+      "count": 7566
+    },
+    {
+      "rank": 151,
+      "wordform": "なんて",
+      "count": 7530
+    },
+    {
+      "rank": 152,
+      "wordform": "目",
+      "count": 7390
+    },
+    {
+      "rank": 153,
+      "wordform": "所",
+      "count": 7350
+    },
+    {
+      "rank": 154,
+      "wordform": "やめ",
+      "count": 7342
+    },
+    {
+      "rank": 155,
+      "wordform": "車",
+      "count": 7186
+    },
+    {
+      "rank": 156,
+      "wordform": "居",
+      "count": 7140
+    },
+    {
+      "rank": 157,
+      "wordform": "分",
+      "count": 7074
+    },
+    {
+      "rank": 158,
+      "wordform": "なん",
+      "count": 7020
+    },
+    {
+      "rank": 159,
+      "wordform": "みたい",
+      "count": 6966
+    },
+    {
+      "rank": 160,
+      "wordform": "より",
+      "count": 6902
+    },
+    {
+      "rank": 161,
+      "wordform": "様",
+      "count": 6740
+    },
+    {
+      "rank": 162,
+      "wordform": "あんた",
+      "count": 6688
+    },
+    {
+      "rank": 163,
+      "wordform": "こ",
+      "count": 6637
+    },
+    {
+      "rank": 164,
+      "wordform": "また",
+      "count": 6628
+    },
+    {
+      "rank": 165,
+      "wordform": "場所",
+      "count": 6587
+    },
+    {
+      "rank": 166,
+      "wordform": "みんな",
+      "count": 6576
+    },
+    {
+      "rank": 167,
+      "wordform": "父",
+      "count": 6561
+    },
+    {
+      "rank": 168,
+      "wordform": "度",
+      "count": 6535
+    },
+    {
+      "rank": 169,
+      "wordform": "べ",
+      "count": 6525
+    },
+    {
+      "rank": 170,
+      "wordform": "欲し",
+      "count": 6444
+    },
+    {
+      "rank": 171,
+      "wordform": "同じ",
+      "count": 6368
+    },
+    {
+      "rank": 172,
+      "wordform": "金",
+      "count": 6319
+    },
+    {
+      "rank": 173,
+      "wordform": "しろ",
+      "count": 6273
+    },
+    {
+      "rank": 174,
+      "wordform": "問題",
+      "count": 6257
+    },
+    {
+      "rank": 175,
+      "wordform": "こんな",
+      "count": 6230
+    },
+    {
+      "rank": 176,
+      "wordform": "おい",
+      "count": 6213
+    },
+    {
+      "rank": 177,
+      "wordform": "え",
+      "count": 6213
+    },
+    {
+      "rank": 178,
+      "wordform": "子供",
+      "count": 6200
+    },
+    {
+      "rank": 179,
+      "wordform": "愛",
+      "count": 5894
+    },
+    {
+      "rank": 180,
+      "wordform": "名前",
+      "count": 5803
+    },
+    {
+      "rank": 181,
+      "wordform": "帰",
+      "count": 5741
+    },
+    {
+      "rank": 182,
+      "wordform": "子",
+      "count": 5683
+    },
+    {
+      "rank": 183,
+      "wordform": "もし",
+      "count": 5650
+    },
+    {
+      "rank": 184,
+      "wordform": "ただ",
+      "count": 5645
+    },
+    {
+      "rank": 185,
+      "wordform": "はず",
+      "count": 5634
+    },
+    {
+      "rank": 186,
+      "wordform": "信",
+      "count": 5617
+    },
+    {
+      "rank": 187,
+      "wordform": "全て",
+      "count": 5594
+    },
+    {
+      "rank": 188,
+      "wordform": "けれ",
+      "count": 5491
+    },
+    {
+      "rank": 189,
+      "wordform": "好き",
+      "count": 5463
+    },
+    {
+      "rank": 190,
+      "wordform": "ご",
+      "count": 5433
+    },
+    {
+      "rank": 191,
+      "wordform": "使",
+      "count": 5432
+    },
+    {
+      "rank": 192,
+      "wordform": "少し",
+      "count": 5421
+    },
+    {
+      "rank": 193,
+      "wordform": "くださ",
+      "count": 5409
+    },
+    {
+      "rank": 194,
+      "wordform": "さあ",
+      "count": 5327
+    },
+    {
+      "rank": 195,
+      "wordform": "見え",
+      "count": 5300
+    },
+    {
+      "rank": 196,
+      "wordform": "通り",
+      "count": 5246
+    },
+    {
+      "rank": 197,
+      "wordform": "教え",
+      "count": 5243
+    },
+    {
+      "rank": 198,
+      "wordform": "皆",
+      "count": 5238
+    },
+    {
+      "rank": 199,
+      "wordform": "ー",
+      "count": 5236
+    },
+    {
+      "rank": 200,
+      "wordform": "為",
+      "count": 5147
+    },
+    {
+      "rank": 201,
+      "wordform": "入れ",
+      "count": 5143
+    },
+    {
+      "rank": 202,
+      "wordform": "よく",
+      "count": 5122
+    },
+    {
+      "rank": 203,
+      "wordform": "つもり",
+      "count": 5097
+    },
+    {
+      "rank": 204,
+      "wordform": "来る",
+      "count": 5094
+    },
+    {
+      "rank": 205,
+      "wordform": "早",
+      "count": 5094
+    },
+    {
+      "rank": 206,
+      "wordform": "探",
+      "count": 5069
+    },
+    {
+      "rank": 207,
+      "wordform": "物",
+      "count": 5007
+    },
+    {
+      "rank": 208,
+      "wordform": "人間",
+      "count": 5004
+    },
+    {
+      "rank": 209,
+      "wordform": "ダメ",
+      "count": 4980
+    },
+    {
+      "rank": 210,
+      "wordform": "パパ",
+      "count": 4973
+    },
+    {
+      "rank": 211,
+      "wordform": "世界",
+      "count": 4964
+    },
+    {
+      "rank": 212,
+      "wordform": "上",
+      "count": 4933
+    },
+    {
+      "rank": 213,
+      "wordform": "どんな",
+      "count": 4916
+    },
+    {
+      "rank": 214,
+      "wordform": "もっと",
+      "count": 4852
+    },
+    {
+      "rank": 215,
+      "wordform": "ママ",
+      "count": 4845
+    },
+    {
+      "rank": 216,
+      "wordform": "頼",
+      "count": 4839
+    },
+    {
+      "rank": 217,
+      "wordform": "ちゃ",
+      "count": 4756
+    },
+    {
+      "rank": 218,
+      "wordform": "l",
+      "count": 4733
+    },
+    {
+      "rank": 219,
+      "wordform": "行け",
+      "count": 4731
+    },
+    {
+      "rank": 220,
+      "wordform": "よし",
+      "count": 4722
+    },
+    {
+      "rank": 221,
+      "wordform": "女",
+      "count": 4680
+    },
+    {
+      "rank": 222,
+      "wordform": "止め",
+      "count": 4672
+    },
+    {
+      "rank": 223,
+      "wordform": "呼",
+      "count": 4671
+    },
+    {
+      "rank": 224,
+      "wordform": "警察",
+      "count": 4662
+    },
+    {
+      "rank": 225,
+      "wordform": "心配",
+      "count": 4624
+    },
+    {
+      "rank": 226,
+      "wordform": "ぜ",
+      "count": 4552
+    },
+    {
+      "rank": 227,
+      "wordform": "ぬ",
+      "count": 4540
+    },
+    {
+      "rank": 228,
+      "wordform": "願",
+      "count": 4501
+    },
+    {
+      "rank": 229,
+      "wordform": "今日",
+      "count": 4499
+    },
+    {
+      "rank": 230,
+      "wordform": "逃げ",
+      "count": 4490
+    },
+    {
+      "rank": 231,
+      "wordform": "官",
+      "count": 4463
+    },
+    {
+      "rank": 232,
+      "wordform": "ところ",
+      "count": 4421
+    },
+    {
+      "rank": 233,
+      "wordform": "こっち",
+      "count": 4412
+    },
+    {
+      "rank": 234,
+      "wordform": "関係",
+      "count": 4403
+    },
+    {
+      "rank": 235,
+      "wordform": "生き",
+      "count": 4383
+    },
+    {
+      "rank": 236,
+      "wordform": "すべて",
+      "count": 4376
+    },
+    {
+      "rank": 237,
+      "wordform": "家族",
+      "count": 4356
+    },
+    {
+      "rank": 238,
+      "wordform": "連れ",
+      "count": 4339
+    },
+    {
+      "rank": 239,
+      "wordform": "撃",
+      "count": 4298
+    },
+    {
+      "rank": 240,
+      "wordform": "外",
+      "count": 4285
+    },
+    {
+      "rank": 241,
+      "wordform": "ごめん",
+      "count": 4273
+    },
+    {
+      "rank": 242,
+      "wordform": "母",
+      "count": 4242
+    },
+    {
+      "rank": 243,
+      "wordform": "起き",
+      "count": 4233
+    },
+    {
+      "rank": 244,
+      "wordform": "いいえ",
+      "count": 4177
+    },
+    {
+      "rank": 245,
+      "wordform": "神",
+      "count": 4146
+    },
+    {
+      "rank": 246,
+      "wordform": "力",
+      "count": 4123
+    },
+    {
+      "rank": 247,
+      "wordform": "しま",
+      "count": 4119
+    },
+    {
+      "rank": 248,
+      "wordform": "ず",
+      "count": 4114
+    },
+    {
+      "rank": 249,
+      "wordform": "じゃあ",
+      "count": 4113
+    },
+    {
+      "rank": 250,
+      "wordform": "捜査",
+      "count": 4108
+    },
+    {
+      "rank": 251,
+      "wordform": "あれ",
+      "count": 4064
+    },
+    {
+      "rank": 252,
+      "wordform": "忘れ",
+      "count": 4041
+    },
+    {
+      "rank": 253,
+      "wordform": "意味",
+      "count": 4037
+    },
+    {
+      "rank": 254,
+      "wordform": "しかし",
+      "count": 4020
+    },
+    {
+      "rank": 255,
+      "wordform": "最後",
+      "count": 4004
+    },
+    {
+      "rank": 256,
+      "wordform": "くる",
+      "count": 3995
+    },
+    {
+      "rank": 257,
+      "wordform": "息子",
+      "count": 3989
+    },
+    {
+      "rank": 258,
+      "wordform": "きゃ",
+      "count": 3976
+    },
+    {
+      "rank": 259,
+      "wordform": "娘",
+      "count": 3963
+    },
+    {
+      "rank": 260,
+      "wordform": "次",
+      "count": 3915
+    },
+    {
+      "rank": 261,
+      "wordform": "取",
+      "count": 3906
+    },
+    {
+      "rank": 262,
+      "wordform": "ねえ",
+      "count": 3876
+    },
+    {
+      "rank": 263,
+      "wordform": "間",
+      "count": 3848
+    },
+    {
+      "rank": 264,
+      "wordform": "終わ",
+      "count": 3828
+    },
+    {
+      "rank": 265,
+      "wordform": "殺人",
+      "count": 3796
+    },
+    {
+      "rank": 266,
+      "wordform": "しれ",
+      "count": 3789
+    },
+    {
+      "rank": 267,
+      "wordform": "書",
+      "count": 3781
+    },
+    {
+      "rank": 268,
+      "wordform": "つけ",
+      "count": 3779
+    },
+    {
+      "rank": 269,
+      "wordform": "全部",
+      "count": 3777
+    },
+    {
+      "rank": 270,
+      "wordform": "情報",
+      "count": 3775
+    },
+    {
+      "rank": 271,
+      "wordform": "起こ",
+      "count": 3768
+    },
+    {
+      "rank": 272,
+      "wordform": "作",
+      "count": 3747
+    },
+    {
+      "rank": 273,
+      "wordform": "頭",
+      "count": 3727
+    },
+    {
+      "rank": 274,
+      "wordform": "銃",
+      "count": 3720
+    },
+    {
+      "rank": 275,
+      "wordform": "事件",
+      "count": 3710
+    },
+    {
+      "rank": 276,
+      "wordform": "調べ",
+      "count": 3692
+    },
+    {
+      "rank": 277,
+      "wordform": "理由",
+      "count": 3661
+    },
+    {
+      "rank": 278,
+      "wordform": "もちろん",
+      "count": 3625
+    },
+    {
+      "rank": 279,
+      "wordform": "もら",
+      "count": 3601
+    },
+    {
+      "rank": 280,
+      "wordform": "ジョン",
+      "count": 3597
+    },
+    {
+      "rank": 281,
+      "wordform": "数",
+      "count": 3594
+    },
+    {
+      "rank": 282,
+      "wordform": "準備",
+      "count": 3590
+    },
+    {
+      "rank": 283,
+      "wordform": "とても",
+      "count": 3570
+    },
+    {
+      "rank": 284,
+      "wordform": "うん",
+      "count": 3563
+    },
+    {
+      "rank": 285,
+      "wordform": "しか",
+      "count": 3540
+    },
+    {
+      "rank": 286,
+      "wordform": "連絡",
+      "count": 3539
+    },
+    {
+      "rank": 287,
+      "wordform": "残",
+      "count": 3539
+    },
+    {
+      "rank": 288,
+      "wordform": "別",
+      "count": 3521
+    },
+    {
+      "rank": 289,
+      "wordform": "心",
+      "count": 3510
+    },
+    {
+      "rank": 290,
+      "wordform": "一人",
+      "count": 3483
+    },
+    {
+      "rank": 291,
+      "wordform": "以上",
+      "count": 3483
+    },
+    {
+      "rank": 292,
+      "wordform": "長",
+      "count": 3477
+    },
+    {
+      "rank": 293,
+      "wordform": "ずっと",
+      "count": 3461
+    },
+    {
+      "rank": 294,
+      "wordform": "回",
+      "count": 3447
+    },
+    {
+      "rank": 295,
+      "wordform": "部屋",
+      "count": 3437
+    },
+    {
+      "rank": 296,
+      "wordform": "下さ",
+      "count": 3422
+    },
+    {
+      "rank": 297,
+      "wordform": "守",
+      "count": 3417
+    },
+    {
+      "rank": 298,
+      "wordform": "見せ",
+      "count": 3414
+    },
+    {
+      "rank": 299,
+      "wordform": "始め",
+      "count": 3408
+    },
+    {
+      "rank": 300,
+      "wordform": "丶",
+      "count": 3389
+    },
+    {
+      "rank": 301,
+      "wordform": "人生",
+      "count": 3380
+    },
+    {
+      "rank": 302,
+      "wordform": "危険",
+      "count": 3380
+    },
+    {
+      "rank": 303,
+      "wordform": "続け",
+      "count": 3355
+    },
+    {
+      "rank": 304,
+      "wordform": "覚え",
+      "count": 3354
+    },
+    {
+      "rank": 305,
+      "wordform": "女性",
+      "count": 3341
+    },
+    {
+      "rank": 306,
+      "wordform": "すれ",
+      "count": 3332
+    },
+    {
+      "rank": 307,
+      "wordform": "ぶ",
+      "count": 3330
+    },
+    {
+      "rank": 308,
+      "wordform": "安全",
+      "count": 3317
+    },
+    {
+      "rank": 309,
+      "wordform": "こう",
+      "count": 3304
+    },
+    {
+      "rank": 310,
+      "wordform": "貴方",
+      "count": 3265
+    },
+    {
+      "rank": 311,
+      "wordform": "急",
+      "count": 3262
+    },
+    {
+      "rank": 312,
+      "wordform": "新し",
+      "count": 3257
+    },
+    {
+      "rank": 313,
+      "wordform": "最初",
+      "count": 3242
+    },
+    {
+      "rank": 314,
+      "wordform": "万",
+      "count": 3231
+    },
+    {
+      "rank": 315,
+      "wordform": "約束",
+      "count": 3231
+    },
+    {
+      "rank": 316,
+      "wordform": "なに",
+      "count": 3225
+    },
+    {
+      "rank": 317,
+      "wordform": "ドル",
+      "count": 3188
+    },
+    {
+      "rank": 318,
+      "wordform": "結婚",
+      "count": 3153
+    },
+    {
+      "rank": 319,
+      "wordform": "飲",
+      "count": 3135
+    },
+    {
+      "rank": 320,
+      "wordform": "下",
+      "count": 3132
+    },
+    {
+      "rank": 321,
+      "wordform": "方法",
+      "count": 3124
+    },
+    {
+      "rank": 322,
+      "wordform": "得",
+      "count": 3115
+    },
+    {
+      "rank": 323,
+      "wordform": "二",
+      "count": 3114
+    },
+    {
+      "rank": 324,
+      "wordform": "わけ",
+      "count": 3076
+    },
+    {
+      "rank": 325,
+      "wordform": "友達",
+      "count": 3058
+    },
+    {
+      "rank": 326,
+      "wordform": "食べ",
+      "count": 3040
+    },
+    {
+      "rank": 327,
+      "wordform": "オレ",
+      "count": 3039
+    },
+    {
+      "rank": 328,
+      "wordform": "すぎ",
+      "count": 3030
+    },
+    {
+      "rank": 329,
+      "wordform": "すご",
+      "count": 3006
+    },
+    {
+      "rank": 330,
+      "wordform": "計画",
+      "count": 3006
+    },
+    {
+      "rank": 331,
+      "wordform": "無理",
+      "count": 3005
+    },
+    {
+      "rank": 332,
+      "wordform": "楽し",
+      "count": 2972
+    },
+    {
+      "rank": 333,
+      "wordform": "顔",
+      "count": 2969
+    },
+    {
+      "rank": 334,
+      "wordform": "仲間",
+      "count": 2958
+    },
+    {
+      "rank": 335,
+      "wordform": "送",
+      "count": 2949
+    },
+    {
+      "rank": 336,
+      "wordform": "こちら",
+      "count": 2905
+    },
+    {
+      "rank": 337,
+      "wordform": "可能",
+      "count": 2885
+    },
+    {
+      "rank": 338,
+      "wordform": "聞こえ",
+      "count": 2884
+    },
+    {
+      "rank": 339,
+      "wordform": "夜",
+      "count": 2884
+    },
+    {
+      "rank": 340,
+      "wordform": "あいつ",
+      "count": 2882
+    },
+    {
+      "rank": 341,
+      "wordform": "友人",
+      "count": 2880
+    },
+    {
+      "rank": 342,
+      "wordform": "犯人",
+      "count": 2879
+    },
+    {
+      "rank": 343,
+      "wordform": "はい",
+      "count": 2874
+    },
+    {
+      "rank": 344,
+      "wordform": "性",
+      "count": 2852
+    },
+    {
+      "rank": 345,
+      "wordform": "まあ",
+      "count": 2841
+    },
+    {
+      "rank": 346,
+      "wordform": "i",
+      "count": 2833
+    },
+    {
+      "rank": 347,
+      "wordform": "まま",
+      "count": 2832
+    },
+    {
+      "rank": 348,
+      "wordform": "先",
+      "count": 2827
+    },
+    {
+      "rank": 349,
+      "wordform": "かけ",
+      "count": 2825
+    },
+    {
+      "rank": 350,
+      "wordform": "バカ",
+      "count": 2818
+    },
+    {
+      "rank": 351,
+      "wordform": "どうぞ",
+      "count": 2811
+    },
+    {
+      "rank": 352,
+      "wordform": "いけ",
+      "count": 2790
+    },
+    {
+      "rank": 353,
+      "wordform": "せい",
+      "count": 2790
+    },
+    {
+      "rank": 354,
+      "wordform": "ほど",
+      "count": 2790
+    },
+    {
+      "rank": 355,
+      "wordform": "かしら",
+      "count": 2788
+    },
+    {
+      "rank": 356,
+      "wordform": "嘘",
+      "count": 2787
+    },
+    {
+      "rank": 357,
+      "wordform": "変わ",
+      "count": 2786
+    },
+    {
+      "rank": 358,
+      "wordform": "命",
+      "count": 2769
+    },
+    {
+      "rank": 359,
+      "wordform": "失",
+      "count": 2767
+    },
+    {
+      "rank": 360,
+      "wordform": "確認",
+      "count": 2763
+    },
+    {
+      "rank": 361,
+      "wordform": "そ",
+      "count": 2757
+    },
+    {
+      "rank": 362,
+      "wordform": "最高",
+      "count": 2750
+    },
+    {
+      "rank": 363,
+      "wordform": "あと",
+      "count": 2738
+    },
+    {
+      "rank": 364,
+      "wordform": "感じ",
+      "count": 2733
+    },
+    {
+      "rank": 365,
+      "wordform": "とき",
+      "count": 2718
+    },
+    {
+      "rank": 366,
+      "wordform": "着",
+      "count": 2717
+    },
+    {
+      "rank": 367,
+      "wordform": "動",
+      "count": 2715
+    },
+    {
+      "rank": 368,
+      "wordform": "the",
+      "count": 2699
+    },
+    {
+      "rank": 369,
+      "wordform": "け",
+      "count": 2696
+    },
+    {
+      "rank": 370,
+      "wordform": "船",
+      "count": 2694
+    },
+    {
+      "rank": 371,
+      "wordform": "ほら",
+      "count": 2676
+    },
+    {
+      "rank": 372,
+      "wordform": "機",
+      "count": 2675
+    },
+    {
+      "rank": 373,
+      "wordform": "与え",
+      "count": 2646
+    },
+    {
+      "rank": 374,
+      "wordform": "明日",
+      "count": 2643
+    },
+    {
+      "rank": 375,
+      "wordform": "全員",
+      "count": 2642
+    },
+    {
+      "rank": 376,
+      "wordform": "二人",
+      "count": 2627
+    },
+    {
+      "rank": 377,
+      "wordform": "くらい",
+      "count": 2623
+    },
+    {
+      "rank": 378,
+      "wordform": "開け",
+      "count": 2598
+    },
+    {
+      "rank": 379,
+      "wordform": "あげ",
+      "count": 2590
+    },
+    {
+      "rank": 380,
+      "wordform": "理解",
+      "count": 2587
+    },
+    {
+      "rank": 381,
+      "wordform": "質問",
+      "count": 2582
+    },
+    {
+      "rank": 382,
+      "wordform": "たら",
+      "count": 2574
+    },
+    {
+      "rank": 383,
+      "wordform": "不",
+      "count": 2572
+    },
+    {
+      "rank": 384,
+      "wordform": "確か",
+      "count": 2565
+    },
+    {
+      "rank": 385,
+      "wordform": "怖",
+      "count": 2562
+    },
+    {
+      "rank": 386,
+      "wordform": "こいつ",
+      "count": 2562
+    },
+    {
+      "rank": 387,
+      "wordform": "あぁ",
+      "count": 2551
+    },
+    {
+      "rank": 388,
+      "wordform": "離れ",
+      "count": 2526
+    },
+    {
+      "rank": 389,
+      "wordform": "どの",
+      "count": 2524
+    },
+    {
+      "rank": 390,
+      "wordform": "答え",
+      "count": 2514
+    },
+    {
+      "rank": 391,
+      "wordform": "たり",
+      "count": 2512
+    },
+    {
+      "rank": 392,
+      "wordform": "とも",
+      "count": 2502
+    },
+    {
+      "rank": 393,
+      "wordform": "置",
+      "count": 2493
+    },
+    {
+      "rank": 394,
+      "wordform": "素晴らし",
+      "count": 2484
+    },
+    {
+      "rank": 395,
+      "wordform": "今夜",
+      "count": 2475
+    },
+    {
+      "rank": 396,
+      "wordform": "言え",
+      "count": 2466
+    },
+    {
+      "rank": 397,
+      "wordform": "見つか",
+      "count": 2462
+    },
+    {
+      "rank": 398,
+      "wordform": "こそ",
+      "count": 2461
+    },
+    {
+      "rank": 399,
+      "wordform": "黙",
+      "count": 2457
+    },
+    {
+      "rank": 400,
+      "wordform": "イ",
+      "count": 2438
+    },
+    {
+      "rank": 401,
+      "wordform": "つまり",
+      "count": 2435
+    },
+    {
+      "rank": 402,
+      "wordform": "受け",
+      "count": 2433
+    },
+    {
+      "rank": 403,
+      "wordform": "you",
+      "count": 2425
+    },
+    {
+      "rank": 404,
+      "wordform": "伝え",
+      "count": 2424
+    },
+    {
+      "rank": 405,
+      "wordform": "第",
+      "count": 2418
+    },
+    {
+      "rank": 406,
+      "wordform": "クソ",
+      "count": 2417
+    },
+    {
+      "rank": 407,
+      "wordform": "感謝",
+      "count": 2417
+    },
+    {
+      "rank": 408,
+      "wordform": "ドア",
+      "count": 2414
+    },
+    {
+      "rank": 409,
+      "wordform": "用",
+      "count": 2407
+    },
+    {
+      "rank": 410,
+      "wordform": "妻",
+      "count": 2400
+    },
+    {
+      "rank": 411,
+      "wordform": "写真",
+      "count": 2396
+    },
+    {
+      "rank": 412,
+      "wordform": "街",
+      "count": 2386
+    },
+    {
+      "rank": 413,
+      "wordform": "盗",
+      "count": 2376
+    },
+    {
+      "rank": 414,
+      "wordform": "うち",
+      "count": 2369
+    },
+    {
+      "rank": 415,
+      "wordform": "本",
+      "count": 2355
+    },
+    {
+      "rank": 416,
+      "wordform": "感",
+      "count": 2350
+    },
+    {
+      "rank": 417,
+      "wordform": "渡",
+      "count": 2348
+    },
+    {
+      "rank": 418,
+      "wordform": "博士",
+      "count": 2346
+    },
+    {
+      "rank": 419,
+      "wordform": "説明",
+      "count": 2339
+    },
+    {
+      "rank": 420,
+      "wordform": "かか",
+      "count": 2338
+    },
+    {
+      "rank": 421,
+      "wordform": "証拠",
+      "count": 2332
+    },
+    {
+      "rank": 422,
+      "wordform": "うま",
+      "count": 2318
+    },
+    {
+      "rank": 423,
+      "wordform": "向か",
+      "count": 2313
+    },
+    {
+      "rank": 424,
+      "wordform": "望",
+      "count": 2310
+    },
+    {
+      "rank": 425,
+      "wordform": "乗",
+      "count": 2308
+    },
+    {
+      "rank": 426,
+      "wordform": "道",
+      "count": 2306
+    },
+    {
+      "rank": 427,
+      "wordform": "だめ",
+      "count": 2302
+    },
+    {
+      "rank": 428,
+      "wordform": "正し",
+      "count": 2300
+    },
+    {
+      "rank": 429,
+      "wordform": "寝",
+      "count": 2298
+    },
+    {
+      "rank": 430,
+      "wordform": "言葉",
+      "count": 2294
+    },
+    {
+      "rank": 431,
+      "wordform": "買",
+      "count": 2293
+    },
+    {
+      "rank": 432,
+      "wordform": "働",
+      "count": 2286
+    },
+    {
+      "rank": 433,
+      "wordform": "失礼",
+      "count": 2286
+    },
+    {
+      "rank": 434,
+      "wordform": "攻撃",
+      "count": 2280
+    },
+    {
+      "rank": 435,
+      "wordform": "夢",
+      "count": 2270
+    },
+    {
+      "rank": 436,
+      "wordform": "立",
+      "count": 2268
+    },
+    {
+      "rank": 437,
+      "wordform": "大",
+      "count": 2236
+    },
+    {
+      "rank": 438,
+      "wordform": "逮捕",
+      "count": 2226
+    },
+    {
+      "rank": 439,
+      "wordform": "歳",
+      "count": 2220
+    },
+    {
+      "rank": 440,
+      "wordform": "たぶん",
+      "count": 2219
+    },
+    {
+      "rank": 441,
+      "wordform": "名",
+      "count": 2209
+    },
+    {
+      "rank": 442,
+      "wordform": "野郎",
+      "count": 2194
+    },
+    {
+      "rank": 443,
+      "wordform": "隠",
+      "count": 2192
+    },
+    {
+      "rank": 444,
+      "wordform": "戦",
+      "count": 2191
+    },
+    {
+      "rank": 445,
+      "wordform": "座",
+      "count": 2189
+    },
+    {
+      "rank": 446,
+      "wordform": "国",
+      "count": 2188
+    },
+    {
+      "rank": 447,
+      "wordform": "終わり",
+      "count": 2185
+    },
+    {
+      "rank": 448,
+      "wordform": "強",
+      "count": 2173
+    },
+    {
+      "rank": 449,
+      "wordform": "どれ",
+      "count": 2170
+    },
+    {
+      "rank": 450,
+      "wordform": "ちゃん",
+      "count": 2163
+    },
+    {
+      "rank": 451,
+      "wordform": "件",
+      "count": 2160
+    },
+    {
+      "rank": 452,
+      "wordform": "救",
+      "count": 2158
+    },
+    {
+      "rank": 453,
+      "wordform": "きっと",
+      "count": 2154
+    },
+    {
+      "rank": 454,
+      "wordform": "絶対",
+      "count": 2151
+    },
+    {
+      "rank": 455,
+      "wordform": "警官",
+      "count": 2147
+    },
+    {
+      "rank": 456,
+      "wordform": "血",
+      "count": 2143
+    },
+    {
+      "rank": 457,
+      "wordform": "ある",
+      "count": 2129
+    },
+    {
+      "rank": 458,
+      "wordform": "刑事",
+      "count": 2126
+    },
+    {
+      "rank": 459,
+      "wordform": "先生",
+      "count": 2121
+    },
+    {
+      "rank": 460,
+      "wordform": "なし",
+      "count": 2114
+    },
+    {
+      "rank": 461,
+      "wordform": "まず",
+      "count": 2112
+    },
+    {
+      "rank": 462,
+      "wordform": "父親",
+      "count": 2107
+    },
+    {
+      "rank": 463,
+      "wordform": "状況",
+      "count": 2107
+    },
+    {
+      "rank": 464,
+      "wordform": "会社",
+      "count": 2102
+    },
+    {
+      "rank": 465,
+      "wordform": "番",
+      "count": 2091
+    },
+    {
+      "rank": 466,
+      "wordform": "間違い",
+      "count": 2085
+    },
+    {
+      "rank": 467,
+      "wordform": "嫌",
+      "count": 2085
+    },
+    {
+      "rank": 468,
+      "wordform": "重要",
+      "count": 2082
+    },
+    {
+      "rank": 469,
+      "wordform": "捕まえ",
+      "count": 2082
+    },
+    {
+      "rank": 470,
+      "wordform": "室",
+      "count": 2079
+    },
+    {
+      "rank": 471,
+      "wordform": "員",
+      "count": 2075
+    },
+    {
+      "rank": 472,
+      "wordform": "週間",
+      "count": 2073
+    },
+    {
+      "rank": 473,
+      "wordform": "了解",
+      "count": 2068
+    },
+    {
+      "rank": 474,
+      "wordform": "a",
+      "count": 2068
+    },
+    {
+      "rank": 475,
+      "wordform": "なんか",
+      "count": 2066
+    },
+    {
+      "rank": 476,
+      "wordform": "十分",
+      "count": 2065
+    },
+    {
+      "rank": 477,
+      "wordform": "秘密",
+      "count": 2058
+    },
+    {
+      "rank": 478,
+      "wordform": "変え",
+      "count": 2037
+    },
+    {
+      "rank": 479,
+      "wordform": "元気",
+      "count": 2027
+    },
+    {
+      "rank": 480,
+      "wordform": "一番",
+      "count": 1997
+    },
+    {
+      "rank": 481,
+      "wordform": "やあ",
+      "count": 1996
+    },
+    {
+      "rank": 482,
+      "wordform": "やつ",
+      "count": 1992
+    },
+    {
+      "rank": 483,
+      "wordform": "大統領",
+      "count": 1971
+    },
+    {
+      "rank": 484,
+      "wordform": "一体",
+      "count": 1970
+    },
+    {
+      "rank": 485,
+      "wordform": "水",
+      "count": 1964
+    },
+    {
+      "rank": 486,
+      "wordform": "ち",
+      "count": 1963
+    },
+    {
+      "rank": 487,
+      "wordform": "会え",
+      "count": 1957
+    },
+    {
+      "rank": 488,
+      "wordform": "犯",
+      "count": 1948
+    },
+    {
+      "rank": 489,
+      "wordform": "犯罪",
+      "count": 1944
+    },
+    {
+      "rank": 490,
+      "wordform": "過ぎ",
+      "count": 1944
+    },
+    {
+      "rank": 491,
+      "wordform": "残念",
+      "count": 1939
+    },
+    {
+      "rank": 492,
+      "wordform": "自由",
+      "count": 1935
+    },
+    {
+      "rank": 493,
+      "wordform": "士",
+      "count": 1934
+    },
+    {
+      "rank": 494,
+      "wordform": "敵",
+      "count": 1934
+    },
+    {
+      "rank": 495,
+      "wordform": "報告",
+      "count": 1933
+    },
+    {
+      "rank": 496,
+      "wordform": "やれ",
+      "count": 1931
+    },
+    {
+      "rank": 497,
+      "wordform": "もん",
+      "count": 1930
+    },
+    {
+      "rank": 498,
+      "wordform": "簡単",
+      "count": 1927
+    },
+    {
+      "rank": 499,
+      "wordform": "音",
+      "count": 1926
+    },
+    {
+      "rank": 500,
+      "wordform": "消え",
+      "count": 1926
+    }
+  ]
+}

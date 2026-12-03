@@ -1,0 +1,33 @@
+{
+  "text": "你好，這是一段中文語音示範。今天的天氣很好，我們一起練習聽力吧。",
+  "generated_at": "2026-09-23T22:39:23.474621+00:00",
+  "samples": {
+    "zh-edge-yunjhe": {
+      "settings": {
+        "voice": "zh-TW-YunJheNeural"
+      },
+      "pad_seconds": 0,
+      "edge_fallback_enabled": false,
+      "provider": "edge-tts==7.2.8",
+      "sha256": "b5bfdca536b5df8a50157c80b9302cf0c9d6fc0b09316a5022028f5af601661b"
+    },
+    "zh-edge-yunxi": {
+      "settings": {
+        "voice": "zh-CN-YunxiNeural"
+      },
+      "pad_seconds": 0,
+      "edge_fallback_enabled": false,
+      "provider": "edge-tts==7.2.8",
+      "sha256": "e80085a1609240b15d551432fc784fac2cb7b9ba7938678141097a77274ce213"
+    },
+    "zh-edge-hsiaochen": {
+      "settings": {
+        "voice": "zh-TW-HsiaoChenNeural"
+      },
+      "pad_seconds": 0,
+      "edge_fallback_enabled": false,
+      "provider": "edge-tts==7.2.8",
+      "sha256": "9620dd98aea94817ce960d7684655eb41be23ea547f9ec685ea35b3791444e39"
+    }
+  }
+}

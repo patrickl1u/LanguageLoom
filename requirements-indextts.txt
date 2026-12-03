@@ -1,0 +1,11 @@
+# Optional production TTS stack for GPU-backed IndexTTS2 inference.
+# Keep PyTorch aligned with the CUDA 12.8 wheels used by upstream IndexTTS2.
+# Put the PyTorch index first so uv's default first-index strategy resolves
+# torch packages from cu128 without requiring unsafe-best-match.
+
+--index-url https://download.pytorch.org/whl/cu128
+--extra-index-url https://pypi.org/simple
+
+huggingface-hub[hf_xet]==0.36.2
+torch==2.8.0+cu128
+torchaudio==2.8.0+cu128

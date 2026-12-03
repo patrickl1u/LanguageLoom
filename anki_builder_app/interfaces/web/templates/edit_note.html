@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+{% block title %}Edit Note · Anki Builder{% endblock %}
+{% block content %}
+{% if state and template %}
+<div class="grid">
+  <section class="panel">
+    <p><a href="{{ browse_url }}">&larr; Back to browse</a></p>
+    <h1>{{ state.display_label }}</h1>
+    <p class="muted">Note {{ state.note_id }} · {{ template.template_id }}</p>
+    <form class="field-editor" method="post" action="/notes/{{ state.note_id }}">
+      {% include "_csrf_input.html" %}
+      <input type="hidden" name="study_target" value="{{ selected_target_id }}">
+      <input type="hidden" name="deck" value="{{ selected_deck }}">
+      {% for field_name in template.required_fields %}
+      <label>{{ field_name }}
+        <textarea name="field:{{ field_name }}">{{ state.fields.get(field_name, "") }}</textarea>
+      </label>
+      {% endfor %}
+      <button type="submit">Save Fields</button>
+    </form>
+  </section>
+  <section class="panel stack">
+    <h2>Actions</h2>
+    {% if audio_previews %}
+    <section class="subpanel stack">
+      <h3>Audio</h3>
+      <div class="audio-list">
+        {% for audio in audio_previews %}
+        <figure class="audio-preview">
+          <figcaption>{{ audio.label }} · {{ audio.field_name }}</figcaption>
+          <audio controls preload="none" src="{{ audio.url }}"></audio>
+        </figure>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+    {% if template.word_audio_field %}
+    <form class="stack" method="post" action="/notes/{{ state.note_id }}/redo-word-audio">
+      {% include "_csrf_input.html" %}
+      <input type="hidden" name="study_target" value="{{ selected_target_id }}">
+      <input type="hidden" name="deck" value="{{ selected_deck }}">
+      <label>{{ template.pronunciation_label }}
+        <input name="pronunciation_text" value="{{ state.template_values(template).pronunciation }}">
+      </label>
+      <button type="submit">Redo Word Audio</button>
+    </form>
+    {% endif %}
+    {% if template.sentence_audio_field %}
+    <form class="stack" method="post" action="/notes/{{ state.note_id }}/redo-sentence-audio">
+      {% include "_csrf_input.html" %}
+      <input type="hidden" name="study_target" value="{{ selected_target_id }}">
+      <input type="hidden" name="deck" value="{{ selected_deck }}">
+      <label>Sentence text
+        <textarea name="sentence_text">{{ template.field_value(state.fields, template.example_field)|striptags }}</textarea>
+      </label>
+      <button type="submit">Redo Sentence Audio</button>
+    </form>
+    {% endif %}
+    {% if template.image_fields %}
+    <form class="stack" method="post" action="/notes/{{ state.note_id }}/image" enctype="multipart/form-data">
+      {% include "_csrf_input.html" %}
+      <input type="hidden" name="study_target" value="{{ selected_target_id }}">
+      <input type="hidden" name="deck" value="{{ selected_deck }}">
+      <label>Image field
+        <select name="field_name">
+          {% for label, field_name in template.image_fields %}
+          <option value="{{ field_name }}">{{ label }} · {{ field_name }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Image file <input type="file" name="image" accept="image/*"></label>
+      <button type="submit">Upload Image</button>
+    </form>
+    {% endif %}
+    {% if template.rebuild_enabled and not rebuild_preview %}
+    <form method="post" action="/notes/{{ state.note_id }}/rebuild">
+      {% include "_csrf_input.html" %}
+      <input type="hidden" name="study_target" value="{{ selected_target_id }}">
+      <input type="hidden" name="deck" value="{{ selected_deck }}">
+      <button type="submit" class="secondary">Create Rebuild Preview</button>
+    </form>
+    {% endif %}
+    {% if rebuild_preview %}
+    <section class="subpanel stack" aria-label="Rebuild preview">
+      <h3>Rebuild Preview</h3>
+      {% if rebuild_preview.changes %}
+      <div class="table-scroll" role="region" aria-label="Rebuild field changes" tabindex="0">
+        <table>
+          <thead>
+            <tr><th>Field</th><th>Current</th><th>Rebuilt</th></tr>
+          </thead>
+          <tbody>
+            {% for change in rebuild_preview.changes %}
+            <tr>
+              <td>{{ change.field_name }}</td>
+              <td>{{ change.before|truncate(180) }}</td>
+              <td>{{ change.after|truncate(180) }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <p>No field value changes were generated.</p>
+      {% endif %}
+      <p class="muted">
+        Word audio: {{ "ready" if rebuild_preview.word_audio_ready else "not generated" }} ·
+        Sentence audio: {{ "ready" if rebuild_preview.sentence_audio_ready else "not generated" }} ·
+        Alternate-form patches: {{ rebuild_preview.alt_form_patch_count }}
+      </p>
+      <form class="stack" method="post" action="/notes/{{ state.note_id }}/rebuild/confirm">
+        {% include "_csrf_input.html" %}
+        <input type="hidden" name="study_target" value="{{ selected_target_id }}">
+        <input type="hidden" name="deck" value="{{ selected_deck }}">
+        <input type="hidden" name="rebuild_token" value="{{ rebuild_preview.token }}">
+        <label class="checkbox-row">
+          <input type="checkbox" name="preserve_definition" value="true">
+          Keep the current definition and review metadata
+        </label>
+        <button type="submit">Confirm Rebuild</button>
+      </form>
+      <form method="post" action="/notes/{{ state.note_id }}/rebuild/cancel">
+        {% include "_csrf_input.html" %}
+        <input type="hidden" name="study_target" value="{{ selected_target_id }}">
+        <input type="hidden" name="deck" value="{{ selected_deck }}">
+        <input type="hidden" name="rebuild_token" value="{{ rebuild_preview.token }}">
+        <button type="submit" class="secondary">Discard Preview</button>
+      </form>
+    </section>
+    {% endif %}
+  </section>
+</div>
+{% else %}
+<section class="panel">
+  <h1>Note unavailable</h1>
+</section>
+{% endif %}
+{% endblock %}

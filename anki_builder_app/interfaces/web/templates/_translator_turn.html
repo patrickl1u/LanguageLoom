@@ -1,0 +1,60 @@
+<article class="translator-turn" data-translator-turn>
+  <div class="chat-message chat-message-user">
+    <div class="chat-label">You</div>
+    <div class="chat-text">{{ message_text }}</div>
+  </div>
+  <div class="chat-message chat-message-reply">
+    <div class="chat-label">{{ direction_label }}</div>
+    {% if correction_notice %}<p>{{ correction_notice }}</p>{% endif %}
+    {% set suggestion = result.reading.suggestion %}
+    <div class="translator-reading">
+      <span>Reading</span>
+      <pre>{{ result.reading_display }}</pre>
+    </div>
+    <div class="translator-translation">
+      <span>Translation</span>
+      <pre>{{ result.translated_text }}</pre>
+    </div>
+    {% if result.reading.guidance %}
+    <p class="translator-reading-guidance">{{ result.reading.guidance }}</p>
+    {% endif %}
+    {% if suggestion %}<p>Possible {{ result.study_language.name }} spelling: {{ suggestion.display }}</p>{% endif %}
+    <div class="toolbar translator-actions">
+      {% if suggestion %}
+      <form method="post" action="/translate/correct" data-translator-action="append">
+        {% include "_csrf_input.html" %}
+        <textarea name="original_text" hidden>{{ suggestion.original_text }}</textarea>
+        <textarea name="corrected_text" hidden>{{ suggestion.corrected_text }}</textarea>
+        <input type="hidden" name="card_language_code" value="{{ result.card_language_code }}">
+        <input type="hidden" name="study_target" value="{{ study_target_id }}">
+        <button type="submit">Use {{ suggestion.corrected_form }}</button>
+      </form>
+      {% endif %}
+      {% if result.study_language.supports_cards %}
+      <form method="post" action="/translate/add" data-translator-action="append">
+        {% include "_csrf_input.html" %}
+        <textarea name="source_text_for_anki" hidden>{{ result.source_text_for_anki }}</textarea>
+        <input type="hidden" name="card_language_code" value="{{ result.card_language_code }}">
+        <input type="hidden" name="study_target" value="{{ study_target_id }}">
+        <button type="submit">{{ "Add original to Anki" if suggestion else "Add to Anki" }}</button>
+      </form>
+      {% endif %}
+      {% if result.study_language.supports_pronunciation %}
+      <form
+        method="post"
+        action="/translate/pronunciation"
+        data-translator-action="replace"
+        data-translator-target="#translator-action-{{ turn_id }}"
+      >
+        {% include "_csrf_input.html" %}
+        <textarea name="source_text_for_anki" hidden>{{ result.source_text_for_anki }}</textarea>
+        <input type="hidden" name="card_language_code" value="{{ result.card_language_code }}">
+        <input type="hidden" name="study_target" value="{{ study_target_id }}">
+        <button type="submit" class="secondary">{{ "Pronounce original" if suggestion else "Pronunciation" }}</button>
+      </form>
+      {% endif %}
+    </div>
+    <div class="translator-action-result" id="translator-action-{{ turn_id }}"></div>
+    <div class="translator-card-language">{{ card_language_label }}</div>
+  </div>
+</article>

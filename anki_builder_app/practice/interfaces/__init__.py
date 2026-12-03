@@ -1,0 +1,1 @@
+"""Practice user interface adapters."""

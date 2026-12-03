@@ -1,0 +1,1 @@
+"""Trusted administration HTTP adapters."""

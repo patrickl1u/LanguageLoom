@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Translate · Anki Builder{% endblock %}
+{% block content %}
+<section class="panel translator-panel">
+  <div class="translator-header">
+    <h1>Translate</h1>
+    <button type="button" id="translator-clear" class="secondary">Clear</button>
+  </div>
+  <p id="translator-status" role="status" aria-live="polite"></p>
+  <p>English ↔ selected language. Defaults to your active profile; changing the language here does not change your profile.</p>
+  <div id="translator-thread" class="translator-thread" aria-live="polite" data-context="{{ translator_context }}"></div>
+  <form id="translator-form" class="translator-composer" method="post" action="/translate">
+    {% include "_csrf_input.html" %}
+    <label class="translator-message-field">Message
+      <textarea id="translator-message" name="message_text" rows="4" required></textarea>
+    </label>
+    <div class="translator-controls">
+      <label>Language
+        <select id="translator-language" name="target_language">
+          {% for value, label in translation_language_options %}
+          <option value="{{ value }}" {% if selected_language == value %}selected{% endif %}>{{ label }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <button type="submit">Send</button>
+    </div>
+  </form>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="/static/translator.js" defer></script>
+{% endblock %}

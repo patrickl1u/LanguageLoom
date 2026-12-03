@@ -1,0 +1,2506 @@
+{
+  "language": "en",
+  "source_id": "frequencywords-2018-en",
+  "items": [
+    {
+      "rank": 1,
+      "wordform": "you",
+      "count": 28787591
+    },
+    {
+      "rank": 2,
+      "wordform": "i",
+      "count": 27086011
+    },
+    {
+      "rank": 3,
+      "wordform": "the",
+      "count": 22761659
+    },
+    {
+      "rank": 4,
+      "wordform": "to",
+      "count": 17099834
+    },
+    {
+      "rank": 5,
+      "wordform": "a",
+      "count": 14484562
+    },
+    {
+      "rank": 6,
+      "wordform": "'s",
+      "count": 14291013
+    },
+    {
+      "rank": 7,
+      "wordform": "it",
+      "count": 13631703
+    },
+    {
+      "rank": 8,
+      "wordform": "and",
+      "count": 10572938
+    },
+    {
+      "rank": 9,
+      "wordform": "that",
+      "count": 10203742
+    },
+    {
+      "rank": 10,
+      "wordform": "'t",
+      "count": 9628970
+    },
+    {
+      "rank": 11,
+      "wordform": "of",
+      "count": 8915110
+    },
+    {
+      "rank": 12,
+      "wordform": "is",
+      "count": 7400675
+    },
+    {
+      "rank": 13,
+      "wordform": "in",
+      "count": 7337058
+    },
+    {
+      "rank": 14,
+      "wordform": "what",
+      "count": 6900164
+    },
+    {
+      "rank": 15,
+      "wordform": "we",
+      "count": 6755687
+    },
+    {
+      "rank": 16,
+      "wordform": "me",
+      "count": 6444985
+    },
+    {
+      "rank": 17,
+      "wordform": "this",
+      "count": 5739788
+    },
+    {
+      "rank": 18,
+      "wordform": "he",
+      "count": 5516364
+    },
+    {
+      "rank": 19,
+      "wordform": "for",
+      "count": 5174060
+    },
+    {
+      "rank": 20,
+      "wordform": "my",
+      "count": 4938948
+    },
+    {
+      "rank": 21,
+      "wordform": "on",
+      "count": 4821861
+    },
+    {
+      "rank": 22,
+      "wordform": "have",
+      "count": 4764010
+    },
+    {
+      "rank": 23,
+      "wordform": "your",
+      "count": 4610945
+    },
+    {
+      "rank": 24,
+      "wordform": "do",
+      "count": 4419883
+    },
+    {
+      "rank": 25,
+      "wordform": "was",
+      "count": 4401531
+    },
+    {
+      "rank": 26,
+      "wordform": "'m",
+      "count": 4386306
+    },
+    {
+      "rank": 27,
+      "wordform": "no",
+      "count": 4374975
+    },
+    {
+      "rank": 28,
+      "wordform": "not",
+      "count": 4262273
+    },
+    {
+      "rank": 29,
+      "wordform": "be",
+      "count": 4210868
+    },
+    {
+      "rank": 30,
+      "wordform": "are",
+      "count": 4203821
+    },
+    {
+      "rank": 31,
+      "wordform": "don",
+      "count": 4158644
+    },
+    {
+      "rank": 32,
+      "wordform": "'re",
+      "count": 4059719
+    },
+    {
+      "rank": 33,
+      "wordform": "know",
+      "count": 3892394
+    },
+    {
+      "rank": 34,
+      "wordform": "can",
+      "count": 3826118
+    },
+    {
+      "rank": 35,
+      "wordform": "with",
+      "count": 3806977
+    },
+    {
+      "rank": 36,
+      "wordform": "but",
+      "count": 3631462
+    },
+    {
+      "rank": 37,
+      "wordform": "all",
+      "count": 3544700
+    },
+    {
+      "rank": 38,
+      "wordform": "so",
+      "count": 3434152
+    },
+    {
+      "rank": 39,
+      "wordform": "just",
+      "count": 3334392
+    },
+    {
+      "rank": 40,
+      "wordform": "there",
+      "count": 3148528
+    },
+    {
+      "rank": 41,
+      "wordform": "here",
+      "count": 3138591
+    },
+    {
+      "rank": 42,
+      "wordform": "they",
+      "count": 3060204
+    },
+    {
+      "rank": 43,
+      "wordform": "like",
+      "count": 2983027
+    },
+    {
+      "rank": 44,
+      "wordform": "'ll",
+      "count": 2913428
+    },
+    {
+      "rank": 45,
+      "wordform": "get",
+      "count": 2883193
+    },
+    {
+      "rank": 46,
+      "wordform": "she",
+      "count": 2778359
+    },
+    {
+      "rank": 47,
+      "wordform": "go",
+      "count": 2738504
+    },
+    {
+      "rank": 48,
+      "wordform": "if",
+      "count": 2630800
+    },
+    {
+      "rank": 49,
+      "wordform": "right",
+      "count": 2576821
+    },
+    {
+      "rank": 50,
+      "wordform": "out",
+      "count": 2510010
+    },
+    {
+      "rank": 51,
+      "wordform": "about",
+      "count": 2487348
+    },
+    {
+      "rank": 52,
+      "wordform": "up",
+      "count": 2459855
+    },
+    {
+      "rank": 53,
+      "wordform": "at",
+      "count": 2431398
+    },
+    {
+      "rank": 54,
+      "wordform": "him",
+      "count": 2431059
+    },
+    {
+      "rank": 55,
+      "wordform": "now",
+      "count": 2298830
+    },
+    {
+      "rank": 56,
+      "wordform": "oh",
+      "count": 2298308
+    },
+    {
+      "rank": 57,
+      "wordform": "one",
+      "count": 2263956
+    },
+    {
+      "rank": 58,
+      "wordform": "come",
+      "count": 2203919
+    },
+    {
+      "rank": 59,
+      "wordform": "well",
+      "count": 2159909
+    },
+    {
+      "rank": 60,
+      "wordform": "her",
+      "count": 2154982
+    },
+    {
+      "rank": 61,
+      "wordform": "how",
+      "count": 2140365
+    },
+    {
+      "rank": 62,
+      "wordform": "yeah",
+      "count": 2000641
+    },
+    {
+      "rank": 63,
+      "wordform": "'ve",
+      "count": 1991871
+    },
+    {
+      "rank": 64,
+      "wordform": "will",
+      "count": 1969807
+    },
+    {
+      "rank": 65,
+      "wordform": "got",
+      "count": 1968389
+    },
+    {
+      "rank": 66,
+      "wordform": "want",
+      "count": 1950845
+    },
+    {
+      "rank": 67,
+      "wordform": "think",
+      "count": 1839473
+    },
+    {
+      "rank": 68,
+      "wordform": "as",
+      "count": 1792220
+    },
+    {
+      "rank": 69,
+      "wordform": "see",
+      "count": 1781493
+    },
+    {
+      "rank": 70,
+      "wordform": "did",
+      "count": 1742764
+    },
+    {
+      "rank": 71,
+      "wordform": "good",
+      "count": 1741730
+    },
+    {
+      "rank": 72,
+      "wordform": "who",
+      "count": 1734491
+    },
+    {
+      "rank": 73,
+      "wordform": "why",
+      "count": 1722797
+    },
+    {
+      "rank": 74,
+      "wordform": "from",
+      "count": 1709582
+    },
+    {
+      "rank": 75,
+      "wordform": "let",
+      "count": 1705262
+    },
+    {
+      "rank": 76,
+      "wordform": "his",
+      "count": 1666361
+    },
+    {
+      "rank": 77,
+      "wordform": "yes",
+      "count": 1634050
+    },
+    {
+      "rank": 78,
+      "wordform": "when",
+      "count": 1531731
+    },
+    {
+      "rank": 79,
+      "wordform": "going",
+      "count": 1520767
+    },
+    {
+      "rank": 80,
+      "wordform": "time",
+      "count": 1453708
+    },
+    {
+      "rank": 81,
+      "wordform": "an",
+      "count": 1449181
+    },
+    {
+      "rank": 82,
+      "wordform": "okay",
+      "count": 1428884
+    },
+    {
+      "rank": 83,
+      "wordform": "back",
+      "count": 1405024
+    },
+    {
+      "rank": 84,
+      "wordform": "look",
+      "count": 1348467
+    },
+    {
+      "rank": 85,
+      "wordform": "us",
+      "count": 1346903
+    },
+    {
+      "rank": 86,
+      "wordform": "would",
+      "count": 1340070
+    },
+    {
+      "rank": 87,
+      "wordform": "them",
+      "count": 1327509
+    },
+    {
+      "rank": 88,
+      "wordform": "where",
+      "count": 1322226
+    },
+    {
+      "rank": 89,
+      "wordform": "were",
+      "count": 1315964
+    },
+    {
+      "rank": 90,
+      "wordform": "take",
+      "count": 1312232
+    },
+    {
+      "rank": 91,
+      "wordform": "then",
+      "count": 1275502
+    },
+    {
+      "rank": 92,
+      "wordform": "had",
+      "count": 1274537
+    },
+    {
+      "rank": 93,
+      "wordform": "or",
+      "count": 1267646
+    },
+    {
+      "rank": 94,
+      "wordform": "been",
+      "count": 1265150
+    },
+    {
+      "rank": 95,
+      "wordform": "our",
+      "count": 1191941
+    },
+    {
+      "rank": 96,
+      "wordform": "gonna",
+      "count": 1188190
+    },
+    {
+      "rank": 97,
+      "wordform": "tell",
+      "count": 1176290
+    },
+    {
+      "rank": 98,
+      "wordform": "really",
+      "count": 1174710
+    },
+    {
+      "rank": 99,
+      "wordform": "man",
+      "count": 1173588
+    },
+    {
+      "rank": 100,
+      "wordform": "some",
+      "count": 1166914
+    },
+    {
+      "rank": 101,
+      "wordform": "say",
+      "count": 1153915
+    },
+    {
+      "rank": 102,
+      "wordform": "hey",
+      "count": 1149292
+    },
+    {
+      "rank": 103,
+      "wordform": "could",
+      "count": 1111837
+    },
+    {
+      "rank": 104,
+      "wordform": "'d",
+      "count": 1109205
+    },
+    {
+      "rank": 105,
+      "wordform": "didn",
+      "count": 1100643
+    },
+    {
+      "rank": 106,
+      "wordform": "by",
+      "count": 1090424
+    },
+    {
+      "rank": 107,
+      "wordform": "need",
+      "count": 1040131
+    },
+    {
+      "rank": 108,
+      "wordform": "something",
+      "count": 1038638
+    },
+    {
+      "rank": 109,
+      "wordform": "has",
+      "count": 1035310
+    },
+    {
+      "rank": 110,
+      "wordform": "too",
+      "count": 1022558
+    },
+    {
+      "rank": 111,
+      "wordform": "more",
+      "count": 1010390
+    },
+    {
+      "rank": 112,
+      "wordform": "way",
+      "count": 1000182
+    },
+    {
+      "rank": 113,
+      "wordform": "down",
+      "count": 978966
+    },
+    {
+      "rank": 114,
+      "wordform": "make",
+      "count": 963885
+    },
+    {
+      "rank": 115,
+      "wordform": "very",
+      "count": 945653
+    },
+    {
+      "rank": 116,
+      "wordform": "never",
+      "count": 930831
+    },
+    {
+      "rank": 117,
+      "wordform": "only",
+      "count": 887363
+    },
+    {
+      "rank": 118,
+      "wordform": "people",
+      "count": 885915
+    },
+    {
+      "rank": 119,
+      "wordform": "over",
+      "count": 880841
+    },
+    {
+      "rank": 120,
+      "wordform": "because",
+      "count": 880112
+    },
+    {
+      "rank": 121,
+      "wordform": "little",
+      "count": 869522
+    },
+    {
+      "rank": 122,
+      "wordform": "please",
+      "count": 842120
+    },
+    {
+      "rank": 123,
+      "wordform": "love",
+      "count": 830324
+    },
+    {
+      "rank": 124,
+      "wordform": "should",
+      "count": 823711
+    },
+    {
+      "rank": 125,
+      "wordform": "mean",
+      "count": 821275
+    },
+    {
+      "rank": 126,
+      "wordform": "said",
+      "count": 818878
+    },
+    {
+      "rank": 127,
+      "wordform": "sorry",
+      "count": 818019
+    },
+    {
+      "rank": 128,
+      "wordform": "give",
+      "count": 811919
+    },
+    {
+      "rank": 129,
+      "wordform": "off",
+      "count": 799351
+    },
+    {
+      "rank": 130,
+      "wordform": "am",
+      "count": 785830
+    },
+    {
+      "rank": 131,
+      "wordform": "thank",
+      "count": 773577
+    },
+    {
+      "rank": 132,
+      "wordform": "any",
+      "count": 767968
+    },
+    {
+      "rank": 133,
+      "wordform": "two",
+      "count": 764564
+    },
+    {
+      "rank": 134,
+      "wordform": "even",
+      "count": 744544
+    },
+    {
+      "rank": 135,
+      "wordform": "much",
+      "count": 738599
+    },
+    {
+      "rank": 136,
+      "wordform": "doing",
+      "count": 732145
+    },
+    {
+      "rank": 137,
+      "wordform": "sure",
+      "count": 709390
+    },
+    {
+      "rank": 138,
+      "wordform": "thing",
+      "count": 697528
+    },
+    {
+      "rank": 139,
+      "wordform": "these",
+      "count": 683128
+    },
+    {
+      "rank": 140,
+      "wordform": "help",
+      "count": 666286
+    },
+    {
+      "rank": 141,
+      "wordform": "first",
+      "count": 656387
+    },
+    {
+      "rank": 142,
+      "wordform": "into",
+      "count": 655747
+    },
+    {
+      "rank": 143,
+      "wordform": "anything",
+      "count": 640206
+    },
+    {
+      "rank": 144,
+      "wordform": "still",
+      "count": 639540
+    },
+    {
+      "rank": 145,
+      "wordform": "find",
+      "count": 626520
+    },
+    {
+      "rank": 146,
+      "wordform": "life",
+      "count": 624596
+    },
+    {
+      "rank": 147,
+      "wordform": "nothing",
+      "count": 622415
+    },
+    {
+      "rank": 148,
+      "wordform": "sir",
+      "count": 619500
+    },
+    {
+      "rank": 149,
+      "wordform": "day",
+      "count": 617674
+    },
+    {
+      "rank": 150,
+      "wordform": "god",
+      "count": 611924
+    },
+    {
+      "rank": 151,
+      "wordform": "work",
+      "count": 611677
+    },
+    {
+      "rank": 152,
+      "wordform": "their",
+      "count": 601171
+    },
+    {
+      "rank": 153,
+      "wordform": "uh",
+      "count": 592651
+    },
+    {
+      "rank": 154,
+      "wordform": "again",
+      "count": 590019
+    },
+    {
+      "rank": 155,
+      "wordform": "maybe",
+      "count": 581087
+    },
+    {
+      "rank": 156,
+      "wordform": "must",
+      "count": 580931
+    },
+    {
+      "rank": 157,
+      "wordform": "before",
+      "count": 578606
+    },
+    {
+      "rank": 158,
+      "wordform": "other",
+      "count": 577197
+    },
+    {
+      "rank": 159,
+      "wordform": "wait",
+      "count": 574752
+    },
+    {
+      "rank": 160,
+      "wordform": "stop",
+      "count": 574016
+    },
+    {
+      "rank": 161,
+      "wordform": "call",
+      "count": 572997
+    },
+    {
+      "rank": 162,
+      "wordform": "after",
+      "count": 572761
+    },
+    {
+      "rank": 163,
+      "wordform": "won",
+      "count": 571621
+    },
+    {
+      "rank": 164,
+      "wordform": "talk",
+      "count": 567036
+    },
+    {
+      "rank": 165,
+      "wordform": "away",
+      "count": 564268
+    },
+    {
+      "rank": 166,
+      "wordform": "than",
+      "count": 561014
+    },
+    {
+      "rank": 167,
+      "wordform": "thought",
+      "count": 558542
+    },
+    {
+      "rank": 168,
+      "wordform": "home",
+      "count": 556894
+    },
+    {
+      "rank": 169,
+      "wordform": "night",
+      "count": 556318
+    },
+    {
+      "rank": 170,
+      "wordform": "put",
+      "count": 552246
+    },
+    {
+      "rank": 171,
+      "wordform": "great",
+      "count": 545768
+    },
+    {
+      "rank": 172,
+      "wordform": "those",
+      "count": 528404
+    },
+    {
+      "rank": 173,
+      "wordform": "last",
+      "count": 527395
+    },
+    {
+      "rank": 174,
+      "wordform": "better",
+      "count": 520328
+    },
+    {
+      "rank": 175,
+      "wordform": "everything",
+      "count": 519795
+    },
+    {
+      "rank": 176,
+      "wordform": "told",
+      "count": 517951
+    },
+    {
+      "rank": 177,
+      "wordform": "mr.",
+      "count": 515685
+    },
+    {
+      "rank": 178,
+      "wordform": "new",
+      "count": 508486
+    },
+    {
+      "rank": 179,
+      "wordform": "things",
+      "count": 503642
+    },
+    {
+      "rank": 180,
+      "wordform": "always",
+      "count": 503417
+    },
+    {
+      "rank": 181,
+      "wordform": "keep",
+      "count": 498392
+    },
+    {
+      "rank": 182,
+      "wordform": "long",
+      "count": 496267
+    },
+    {
+      "rank": 183,
+      "wordform": "years",
+      "count": 481860
+    },
+    {
+      "rank": 184,
+      "wordform": "leave",
+      "count": 478282
+    },
+    {
+      "rank": 185,
+      "wordform": "does",
+      "count": 478174
+    },
+    {
+      "rank": 186,
+      "wordform": "money",
+      "count": 471643
+    },
+    {
+      "rank": 187,
+      "wordform": "around",
+      "count": 471463
+    },
+    {
+      "rank": 188,
+      "wordform": "doesn",
+      "count": 471037
+    },
+    {
+      "rank": 189,
+      "wordform": "name",
+      "count": 455543
+    },
+    {
+      "rank": 190,
+      "wordform": "place",
+      "count": 444863
+    },
+    {
+      "rank": 191,
+      "wordform": "ever",
+      "count": 444088
+    },
+    {
+      "rank": 192,
+      "wordform": "feel",
+      "count": 444014
+    },
+    {
+      "rank": 193,
+      "wordform": "guys",
+      "count": 442241
+    },
+    {
+      "rank": 194,
+      "wordform": "father",
+      "count": 437537
+    },
+    {
+      "rank": 195,
+      "wordform": "guy",
+      "count": 435832
+    },
+    {
+      "rank": 196,
+      "wordform": "made",
+      "count": 433900
+    },
+    {
+      "rank": 197,
+      "wordform": "old",
+      "count": 431911
+    },
+    {
+      "rank": 198,
+      "wordform": "isn",
+      "count": 429536
+    },
+    {
+      "rank": 199,
+      "wordform": "which",
+      "count": 422483
+    },
+    {
+      "rank": 200,
+      "wordform": "big",
+      "count": 417218
+    },
+    {
+      "rank": 201,
+      "wordform": "lot",
+      "count": 411660
+    },
+    {
+      "rank": 202,
+      "wordform": "done",
+      "count": 408760
+    },
+    {
+      "rank": 203,
+      "wordform": "hello",
+      "count": 405534
+    },
+    {
+      "rank": 204,
+      "wordform": "nice",
+      "count": 405497
+    },
+    {
+      "rank": 205,
+      "wordform": "believe",
+      "count": 403874
+    },
+    {
+      "rank": 206,
+      "wordform": "girl",
+      "count": 402557
+    },
+    {
+      "rank": 207,
+      "wordform": "someone",
+      "count": 401162
+    },
+    {
+      "rank": 208,
+      "wordform": "fine",
+      "count": 400530
+    },
+    {
+      "rank": 209,
+      "wordform": "thanks",
+      "count": 395690
+    },
+    {
+      "rank": 210,
+      "wordform": "wanted",
+      "count": 392510
+    },
+    {
+      "rank": 211,
+      "wordform": "kind",
+      "count": 392242
+    },
+    {
+      "rank": 212,
+      "wordform": "coming",
+      "count": 389949
+    },
+    {
+      "rank": 213,
+      "wordform": "house",
+      "count": 388585
+    },
+    {
+      "rank": 214,
+      "wordform": "every",
+      "count": 388520
+    },
+    {
+      "rank": 215,
+      "wordform": "ok",
+      "count": 388338
+    },
+    {
+      "rank": 216,
+      "wordform": "through",
+      "count": 388127
+    },
+    {
+      "rank": 217,
+      "wordform": "being",
+      "count": 386528
+    },
+    {
+      "rank": 218,
+      "wordform": "course",
+      "count": 381816
+    },
+    {
+      "rank": 219,
+      "wordform": "stay",
+      "count": 378726
+    },
+    {
+      "rank": 220,
+      "wordform": "left",
+      "count": 378587
+    },
+    {
+      "rank": 221,
+      "wordform": "dad",
+      "count": 378540
+    },
+    {
+      "rank": 222,
+      "wordform": "enough",
+      "count": 376973
+    },
+    {
+      "rank": 223,
+      "wordform": "happened",
+      "count": 375703
+    },
+    {
+      "rank": 224,
+      "wordform": "came",
+      "count": 374486
+    },
+    {
+      "rank": 225,
+      "wordform": "may",
+      "count": 373526
+    },
+    {
+      "rank": 226,
+      "wordform": "mother",
+      "count": 372846
+    },
+    {
+      "rank": 227,
+      "wordform": "wrong",
+      "count": 370949
+    },
+    {
+      "rank": 228,
+      "wordform": "world",
+      "count": 370620
+    },
+    {
+      "rank": 229,
+      "wordform": "bad",
+      "count": 369996
+    },
+    {
+      "rank": 230,
+      "wordform": "might",
+      "count": 367145
+    },
+    {
+      "rank": 231,
+      "wordform": "three",
+      "count": 366626
+    },
+    {
+      "rank": 232,
+      "wordform": "today",
+      "count": 366395
+    },
+    {
+      "rank": 233,
+      "wordform": "listen",
+      "count": 365791
+    },
+    {
+      "rank": 234,
+      "wordform": "another",
+      "count": 365421
+    },
+    {
+      "rank": 235,
+      "wordform": "understand",
+      "count": 365210
+    },
+    {
+      "rank": 236,
+      "wordform": "hear",
+      "count": 360665
+    },
+    {
+      "rank": 237,
+      "wordform": "remember",
+      "count": 358291
+    },
+    {
+      "rank": 238,
+      "wordform": "ask",
+      "count": 354323
+    },
+    {
+      "rank": 239,
+      "wordform": "own",
+      "count": 352542
+    },
+    {
+      "rank": 240,
+      "wordform": "same",
+      "count": 348167
+    },
+    {
+      "rank": 241,
+      "wordform": "show",
+      "count": 347408
+    },
+    {
+      "rank": 242,
+      "wordform": "else",
+      "count": 340756
+    },
+    {
+      "rank": 243,
+      "wordform": "kill",
+      "count": 339509
+    },
+    {
+      "rank": 244,
+      "wordform": "talking",
+      "count": 337629
+    },
+    {
+      "rank": 245,
+      "wordform": "found",
+      "count": 337382
+    },
+    {
+      "rank": 246,
+      "wordform": "next",
+      "count": 335573
+    },
+    {
+      "rank": 247,
+      "wordform": "getting",
+      "count": 331186
+    },
+    {
+      "rank": 248,
+      "wordform": "care",
+      "count": 330956
+    },
+    {
+      "rank": 249,
+      "wordform": "car",
+      "count": 330261
+    },
+    {
+      "rank": 250,
+      "wordform": "looking",
+      "count": 326550
+    },
+    {
+      "rank": 251,
+      "wordform": "son",
+      "count": 325997
+    },
+    {
+      "rank": 252,
+      "wordform": "try",
+      "count": 325748
+    },
+    {
+      "rank": 253,
+      "wordform": "woman",
+      "count": 324673
+    },
+    {
+      "rank": 254,
+      "wordform": "went",
+      "count": 321824
+    },
+    {
+      "rank": 255,
+      "wordform": "hi",
+      "count": 320316
+    },
+    {
+      "rank": 256,
+      "wordform": "dead",
+      "count": 317589
+    },
+    {
+      "rank": 257,
+      "wordform": "many",
+      "count": 314850
+    },
+    {
+      "rank": 258,
+      "wordform": "mind",
+      "count": 312927
+    },
+    {
+      "rank": 259,
+      "wordform": "wasn",
+      "count": 312240
+    },
+    {
+      "rank": 260,
+      "wordform": "friend",
+      "count": 308204
+    },
+    {
+      "rank": 261,
+      "wordform": "best",
+      "count": 307071
+    },
+    {
+      "rank": 262,
+      "wordform": "mom",
+      "count": 305139
+    },
+    {
+      "rank": 263,
+      "wordform": "hell",
+      "count": 304275
+    },
+    {
+      "rank": 264,
+      "wordform": "morning",
+      "count": 303550
+    },
+    {
+      "rank": 265,
+      "wordform": "trying",
+      "count": 303288
+    },
+    {
+      "rank": 266,
+      "wordform": "boy",
+      "count": 302508
+    },
+    {
+      "rank": 267,
+      "wordform": "together",
+      "count": 302404
+    },
+    {
+      "rank": 268,
+      "wordform": "yourself",
+      "count": 302013
+    },
+    {
+      "rank": 269,
+      "wordform": "job",
+      "count": 298911
+    },
+    {
+      "rank": 270,
+      "wordform": "saw",
+      "count": 297985
+    },
+    {
+      "rank": 271,
+      "wordform": "family",
+      "count": 294543
+    },
+    {
+      "rank": 272,
+      "wordform": "real",
+      "count": 294536
+    },
+    {
+      "rank": 273,
+      "wordform": "without",
+      "count": 290509
+    },
+    {
+      "rank": 274,
+      "wordform": "baby",
+      "count": 290496
+    },
+    {
+      "rank": 275,
+      "wordform": "room",
+      "count": 290206
+    },
+    {
+      "rank": 276,
+      "wordform": "wouldn",
+      "count": 288422
+    },
+    {
+      "rank": 277,
+      "wordform": "already",
+      "count": 287837
+    },
+    {
+      "rank": 278,
+      "wordform": "move",
+      "count": 283807
+    },
+    {
+      "rank": 279,
+      "wordform": "most",
+      "count": 283006
+    },
+    {
+      "rank": 280,
+      "wordform": "seen",
+      "count": 282420
+    },
+    {
+      "rank": 281,
+      "wordform": "live",
+      "count": 281046
+    },
+    {
+      "rank": 282,
+      "wordform": "miss",
+      "count": 280930
+    },
+    {
+      "rank": 283,
+      "wordform": "actually",
+      "count": 279595
+    },
+    {
+      "rank": 284,
+      "wordform": "huh",
+      "count": 274656
+    },
+    {
+      "rank": 285,
+      "wordform": "shit",
+      "count": 273312
+    },
+    {
+      "rank": 286,
+      "wordform": "both",
+      "count": 270720
+    },
+    {
+      "rank": 287,
+      "wordform": "heard",
+      "count": 269851
+    },
+    {
+      "rank": 288,
+      "wordform": "once",
+      "count": 269704
+    },
+    {
+      "rank": 289,
+      "wordform": "ready",
+      "count": 267268
+    },
+    {
+      "rank": 290,
+      "wordform": "head",
+      "count": 266844
+    },
+    {
+      "rank": 291,
+      "wordform": "called",
+      "count": 264588
+    },
+    {
+      "rank": 292,
+      "wordform": "used",
+      "count": 263566
+    },
+    {
+      "rank": 293,
+      "wordform": "idea",
+      "count": 263097
+    },
+    {
+      "rank": 294,
+      "wordform": "knew",
+      "count": 262988
+    },
+    {
+      "rank": 295,
+      "wordform": "hold",
+      "count": 262367
+    },
+    {
+      "rank": 296,
+      "wordform": "happy",
+      "count": 262141
+    },
+    {
+      "rank": 297,
+      "wordform": "door",
+      "count": 261118
+    },
+    {
+      "rank": 298,
+      "wordform": "such",
+      "count": 261104
+    },
+    {
+      "rank": 299,
+      "wordform": "fuck",
+      "count": 260121
+    },
+    {
+      "rank": 300,
+      "wordform": "brother",
+      "count": 259877
+    },
+    {
+      "rank": 301,
+      "wordform": "also",
+      "count": 259803
+    },
+    {
+      "rank": 302,
+      "wordform": "pretty",
+      "count": 259500
+    },
+    {
+      "rank": 303,
+      "wordform": "bit",
+      "count": 258929
+    },
+    {
+      "rank": 304,
+      "wordform": "took",
+      "count": 258808
+    },
+    {
+      "rank": 305,
+      "wordform": "haven",
+      "count": 258463
+    },
+    {
+      "rank": 306,
+      "wordform": "yet",
+      "count": 257947
+    },
+    {
+      "rank": 307,
+      "wordform": "men",
+      "count": 257319
+    },
+    {
+      "rank": 308,
+      "wordform": "whole",
+      "count": 257109
+    },
+    {
+      "rank": 309,
+      "wordform": "start",
+      "count": 256417
+    },
+    {
+      "rank": 310,
+      "wordform": "use",
+      "count": 256079
+    },
+    {
+      "rank": 311,
+      "wordform": "while",
+      "count": 255970
+    },
+    {
+      "rank": 312,
+      "wordform": "since",
+      "count": 254427
+    },
+    {
+      "rank": 313,
+      "wordform": "wife",
+      "count": 254038
+    },
+    {
+      "rank": 314,
+      "wordform": "days",
+      "count": 253171
+    },
+    {
+      "rank": 315,
+      "wordform": "guess",
+      "count": 250320
+    },
+    {
+      "rank": 316,
+      "wordform": "tomorrow",
+      "count": 248729
+    },
+    {
+      "rank": 317,
+      "wordform": "matter",
+      "count": 247812
+    },
+    {
+      "rank": 318,
+      "wordform": "meet",
+      "count": 247466
+    },
+    {
+      "rank": 319,
+      "wordform": "bring",
+      "count": 247343
+    },
+    {
+      "rank": 320,
+      "wordform": "tonight",
+      "count": 246514
+    },
+    {
+      "rank": 321,
+      "wordform": "everyone",
+      "count": 246032
+    },
+    {
+      "rank": 322,
+      "wordform": "run",
+      "count": 244200
+    },
+    {
+      "rank": 323,
+      "wordform": "wanna",
+      "count": 243109
+    },
+    {
+      "rank": 324,
+      "wordform": "hard",
+      "count": 242871
+    },
+    {
+      "rank": 325,
+      "wordform": "ah",
+      "count": 242456
+    },
+    {
+      "rank": 326,
+      "wordform": "alone",
+      "count": 240475
+    },
+    {
+      "rank": 327,
+      "wordform": "myself",
+      "count": 240460
+    },
+    {
+      "rank": 328,
+      "wordform": "school",
+      "count": 240176
+    },
+    {
+      "rank": 329,
+      "wordform": "gone",
+      "count": 240082
+    },
+    {
+      "rank": 330,
+      "wordform": "um",
+      "count": 238853
+    },
+    {
+      "rank": 331,
+      "wordform": "end",
+      "count": 237387
+    },
+    {
+      "rank": 332,
+      "wordform": "saying",
+      "count": 236600
+    },
+    {
+      "rank": 333,
+      "wordform": "phone",
+      "count": 235246
+    },
+    {
+      "rank": 334,
+      "wordform": "play",
+      "count": 233865
+    },
+    {
+      "rank": 335,
+      "wordform": "looks",
+      "count": 233814
+    },
+    {
+      "rank": 336,
+      "wordform": "couldn",
+      "count": 233368
+    },
+    {
+      "rank": 337,
+      "wordform": "fucking",
+      "count": 232845
+    },
+    {
+      "rank": 338,
+      "wordform": "problem",
+      "count": 232325
+    },
+    {
+      "rank": 339,
+      "wordform": "few",
+      "count": 231375
+    },
+    {
+      "rank": 340,
+      "wordform": "friends",
+      "count": 230464
+    },
+    {
+      "rank": 341,
+      "wordform": "gotta",
+      "count": 230351
+    },
+    {
+      "rank": 342,
+      "wordform": "ago",
+      "count": 229751
+    },
+    {
+      "rank": 343,
+      "wordform": "open",
+      "count": 229669
+    },
+    {
+      "rank": 344,
+      "wordform": "anyone",
+      "count": 228332
+    },
+    {
+      "rank": 345,
+      "wordform": "killed",
+      "count": 228297
+    },
+    {
+      "rank": 346,
+      "wordform": "hope",
+      "count": 226993
+    },
+    {
+      "rank": 347,
+      "wordform": "face",
+      "count": 225482
+    },
+    {
+      "rank": 348,
+      "wordform": "until",
+      "count": 225171
+    },
+    {
+      "rank": 349,
+      "wordform": "lost",
+      "count": 222398
+    },
+    {
+      "rank": 350,
+      "wordform": "police",
+      "count": 221380
+    },
+    {
+      "rank": 351,
+      "wordform": "excuse",
+      "count": 219855
+    },
+    {
+      "rank": 352,
+      "wordform": "turn",
+      "count": 218563
+    },
+    {
+      "rank": 353,
+      "wordform": "business",
+      "count": 215855
+    },
+    {
+      "rank": 354,
+      "wordform": "case",
+      "count": 215274
+    },
+    {
+      "rank": 355,
+      "wordform": "wants",
+      "count": 215149
+    },
+    {
+      "rank": 356,
+      "wordform": "says",
+      "count": 215090
+    },
+    {
+      "rank": 357,
+      "wordform": "true",
+      "count": 214773
+    },
+    {
+      "rank": 358,
+      "wordform": "die",
+      "count": 214062
+    },
+    {
+      "rank": 359,
+      "wordform": "heart",
+      "count": 213914
+    },
+    {
+      "rank": 360,
+      "wordform": "soon",
+      "count": 213279
+    },
+    {
+      "rank": 361,
+      "wordform": "each",
+      "count": 211943
+    },
+    {
+      "rank": 362,
+      "wordform": "worry",
+      "count": 211329
+    },
+    {
+      "rank": 363,
+      "wordform": "later",
+      "count": 208878
+    },
+    {
+      "rank": 364,
+      "wordform": "year",
+      "count": 208705
+    },
+    {
+      "rank": 365,
+      "wordform": "watch",
+      "count": 207949
+    },
+    {
+      "rank": 366,
+      "wordform": "music",
+      "count": 207205
+    },
+    {
+      "rank": 367,
+      "wordform": "hand",
+      "count": 206247
+    },
+    {
+      "rank": 368,
+      "wordform": "having",
+      "count": 206106
+    },
+    {
+      "rank": 369,
+      "wordform": "probably",
+      "count": 202736
+    },
+    {
+      "rank": 370,
+      "wordform": "beautiful",
+      "count": 200811
+    },
+    {
+      "rank": 371,
+      "wordform": "doctor",
+      "count": 198424
+    },
+    {
+      "rank": 372,
+      "wordform": "sit",
+      "count": 198149
+    },
+    {
+      "rank": 373,
+      "wordform": "eat",
+      "count": 197654
+    },
+    {
+      "rank": 374,
+      "wordform": "thinking",
+      "count": 195875
+    },
+    {
+      "rank": 375,
+      "wordform": "young",
+      "count": 194810
+    },
+    {
+      "rank": 376,
+      "wordform": "second",
+      "count": 193687
+    },
+    {
+      "rank": 377,
+      "wordform": "working",
+      "count": 193172
+    },
+    {
+      "rank": 378,
+      "wordform": "water",
+      "count": 193014
+    },
+    {
+      "rank": 379,
+      "wordform": "person",
+      "count": 192652
+    },
+    {
+      "rank": 380,
+      "wordform": "part",
+      "count": 192248
+    },
+    {
+      "rank": 381,
+      "wordform": "kids",
+      "count": 192050
+    },
+    {
+      "rank": 382,
+      "wordform": "late",
+      "count": 191989
+    },
+    {
+      "rank": 383,
+      "wordform": "stuff",
+      "count": 190629
+    },
+    {
+      "rank": 384,
+      "wordform": "exactly",
+      "count": 189513
+    },
+    {
+      "rank": 385,
+      "wordform": "under",
+      "count": 189347
+    },
+    {
+      "rank": 386,
+      "wordform": "death",
+      "count": 189000
+    },
+    {
+      "rank": 387,
+      "wordform": "minute",
+      "count": 188958
+    },
+    {
+      "rank": 388,
+      "wordform": "pay",
+      "count": 188822
+    },
+    {
+      "rank": 389,
+      "wordform": "crazy",
+      "count": 188767
+    },
+    {
+      "rank": 390,
+      "wordform": "forget",
+      "count": 188628
+    },
+    {
+      "rank": 391,
+      "wordform": "everybody",
+      "count": 188532
+    },
+    {
+      "rank": 392,
+      "wordform": "kid",
+      "count": 187858
+    },
+    {
+      "rank": 393,
+      "wordform": "change",
+      "count": 186962
+    },
+    {
+      "rank": 394,
+      "wordform": "gave",
+      "count": 186445
+    },
+    {
+      "rank": 395,
+      "wordform": "happen",
+      "count": 186041
+    },
+    {
+      "rank": 396,
+      "wordform": "damn",
+      "count": 184228
+    },
+    {
+      "rank": 397,
+      "wordform": "five",
+      "count": 183626
+    },
+    {
+      "rank": 398,
+      "wordform": "drink",
+      "count": 182580
+    },
+    {
+      "rank": 399,
+      "wordform": "far",
+      "count": 182287
+    },
+    {
+      "rank": 400,
+      "wordform": "knows",
+      "count": 181663
+    },
+    {
+      "rank": 401,
+      "wordform": "its",
+      "count": 180594
+    },
+    {
+      "rank": 402,
+      "wordform": "whatever",
+      "count": 180082
+    },
+    {
+      "rank": 403,
+      "wordform": "eyes",
+      "count": 179260
+    },
+    {
+      "rank": 404,
+      "wordform": "shut",
+      "count": 178378
+    },
+    {
+      "rank": 405,
+      "wordform": "aren",
+      "count": 178286
+    },
+    {
+      "rank": 406,
+      "wordform": "hit",
+      "count": 177770
+    },
+    {
+      "rank": 407,
+      "wordform": "taking",
+      "count": 177667
+    },
+    {
+      "rank": 408,
+      "wordform": "easy",
+      "count": 177337
+    },
+    {
+      "rank": 409,
+      "wordform": "times",
+      "count": 176522
+    },
+    {
+      "rank": 410,
+      "wordform": "check",
+      "count": 176507
+    },
+    {
+      "rank": 411,
+      "wordform": "hands",
+      "count": 176291
+    },
+    {
+      "rank": 412,
+      "wordform": "minutes",
+      "count": 175091
+    },
+    {
+      "rank": 413,
+      "wordform": "deal",
+      "count": 174929
+    },
+    {
+      "rank": 414,
+      "wordform": "different",
+      "count": 174657
+    },
+    {
+      "rank": 415,
+      "wordform": "means",
+      "count": 174311
+    },
+    {
+      "rank": 416,
+      "wordform": "point",
+      "count": 174205
+    },
+    {
+      "rank": 417,
+      "wordform": "inside",
+      "count": 174081
+    },
+    {
+      "rank": 418,
+      "wordform": "makes",
+      "count": 172281
+    },
+    {
+      "rank": 419,
+      "wordform": "asked",
+      "count": 171740
+    },
+    {
+      "rank": 420,
+      "wordform": "somebody",
+      "count": 171596
+    },
+    {
+      "rank": 421,
+      "wordform": "mine",
+      "count": 170636
+    },
+    {
+      "rank": 422,
+      "wordform": "making",
+      "count": 169037
+    },
+    {
+      "rank": 423,
+      "wordform": "body",
+      "count": 168798
+    },
+    {
+      "rank": 424,
+      "wordform": "afraid",
+      "count": 168774
+    },
+    {
+      "rank": 425,
+      "wordform": "sleep",
+      "count": 168103
+    },
+    {
+      "rank": 426,
+      "wordform": "chance",
+      "count": 167981
+    },
+    {
+      "rank": 427,
+      "wordform": "dear",
+      "count": 167351
+    },
+    {
+      "rank": 428,
+      "wordform": "quite",
+      "count": 166980
+    },
+    {
+      "rank": 429,
+      "wordform": "four",
+      "count": 166957
+    },
+    {
+      "rank": 430,
+      "wordform": "anyway",
+      "count": 166702
+    },
+    {
+      "rank": 431,
+      "wordform": "close",
+      "count": 166677
+    },
+    {
+      "rank": 432,
+      "wordform": "ain",
+      "count": 166551
+    },
+    {
+      "rank": 433,
+      "wordform": "party",
+      "count": 166137
+    },
+    {
+      "rank": 434,
+      "wordform": "fun",
+      "count": 165693
+    },
+    {
+      "rank": 435,
+      "wordform": "against",
+      "count": 165033
+    },
+    {
+      "rank": 436,
+      "wordform": "word",
+      "count": 164938
+    },
+    {
+      "rank": 437,
+      "wordform": "comes",
+      "count": 164503
+    },
+    {
+      "rank": 438,
+      "wordform": "important",
+      "count": 164386
+    },
+    {
+      "rank": 439,
+      "wordform": "set",
+      "count": 164165
+    },
+    {
+      "rank": 440,
+      "wordform": "shall",
+      "count": 164162
+    },
+    {
+      "rank": 441,
+      "wordform": "story",
+      "count": 164040
+    },
+    {
+      "rank": 442,
+      "wordform": "number",
+      "count": 163259
+    },
+    {
+      "rank": 443,
+      "wordform": "daughter",
+      "count": 163071
+    },
+    {
+      "rank": 444,
+      "wordform": "least",
+      "count": 162905
+    },
+    {
+      "rank": 445,
+      "wordform": "waiting",
+      "count": 162571
+    },
+    {
+      "rank": 446,
+      "wordform": "hurt",
+      "count": 161421
+    },
+    {
+      "rank": 447,
+      "wordform": "wish",
+      "count": 160204
+    },
+    {
+      "rank": 448,
+      "wordform": "moment",
+      "count": 159995
+    },
+    {
+      "rank": 449,
+      "wordform": "fight",
+      "count": 159911
+    },
+    {
+      "rank": 450,
+      "wordform": "week",
+      "count": 159444
+    },
+    {
+      "rank": 451,
+      "wordform": "husband",
+      "count": 159394
+    },
+    {
+      "rank": 452,
+      "wordform": "girls",
+      "count": 159061
+    },
+    {
+      "rank": 453,
+      "wordform": "rest",
+      "count": 158976
+    },
+    {
+      "rank": 454,
+      "wordform": "married",
+      "count": 157817
+    },
+    {
+      "rank": 455,
+      "wordform": "fire",
+      "count": 157532
+    },
+    {
+      "rank": 456,
+      "wordform": "game",
+      "count": 157501
+    },
+    {
+      "rank": 457,
+      "wordform": "nobody",
+      "count": 157014
+    },
+    {
+      "rank": 458,
+      "wordform": "mr",
+      "count": 156641
+    },
+    {
+      "rank": 459,
+      "wordform": "children",
+      "count": 156181
+    },
+    {
+      "rank": 460,
+      "wordform": "side",
+      "count": 155667
+    },
+    {
+      "rank": 461,
+      "wordform": "stand",
+      "count": 155391
+    },
+    {
+      "rank": 462,
+      "wordform": "read",
+      "count": 154667
+    },
+    {
+      "rank": 463,
+      "wordform": "though",
+      "count": 154479
+    },
+    {
+      "rank": 464,
+      "wordform": "cut",
+      "count": 154407
+    },
+    {
+      "rank": 465,
+      "wordform": "started",
+      "count": 154345
+    },
+    {
+      "rank": 466,
+      "wordform": "sister",
+      "count": 154095
+    },
+    {
+      "rank": 467,
+      "wordform": "supposed",
+      "count": 153117
+    },
+    {
+      "rank": 468,
+      "wordform": "between",
+      "count": 152520
+    },
+    {
+      "rank": 469,
+      "wordform": "child",
+      "count": 151864
+    },
+    {
+      "rank": 470,
+      "wordform": "goes",
+      "count": 151195
+    },
+    {
+      "rank": 471,
+      "wordform": "hours",
+      "count": 151156
+    },
+    {
+      "rank": 472,
+      "wordform": "speak",
+      "count": 150927
+    },
+    {
+      "rank": 473,
+      "wordform": "women",
+      "count": 150803
+    },
+    {
+      "rank": 474,
+      "wordform": "behind",
+      "count": 148469
+    },
+    {
+      "rank": 475,
+      "wordform": "almost",
+      "count": 148405
+    },
+    {
+      "rank": 476,
+      "wordform": "truth",
+      "count": 148389
+    },
+    {
+      "rank": 477,
+      "wordform": "blood",
+      "count": 147913
+    },
+    {
+      "rank": 478,
+      "wordform": "able",
+      "count": 147205
+    },
+    {
+      "rank": 479,
+      "wordform": "lady",
+      "count": 147121
+    },
+    {
+      "rank": 480,
+      "wordform": "anymore",
+      "count": 146903
+    },
+    {
+      "rank": 481,
+      "wordform": "playing",
+      "count": 146615
+    },
+    {
+      "rank": 482,
+      "wordform": "gets",
+      "count": 146064
+    },
+    {
+      "rank": 483,
+      "wordform": "shot",
+      "count": 144772
+    },
+    {
+      "rank": 484,
+      "wordform": "reason",
+      "count": 144399
+    },
+    {
+      "rank": 485,
+      "wordform": "trouble",
+      "count": 143235
+    },
+    {
+      "rank": 486,
+      "wordform": "break",
+      "count": 143107
+    },
+    {
+      "rank": 487,
+      "wordform": "war",
+      "count": 142825
+    },
+    {
+      "rank": 488,
+      "wordform": "city",
+      "count": 142573
+    },
+    {
+      "rank": 489,
+      "wordform": "walk",
+      "count": 142055
+    },
+    {
+      "rank": 490,
+      "wordform": "town",
+      "count": 141835
+    },
+    {
+      "rank": 491,
+      "wordform": "trust",
+      "count": 141327
+    },
+    {
+      "rank": 492,
+      "wordform": "dr.",
+      "count": 141231
+    },
+    {
+      "rank": 493,
+      "wordform": "met",
+      "count": 141208
+    },
+    {
+      "rank": 494,
+      "wordform": "office",
+      "count": 141140
+    },
+    {
+      "rank": 495,
+      "wordform": "question",
+      "count": 140970
+    },
+    {
+      "rank": 496,
+      "wordform": "brought",
+      "count": 140661
+    },
+    {
+      "rank": 497,
+      "wordform": "yours",
+      "count": 140553
+    },
+    {
+      "rank": 498,
+      "wordform": "welcome",
+      "count": 140327
+    },
+    {
+      "rank": 499,
+      "wordform": "high",
+      "count": 140078
+    },
+    {
+      "rank": 500,
+      "wordform": "wow",
+      "count": 139593
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+"""Study-profile application boundary."""
